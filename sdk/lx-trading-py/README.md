@@ -213,4 +213,4 @@ print(f"Daily PnL: {risk.daily_pnl}")
 
 - [LX DEX](https://dex.lux.network)
 - [Documentation](https://dex.lux.network/docs/sdk/python)
-- [GitHub](https://github.com/luxfi/dex)
+- [GitHub](https://github.com/luxdao/dex)

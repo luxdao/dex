@@ -9,9 +9,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/luxfi/dex/pkg/dex"
-	"github.com/luxfi/dex/pkg/log"
-	"github.com/luxfi/rpc"
+	"lux.network/dex/pkg/dex"
+	"lux.network/dex/pkg/log"
+	"lux.network/rpc"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 )

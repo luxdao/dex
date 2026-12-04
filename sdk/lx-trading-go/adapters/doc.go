@@ -57,7 +57,7 @@ HummingbotAdapter connects to DEXs via Hummingbot Gateway:
 
 Adapters are automatically registered with the trading package via init():
 
-	import _ "github.com/luxfi/trading/adapters"
+	import _ "lux.network/trading/adapters"
 
 This enables the trading.Client to create adapters based on configuration.
 

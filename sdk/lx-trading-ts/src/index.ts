@@ -1,5 +1,5 @@
 /**
- * @luxfi/trading - High-frequency trading SDK with unified liquidity aggregation
+ * @luxdao/trading - High-frequency trading SDK with unified liquidity aggregation
  *
  * Features:
  * - Unified API for native LX DEX, CCXT exchanges, and Hummingbot Gateway
@@ -150,7 +150,7 @@ export interface DexOptions {
  *
  * @example
  * ```typescript
- * import { DEX } from '@luxfi/trading';
+ * import { DEX } from '@luxdao/trading';
  *
  * const dex = await DEX({ rpcUrl: 'http://localhost:8080/rpc' });
  * const order = await dex.limitBuy('BTC-USDC', '0.1', '50000');
@@ -181,7 +181,7 @@ export async function DEX(options: DexOptions = {}): Promise<Client> {
  *
  * @example
  * ```typescript
- * import { AMM } from '@luxfi/trading';
+ * import { AMM } from '@luxdao/trading';
  *
  * const amm = await AMM({ rpcUrl: 'http://localhost:8080/rpc' });
  * const quote = await amm.quote('BTC', 'USDC', '0.1', true, 'lx-amm');

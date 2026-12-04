@@ -30,9 +30,9 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/luxfi/dex/pkg/gateway"
-	"github.com/luxfi/dex/pkg/gateway/coingecko"
-	"github.com/luxfi/dex/pkg/gateway/uniswap"
+	"lux.network/dex/pkg/gateway"
+	"lux.network/dex/pkg/gateway/coingecko"
+	"lux.network/dex/pkg/gateway/uniswap"
 )
 
 func env(name, fallback string) string {

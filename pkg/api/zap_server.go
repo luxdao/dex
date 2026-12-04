@@ -12,10 +12,10 @@ import (
 	"time"
 	"unsafe"
 
-	"github.com/luxfi/dex/pkg/dex"
-	"github.com/luxfi/dex/pkg/log"
-	"github.com/luxfi/dex/pkg/zapwire"
-	"github.com/luxfi/rpc"
+	"lux.network/dex/pkg/dex"
+	"lux.network/dex/pkg/log"
+	"lux.network/dex/pkg/zapwire"
+	"lux.network/rpc"
 )
 
 // ZAP wire message types for DEX (zero-copy binary protocol)
@@ -43,7 +43,7 @@ const (
 )
 
 // DEX market-routed method names, frame sizes, status bytes, and FillWireSize
-// are the FROZEN wire frame defined ONCE in github.com/luxfi/dex/pkg/zapwire —
+// are the FROZEN wire frame defined ONCE in lux.network/dex/pkg/zapwire —
 // a pure-Go leaf so the public EVM precompile can import them without dragging
 // this cgo/GPU engine. They are re-exported here as package-local aliases so
 // the handlers below read naturally; the bytes are byte-identical to what the

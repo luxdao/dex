@@ -7,7 +7,7 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/luxfi/ids"
+	"lux.network/ids"
 )
 
 // book.go is the third conservation proof, and the only one denominated in LOTS.

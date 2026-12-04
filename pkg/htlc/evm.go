@@ -7,8 +7,8 @@ import (
 	"encoding/binary"
 	"math/big"
 
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/geth/common"
+	"lux.network/crypto"
+	"lux.network/geth/common"
 )
 
 // EVM-leg ABI signatures. These canonical strings are the SINGLE source of truth

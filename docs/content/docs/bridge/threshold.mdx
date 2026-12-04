@@ -5,9 +5,9 @@ description: T-Chain MPC-as-a-service VM, distributed key generation, signing, a
 
 # ThresholdVM (T-Chain)
 
-> **Specification**: [LP-6015 MPC Bridge Protocol](https://github.com/luxfi/LPs/blob/main/LPs/lp-6015-mpc-bridge-protocol.md)
+> **Specification**: [LP-6015 MPC Bridge Protocol](https://github.com/luxdao/LPs/blob/main/LPs/lp-6015-mpc-bridge-protocol.md)
 >
-> **Source**: [`github.com/luxfi/node/vms/thresholdvm`](https://github.com/luxfi/node/tree/main/vms/thresholdvm)
+> **Source**: [`lux.network/node/vms/thresholdvm`](https://github.com/luxdao/node/tree/main/vms/thresholdvm)
 
 The T-Chain (Threshold Chain) provides MPC-as-a-service for all Lux chains, handling distributed key generation, threshold signing, and key management.
 
@@ -15,11 +15,11 @@ The T-Chain (Threshold Chain) provides MPC-as-a-service for all Lux chains, hand
 
 | Component | File | Status |
 |-----------|------|--------|
-| ThresholdVM Core | [`vm.go`](https://github.com/luxfi/node/blob/main/vms/thresholdvm/vm.go) | Complete |
-| Protocol Registry | [`protocols.go`](https://github.com/luxfi/node/blob/main/vms/thresholdvm/protocols.go) | Complete |
-| Block Structure | [`block.go`](https://github.com/luxfi/node/blob/main/vms/thresholdvm/block.go) | Complete |
-| RPC Handlers | [`rpc.go`](https://github.com/luxfi/node/blob/main/vms/thresholdvm/rpc.go) | Complete |
-| Codec | [`codec.go`](https://github.com/luxfi/node/blob/main/vms/thresholdvm/codec.go) | Complete |
+| ThresholdVM Core | [`vm.go`](https://github.com/luxdao/node/blob/main/vms/thresholdvm/vm.go) | Complete |
+| Protocol Registry | [`protocols.go`](https://github.com/luxdao/node/blob/main/vms/thresholdvm/protocols.go) | Complete |
+| Block Structure | [`block.go`](https://github.com/luxdao/node/blob/main/vms/thresholdvm/block.go) | Complete |
+| RPC Handlers | [`rpc.go`](https://github.com/luxdao/node/blob/main/vms/thresholdvm/rpc.go) | Complete |
+| Codec | [`codec.go`](https://github.com/luxdao/node/blob/main/vms/thresholdvm/codec.go) | Complete |
 
 ## VM Architecture
 
@@ -677,4 +677,4 @@ var (
 - [B-Chain](/docs/bridge/bchain) - BridgeVM that requests MPC services
 - [MPC Custody](/docs/bridge/mpc) - CGGMP21/LSS protocol details
 - [Corona](/docs/bridge/corona) - Quantum-safe protocol
-- [LP-6015 Specification](https://github.com/luxfi/LPs/blob/main/LPs/lp-6015-mpc-bridge-protocol.md)
+- [LP-6015 Specification](https://github.com/luxdao/LPs/blob/main/LPs/lp-6015-mpc-bridge-protocol.md)

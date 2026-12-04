@@ -11,11 +11,11 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/crypto/mldsa"
-	"github.com/luxfi/dex/pkg/dex"
-	"github.com/luxfi/dex/pkg/zapwire"
-	"github.com/luxfi/geth/common"
+	"lux.network/crypto"
+	"lux.network/crypto/mldsa"
+	"lux.network/dex/pkg/dex"
+	"lux.network/dex/pkg/zapwire"
+	"lux.network/geth/common"
 )
 
 // auth_testutil_test.go is the shared test signing harness. The production gate

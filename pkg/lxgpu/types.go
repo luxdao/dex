@@ -9,7 +9,7 @@
 // source of truth (a Go port of the canonical C++ oracle
 // gpu-kernels/tools/kat/dex_cpu_oracle.hpp); every GPU backend
 // (cuda/hip/metal/vulkan/webgpu) must reproduce it byte-for-byte. The matcher
-// proven here is the d-chain's matcher — it lives only in luxfi/dex, never in
+// proven here is the d-chain's matcher — it lives only in lux.network/dex, never in
 // the chains/dexvm proxy.
 //
 // The plugin (luxcpp + lux-private/gpu-kernels) is NEVER a Go build dependency:

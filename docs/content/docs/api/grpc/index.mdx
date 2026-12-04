@@ -26,7 +26,7 @@ syntax = "proto3";
 
 package lxdex;
 
-option go_package = "github.com/luxfi/dex/pkg/grpc/pb";
+option go_package = "lux.network/dex/pkg/grpc/pb";
 
 // LX gRPC Service for internal Lux Network IPC
 service LXDEXService {
@@ -89,7 +89,7 @@ proto/
 
 ```yaml
 version: v2
-name: buf.build/luxfi/dex
+name: buf.build/luxdao/dex
 deps:
   - buf.build/googleapis/googleapis
 breaking:
@@ -113,7 +113,7 @@ managed:
   enabled: true
   override:
     - file_option: go_package_prefix
-      value: github.com/luxfi/dex/pkg/grpc/gen
+      value: lux.network/dex/pkg/grpc/gen
 plugins:
   # Go
   - remote: buf.build/protocolbuffers/go
@@ -306,7 +306,7 @@ import (
     "context"
     "log"
 
-    pb "github.com/luxfi/dex/pkg/grpc/gen"
+    pb "lux.network/dex/pkg/grpc/gen"
     "google.golang.org/grpc"
     "google.golang.org/grpc/credentials/insecure"
 )

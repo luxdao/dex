@@ -7,7 +7,7 @@ package trading_test
 import (
 	"fmt"
 
-	trading "github.com/luxfi/trading"
+	trading "lux.network/trading"
 	"github.com/shopspring/decimal"
 )
 

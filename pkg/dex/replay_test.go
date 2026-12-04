@@ -7,7 +7,7 @@ import (
 	"bytes"
 	"testing"
 
-	"github.com/luxfi/database/memdb"
+	"lux.network/database/memdb"
 )
 
 // replay_test.go proves the matcher-at-Verify determinism: the SAME swap over the

@@ -1,4 +1,4 @@
-module github.com/luxfi/trading
+module lux.network/trading
 
 go 1.26.8
 

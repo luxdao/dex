@@ -9,13 +9,13 @@
 // Lux mainnet, so anything still pointing there encodes calls to an address with
 // no code behind it. Pool keys, the PoolManager ABI, and the DEX swap-router ABI
 // are provided by the MIT-licensed
-// `@luxfi/exchange` package — this client does NOT redefine or copy them. A
+// `@luxdao/exchange` package — this client does NOT redefine or copy them. A
 // consumer constructs a viem `WalletClient`/`PublicClient`, imports the ABI +
-// addresses from `@luxfi/exchange/contracts`, and calls through this thin,
+// addresses from `@luxdao/exchange/contracts`, and calls through this thin,
 // path-uniform wrapper.
 //
 // Clean-room: no Uniswap SDK code. The only on-chain encoding used is the ABI
-// shipped by `@luxfi/exchange` (MIT) and viem (MIT).
+// shipped by `@luxdao/exchange` (MIT) and viem (MIT).
 
 import type { Address, Hex } from '../types.js'
 
@@ -25,7 +25,7 @@ export const SETTLEMENT_PRECOMPILE: Address =
 
 /**
  * Pool key identifying a V4 pool. Field shape matches the MIT
- * `@luxfi/exchange` `PoolKey` so the two interoperate without conversion.
+ * `@luxdao/exchange` `PoolKey` so the two interoperate without conversion.
  */
 export interface PoolKey {
   currency0: Address
@@ -60,7 +60,7 @@ export interface PrecompileTransport {
 
 /**
  * On-chain DEX client over the settlement precompile. Construct with a transport
- * bound to a viem client + the `@luxfi/exchange` ABI at `SETTLEMENT_PRECOMPILE`.
+ * bound to a viem client + the `@luxdao/exchange` ABI at `SETTLEMENT_PRECOMPILE`.
  */
 export class PrecompileClient {
   constructor(private readonly transport: PrecompileTransport) {}

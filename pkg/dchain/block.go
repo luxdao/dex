@@ -11,11 +11,11 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/luxfi/database"
-	"github.com/luxfi/database/versiondb"
-	"github.com/luxfi/dex/pkg/dex"
-	"github.com/luxfi/dex/pkg/zapwire"
-	"github.com/luxfi/ids"
+	"lux.network/database"
+	"lux.network/database/versiondb"
+	"lux.network/dex/pkg/dex"
+	"lux.network/dex/pkg/zapwire"
+	"lux.network/ids"
 )
 
 // block.go is the d-chain block: a height-ordered batch of DEX transactions. Its

@@ -9,7 +9,7 @@
 //
 // External trading clients that do not need the binary gRPC transport
 // should use the JSON-RPC + WebSocket SDK at
-// github.com/luxfi/dex/sdk/go/client instead.
+// lux.network/dex/sdk/go/client instead.
 package lxsdk
 
 import (

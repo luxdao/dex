@@ -19,7 +19,7 @@ spec:
     spec:
       containers:
       - name: lxdex
-        image: ghcr.io/luxfi/dex:staging
+        image: oci.hanzo.ai/luxdao/dex:staging
         imagePullPolicy: Always
         ports:
         - containerPort: 8080

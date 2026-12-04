@@ -7,13 +7,13 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/luxfi/dex/pkg/zapwire"
-	"github.com/luxfi/rpc"
+	"lux.network/dex/pkg/zapwire"
+	"lux.network/rpc"
 )
 
 // handler.go is the d-chain's DEX ZAP surface: the dex_* methods a client (the
 // chains/dexvm proxy relay, the EVM precompile adapter, the maker) calls over
-// github.com/luxfi/rpc. It is the gateway INTO consensus, not a matcher.
+// lux.network/rpc. It is the gateway INTO consensus, not a matcher.
 //
 // THE CRITICAL DECOMPLECT: a write (place/cancel/submit) is NOT executed when it
 // arrives. The handler decodes the FROZEN zapwire frame into a Tx, Adds it to the
@@ -32,7 +32,7 @@ import (
 // built by any of them is byte-identical to what this server consumes/produces.
 
 // dexMethod pairs a frozen ZAP method name with its raw handler. The handler
-// signature is github.com/luxfi/rpc.RawHandler (func(ctx, payload) (resp, err)) —
+// signature is lux.network/rpc.RawHandler (func(ctx, payload) (resp, err)) —
 // the SAME func value whether it is reached over the ZAP socket transport
 // (RegisterDEX) or over the node's HTTP router (CreateHandlers / ingest.go). One
 // table, two transports: the ingestion seam never duplicates the handler set.

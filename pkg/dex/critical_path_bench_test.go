@@ -105,7 +105,7 @@ func BenchmarkClearinghouseMargin(b *testing.B) {
 // byte copies, length checks (len(hash)==32, len(sig)==512), and a skipped
 // no-op loop. Real matching/throughput is covered by
 // BenchmarkCriticalOrderMatching, BenchmarkTradeExecution, and
-// BenchmarkEndToEndLatency; real PQ verification belongs with luxfi/crypto KATs.
+// BenchmarkEndToEndLatency; real PQ verification belongs with lux.network/crypto KATs.
 
 // BenchmarkOracleAggregation tests oracle price aggregation
 func BenchmarkOracleAggregation(b *testing.B) {

@@ -5,7 +5,7 @@ description: Complete fee schedule for spot, margin, and perpetual trading on LX
 
 # Trading Fees
 
-> **Specification**: [LP-9001 DEX Trading Engine](https://github.com/luxfi/LPs/blob/main/LPs/lp-9001-dex-trading-engine.md)
+> **Specification**: [LP-9001 DEX Trading Engine](https://github.com/luxdao/LPs/blob/main/LPs/lp-9001-dex-trading-engine.md)
 
 LX DEX uses a maker-taker fee model with volume-based VIP tiers and referral discounts. Makers add liquidity (limit orders resting in the book), takers remove liquidity (market orders or crossing limit orders).
 
@@ -207,7 +207,7 @@ See [Market Maker Program](/docs/market-makers/program) for details.
 ### Get Fee Schedule
 
 ```typescript
-import { DEX } from '@luxfi/trading'
+import { DEX } from '@luxdao/trading'
 
 const dex = await DEX({ rpcUrl: 'https://api.lux.network/rpc' })
 
@@ -342,7 +342,7 @@ Trading fees are distributed as follows:
 ### Fee-Efficient Trading
 
 ```typescript
-import { DEX } from '@luxfi/trading'
+import { DEX } from '@luxdao/trading'
 
 const dex = await DEX({ rpcUrl: 'https://api.lux.network/rpc' })
 

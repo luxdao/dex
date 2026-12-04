@@ -11,7 +11,7 @@ setup(
     description="Python SDK for LX",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/luxfi/dex",
+    url="https://github.com/luxdao/dex",
     packages=find_packages(),
     classifiers=[
         "Development Status :: 4 - Beta",

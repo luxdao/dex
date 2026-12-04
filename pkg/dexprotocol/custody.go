@@ -9,8 +9,8 @@ import (
 	"fmt"
 	"math/big"
 
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/ids"
+	"lux.network/geth/common"
+	"lux.network/ids"
 )
 
 // custody.go is the funding rail, and it is deliberately boring.

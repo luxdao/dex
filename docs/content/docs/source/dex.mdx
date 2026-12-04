@@ -5,14 +5,14 @@ description: Ultra-high performance decentralized exchange matching engine
 
 # DEX Repository
 
-**Repository**: [github.com/luxfi/dex](https://github.com/luxfi/dex)
+**Repository**: [lux.network/dex](https://github.com/luxdao/dex)
 
 Ultra-high performance DEX implementation achieving 434M+ orders/sec with GPU acceleration.
 
 ## Repository Structure
 
 ```
-github.com/luxfi/dex/
+lux.network/dex/
 ├── cmd/                    # CLI applications
 │   ├── lxd/                # Main DEX daemon
 │   ├── benchmark/          # Performance testing
@@ -56,7 +56,7 @@ github.com/luxfi/dex/
 ## Core Components
 
 ### Matching Engine
-**Location**: [`pkg/lx/`](https://github.com/luxfi/dex/tree/main/pkg/lx)
+**Location**: [`pkg/lx/`](https://github.com/luxdao/dex/tree/main/pkg/lx)
 
 The heart of the DEX - an ultra-fast order matching engine.
 
@@ -95,7 +95,7 @@ func (ob *OrderBook) PlaceOrder(order *Order) ([]*Trade, error) {
 ```
 
 ### Order Types
-**Location**: [`pkg/types/order.go`](https://github.com/luxfi/dex/tree/main/pkg/types)
+**Location**: [`pkg/types/order.go`](https://github.com/luxdao/dex/tree/main/pkg/types)
 
 ```go
 // Order represents a trading order
@@ -130,7 +130,7 @@ const (
 ```
 
 ### API Server
-**Location**: [`pkg/api/`](https://github.com/luxfi/dex/tree/main/pkg/api)
+**Location**: [`pkg/api/`](https://github.com/luxdao/dex/tree/main/pkg/api)
 
 ```go
 // pkg/api/server.go
@@ -151,7 +151,7 @@ type Server struct {
 ```
 
 ### GPU Engine
-**Location**: [`pkg/mlx/`](https://github.com/luxfi/dex/tree/main/pkg/mlx)
+**Location**: [`pkg/mlx/`](https://github.com/luxdao/dex/tree/main/pkg/mlx)
 
 MLX-based GPU acceleration for Apple Silicon.
 
@@ -188,12 +188,12 @@ func (e *MLXEngine) Match(orders []*Order) []*Trade {
 
 | File | Description |
 |------|-------------|
-| [`cmd/lxd/main.go`](https://github.com/luxfi/dex/blob/main/cmd/lxd/main.go) | DEX daemon entry |
-| [`pkg/lx/orderbook.go`](https://github.com/luxfi/dex/blob/main/pkg/lx/orderbook.go) | Order book core |
-| [`pkg/lx/engine.go`](https://github.com/luxfi/dex/blob/main/pkg/lx/engine.go) | Matching engine |
-| [`pkg/api/server.go`](https://github.com/luxfi/dex/blob/main/pkg/api/server.go) | API server |
-| [`pkg/consensus/fpc.go`](https://github.com/luxfi/dex/blob/main/pkg/consensus/fpc.go) | FPC consensus |
-| [`pkg/mlx/engine.go`](https://github.com/luxfi/dex/blob/main/pkg/mlx/engine.go) | GPU engine |
+| [`cmd/lxd/main.go`](https://github.com/luxdao/dex/blob/main/cmd/lxd/main.go) | DEX daemon entry |
+| [`pkg/lx/orderbook.go`](https://github.com/luxdao/dex/blob/main/pkg/lx/orderbook.go) | Order book core |
+| [`pkg/lx/engine.go`](https://github.com/luxdao/dex/blob/main/pkg/lx/engine.go) | Matching engine |
+| [`pkg/api/server.go`](https://github.com/luxdao/dex/blob/main/pkg/api/server.go) | API server |
+| [`pkg/consensus/fpc.go`](https://github.com/luxdao/dex/blob/main/pkg/consensus/fpc.go) | FPC consensus |
+| [`pkg/mlx/engine.go`](https://github.com/luxdao/dex/blob/main/pkg/mlx/engine.go) | GPU engine |
 
 ## Build Instructions
 
@@ -203,7 +203,7 @@ func (e *MLXEngine) Match(orders []*Order) []*Trade {
 go version
 
 # Clone repository
-git clone https://github.com/luxfi/dex.git
+git clone https://github.com/luxdao/dex.git
 cd dex
 ```
 
@@ -353,7 +353,7 @@ metrics:
 
 ```go
 require (
-    github.com/luxfi/consensus v1.22.5
+    lux.network/consensus v1.22.5
     github.com/shopspring/decimal v1.3.1
     github.com/go-chi/chi/v5 v5.0.11
     github.com/gorilla/websocket v1.5.1
@@ -373,4 +373,4 @@ require (
 
 ## License
 
-Proprietary - See [LICENSE](https://github.com/luxfi/dex/blob/main/LICENSE) for details.
+Proprietary - See [LICENSE](https://github.com/luxdao/dex/blob/main/LICENSE) for details.

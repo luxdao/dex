@@ -10,8 +10,8 @@ import (
 	"time"
 
 	"github.com/gorilla/websocket"
-	"github.com/luxfi/dex/pkg/venue"
-	"github.com/luxfi/dex/pkg/zapwire"
+	"lux.network/dex/pkg/venue"
+	"lux.network/dex/pkg/zapwire"
 )
 
 // venue_ws.go is the WebSocket trading FRONT-END onto THE matcher — the WS

@@ -13,8 +13,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/luxfi/dex/pkg/venue"
-	"github.com/luxfi/dex/pkg/zapwire"
+	"lux.network/dex/pkg/venue"
+	"lux.network/dex/pkg/zapwire"
 )
 
 // fakeVenue is a deterministic in-memory Venue for unit-testing the acceptor in

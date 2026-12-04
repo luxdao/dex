@@ -74,7 +74,7 @@ settlement (2.2M fills/s conflict-detection, with CPU and GPU producing a
 byte-identical commit order on real silicon) and a post-quantum rollup to the
 Lux Z-Chain: P3Q (ML-DSA-65, venue-trust) verifies 4{,}714 proofs/s and the
 trustless STARK/FRI verifier (\texttt{starkfri}) verifies 986 proofs/s on a toy
-AIR. The system uses the \texttt{luxfi/database} abstraction layer for
+AIR. The system uses the \texttt{lux.network/database} abstraction layer for
 consistent storage across backends, combining a private single-operator HFT
 matching chain (the D-Chain) with quantum-resistant consensus and Byzantine
 fault tolerance.
@@ -300,7 +300,7 @@ VWAP ($\sim$8$\times$); output is byte-identical to the CPU oracle.}
 
 \section{Storage Layer}
 
-\subsection{luxfi/database Abstraction}
+\subsection{lux.network/database Abstraction}
 
 Unified database interface across multiple backends:
 

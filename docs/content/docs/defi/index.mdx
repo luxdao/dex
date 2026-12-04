@@ -5,9 +5,9 @@ description: Comprehensive decentralized finance protocol suite for the Lux ecos
 
 # DeFi Protocols
 
-> **Specifications**: [LP-9060 DeFi Protocols Overview](https://github.com/luxfi/lps/blob/main/LPs/lp-9060-defi-protocols-overview.md) | [LP-8401 Confidential Lending](https://github.com/luxfi/lps/blob/main/LPs/lp-8401-confidential-lending-protocol.md) | [LP-9050 AMM Standard](https://github.com/luxfi/lps/blob/main/LPs/lp-9050-amm-standard.md)
+> **Specifications**: [LP-9060 DeFi Protocols Overview](https://github.com/luxdao/lps/blob/main/LPs/lp-9060-defi-protocols-overview.md) | [LP-8401 Confidential Lending](https://github.com/luxdao/lps/blob/main/LPs/lp-8401-confidential-lending-protocol.md) | [LP-9050 AMM Standard](https://github.com/luxdao/lps/blob/main/LPs/lp-9050-amm-standard.md)
 >
-> **Implementation**: [`github.com/luxfi/standard`](https://github.com/luxfi/standard)
+> **Implementation**: [`lux.network/standard`](https://github.com/luxdao/standard)
 
 The LX DeFi suite provides institutional-grade financial primitives with privacy-preserving capabilities, post-quantum security, and cross-chain interoperability.
 
@@ -15,14 +15,14 @@ The LX DeFi suite provides institutional-grade financial primitives with privacy
 
 | Protocol | Source | Status | LP Spec |
 |----------|--------|--------|---------|
-| Lending Core | [`standard/src/lending/`](https://github.com/luxfi/standard/tree/main/src/lending) | Production | LP-8401 |
-| Margin Trading | [`standard/src/gmx2/`](https://github.com/luxfi/standard/tree/main/src/gmx2) | Production | LP-9060 |
-| DeFi Vaults | [`standard/src/alcx2/`](https://github.com/luxfi/standard/tree/main/src/alcx2) | Production | LP-9060 |
-| LUX Staking | [`node/vms/platformvm/`](https://github.com/luxfi/node/tree/main/vms/platformvm) | Production | LP-70 |
-| AMM/CLMM | [`dex/contracts/`](https://github.com/luxfi/dex/tree/main/contracts) | Production | LP-9050 |
-| Flash Loans | [`standard/src/lending/flash/`](https://github.com/luxfi/standard/tree/main/src/lending/flash) | Production | LP-8401 |
-| Price Oracles | [`standard/src/oracles/`](https://github.com/luxfi/standard/tree/main/src/oracles) | Production | LP-9060 |
-| Governance | [`standard/src/dao/`](https://github.com/luxfi/standard/tree/main/src/dao) | Production | LP-9060 |
+| Lending Core | [`standard/src/lending/`](https://github.com/luxdao/standard/tree/main/src/lending) | Production | LP-8401 |
+| Margin Trading | [`standard/src/gmx2/`](https://github.com/luxdao/standard/tree/main/src/gmx2) | Production | LP-9060 |
+| DeFi Vaults | [`standard/src/alcx2/`](https://github.com/luxdao/standard/tree/main/src/alcx2) | Production | LP-9060 |
+| LUX Staking | [`node/vms/platformvm/`](https://github.com/luxdao/node/tree/main/vms/platformvm) | Production | LP-70 |
+| AMM/CLMM | [`dex/contracts/`](https://github.com/luxdao/dex/tree/main/contracts) | Production | LP-9050 |
+| Flash Loans | [`standard/src/lending/flash/`](https://github.com/luxdao/standard/tree/main/src/lending/flash) | Production | LP-8401 |
+| Price Oracles | [`standard/src/oracles/`](https://github.com/luxdao/standard/tree/main/src/oracles) | Production | LP-9060 |
+| Governance | [`standard/src/dao/`](https://github.com/luxdao/standard/tree/main/src/dao) | Production | LP-9060 |
 
 ## Architecture Overview
 
@@ -163,7 +163,7 @@ If utilization > kink:
 ### Supply Assets
 
 ```go
-import "github.com/luxfi/dex/pkg/defi/lending"
+import "lux.network/dex/pkg/defi/lending"
 
 func supplyAssets(ctx context.Context) error {
     client, err := lending.NewClient(ctx, &lending.Config{
@@ -192,7 +192,7 @@ func supplyAssets(ctx context.Context) error {
 ### Open Margin Position
 
 ```go
-import "github.com/luxfi/dex/pkg/defi/margin"
+import "lux.network/dex/pkg/defi/margin"
 
 func openPosition(ctx context.Context) error {
     client, err := margin.NewClient(ctx, &margin.Config{
@@ -241,9 +241,9 @@ func openPosition(ctx context.Context) error {
 
 | Protocol | Auditor | Date | Report |
 |----------|---------|------|--------|
-| Lending Core | Trail of Bits | 2025-06 | [Link](https://github.com/luxfi/audits) |
-| Margin Vault | OpenZeppelin | 2025-05 | [Link](https://github.com/luxfi/audits) |
-| AMM/CLMM | Consensys | 2025-04 | [Link](https://github.com/luxfi/audits) |
+| Lending Core | Trail of Bits | 2025-06 | [Link](https://github.com/luxdao/audits) |
+| Margin Vault | OpenZeppelin | 2025-05 | [Link](https://github.com/luxdao/audits) |
+| AMM/CLMM | Consensys | 2025-04 | [Link](https://github.com/luxdao/audits) |
 
 ## Gas Costs
 
@@ -259,8 +259,8 @@ Typical gas costs on C-Chain (96369):
 
 ## Related Specifications
 
-- [LP-9060: DeFi Protocols Overview](https://github.com/luxfi/lps/blob/main/LPs/lp-9060-defi-protocols-overview.md)
-- [LP-8401: Confidential Lending Protocol](https://github.com/luxfi/lps/blob/main/LPs/lp-8401-confidential-lending-protocol.md)
-- [LP-9050: AMM Standard](https://github.com/luxfi/lps/blob/main/LPs/lp-9050-amm-standard.md)
-- [LP-70: NFT Staking Standard](https://github.com/luxfi/lps/blob/main/LPs/lp-70-nft-staking-standard.md)
-- [LP-20: LRC-20 Fungible Token](https://github.com/luxfi/lps/blob/main/LPs/lp-20-lrc-20-fungible-token-standard.md)
+- [LP-9060: DeFi Protocols Overview](https://github.com/luxdao/lps/blob/main/LPs/lp-9060-defi-protocols-overview.md)
+- [LP-8401: Confidential Lending Protocol](https://github.com/luxdao/lps/blob/main/LPs/lp-8401-confidential-lending-protocol.md)
+- [LP-9050: AMM Standard](https://github.com/luxdao/lps/blob/main/LPs/lp-9050-amm-standard.md)
+- [LP-70: NFT Staking Standard](https://github.com/luxdao/lps/blob/main/LPs/lp-70-nft-staking-standard.md)
+- [LP-20: LRC-20 Fungible Token](https://github.com/luxdao/lps/blob/main/LPs/lp-20-lrc-20-fungible-token-standard.md)

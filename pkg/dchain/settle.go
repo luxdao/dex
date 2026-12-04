@@ -7,8 +7,8 @@ import (
 	"fmt"
 	"math/big"
 
-	"github.com/luxfi/database"
-	"github.com/luxfi/dex/pkg/dex"
+	"lux.network/database"
+	"lux.network/dex/pkg/dex"
 )
 
 // settle.go is the CUSTODY transition — the part that makes "the money live in

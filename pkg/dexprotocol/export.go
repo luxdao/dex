@@ -8,8 +8,8 @@ import (
 	"fmt"
 	"math/big"
 
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/ids"
+	"lux.network/geth/common"
+	"lux.network/ids"
 )
 
 // export.go is the D->C leg, and it exists because that leg has the sharpest

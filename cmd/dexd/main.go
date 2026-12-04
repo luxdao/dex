@@ -25,8 +25,8 @@ package main
 import (
 	"os"
 
-	"github.com/luxfi/dex/internal/plugin"
-	"github.com/luxfi/dex/internal/standalone"
+	"lux.network/dex/internal/plugin"
+	"lux.network/dex/internal/standalone"
 )
 
 func main() {

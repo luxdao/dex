@@ -410,7 +410,7 @@ Corona is LX's custom lattice-based threshold signature scheme, enabling MPC sig
 package corona
 
 import (
-    "github.com/luxfi/threshold/protocols/corona"
+    "lux.network/threshold/protocols/corona"
 )
 
 // CoronaConfig defines security parameters
@@ -637,7 +637,7 @@ func (s *HybridBLSRTSignature) Verify(
 ### TypeScript
 
 ```typescript
-import { DilithiumSigner, KyberKEM, HybridEncrypt } from '@luxfi/pq-crypto'
+import { DilithiumSigner, KyberKEM, HybridEncrypt } from '@luxdao/pq-crypto'
 
 // Generate Dilithium key pair
 const signer = await DilithiumSigner.generate()
@@ -707,4 +707,4 @@ is_valid = DilithiumSigner.verify(signed_order)
 - [FIPS 203: ML-KEM](https://csrc.nist.gov/publications/detail/fips/203/final)
 - [FIPS 204: ML-DSA](https://csrc.nist.gov/publications/detail/fips/204/final)
 - [CIRCL Library](https://github.com/cloudflare/circl)
-- [LP-333: Dynamic Signer Rotation](https://github.com/luxfi/LPs/blob/main/LPs/lp-333-dynamic-signer-rotation.md)
+- [LP-333: Dynamic Signer Rotation](https://github.com/luxdao/LPs/blob/main/LPs/lp-333-dynamic-signer-rotation.md)

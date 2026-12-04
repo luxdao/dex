@@ -23,7 +23,7 @@ build.
 ## Installation
 
 ```bash
-go get github.com/luxfi/dex/sdk/go
+go get lux.network/dex/sdk/go
 ```
 
 Default build (JSON-RPC + WebSocket only):
@@ -48,7 +48,7 @@ import (
     "fmt"
     "log"
     
-    "github.com/luxfi/dex/sdk/go/client"
+    "lux.network/dex/sdk/go/client"
 )
 
 func main() {
@@ -348,7 +348,7 @@ go build -tags=grpc ./...
 ## Support
 
 For issues and questions:
-- GitHub: https://github.com/luxfi/dex
+- GitHub: https://github.com/luxdao/dex
 - Documentation: https://docs.lux.network
 
 ## License

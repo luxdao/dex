@@ -56,7 +56,7 @@ measured matching numbers see "Performance Metrics" above.*
 - Measured: up to 12.76B orders/sec (AMD 8060S) / 9.13B (GB10) / 5.60B (M4 Max) / 2.80B (M1 Max); 21.9B two-node fabric; kernels ship prebuilt from luxcpp/dex
 
 #### 7. Storage Layer
-- luxfi/database abstraction layer
+- lux.network/database abstraction layer
 - Support for BadgerDB, LevelDB, MemDB, PebbleDB
 - Consistent interface across all backends
 
@@ -139,7 +139,7 @@ GPU-native per-book matcher.*
 ✅ X-Chain integration with Lux Consensus  
 ✅ Q-Chain support for quantum finality  
 ✅ ZMQ benchmark with Binary FIX  
-✅ luxfi/database integration  
+✅ lux.network/database integration  
 ✅ Multi-engine architecture  
 
 ### In Progress

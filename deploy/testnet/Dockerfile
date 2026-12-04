@@ -29,7 +29,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     git ca-certificates && rm -rf /var/lib/apt/lists/*
 
 # No GOPRIVATE — public modules resolve via the immutable public proxy + sumdb.
-# dex's deps (luxfi/*, hanzoai/*, hanzos3/go-sdk) are all PUBLIC now; the immutable
+# dex's deps (lux.network/*, hanzoai/*, hanzos3/go-sdk) are all PUBLIC now; the immutable
 # proxy+sumdb hash a force-moved tag can't break. The gh_token BuildKit secret
 # below stays only for a cold `direct` fetch fallback.
 ENV GOFLAGS=-mod=mod

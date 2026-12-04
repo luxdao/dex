@@ -11,7 +11,7 @@ keywords:
   - lux
 home: https://lux.network
 sources:
-  - https://github.com/luxfi/dex
+  - https://github.com/luxdao/dex
 maintainers:
   - name: LuxFi Team
     email: dev@lux.network

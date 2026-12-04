@@ -32,7 +32,7 @@ import (
 	"encoding/binary"
 	"fmt"
 
-	"github.com/luxfi/database"
+	"lux.network/database"
 )
 
 // Store is the key/value surface dex reads and writes its state over. It is

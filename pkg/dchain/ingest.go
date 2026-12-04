@@ -8,12 +8,12 @@ import (
 	"io"
 	"net/http"
 
-	"github.com/luxfi/dex/pkg/zapwire"
-	"github.com/luxfi/rpc"
+	"lux.network/dex/pkg/zapwire"
+	"lux.network/rpc"
 )
 
 // ingest.go is the D-Chain DEX ingestion seam for the IN-LUXD native VM. When
-// the VM runs as a luxd plugin (cmd/dchain via github.com/luxfi/vm/rpc.Serve),
+// the VM runs as a luxd plugin (cmd/dchain via lux.network/vm/rpc.Serve),
 // luxd asks the VM for HTTP handlers (CreateHandlers); the plugin transport stands
 // up a local http.Server per handler inside the plugin process and the node
 // reverse-proxies to it. luxd mounts each handler at /v1/chain/<chainID-or-alias>
@@ -66,7 +66,7 @@ func (vm *VM) httpHandlers() map[string]http.Handler {
 	return out
 }
 
-// rawHandlerHTTP adapts a github.com/luxfi/rpc.RawHandler (the ZAP handler
+// rawHandlerHTTP adapts a lux.network/rpc.RawHandler (the ZAP handler
 // signature) to an http.Handler. It enforces POST, reads the raw frozen-frame body
 // as the payload, invokes the handler with the REQUEST context (so a client
 // disconnect cancels the consensus wait and submitTx withdraws the tx — RED #4),

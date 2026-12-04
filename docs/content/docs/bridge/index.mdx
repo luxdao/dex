@@ -5,9 +5,9 @@ description: B-Chain architecture, MPC custody, and quantum-safe cross-chain tra
 
 # Cross-Chain Bridge
 
-> **Specifications**: [LP-6000 B-Chain Bridge](https://github.com/luxfi/LPs/blob/main/LPs/lp-6000-b-chain-bridge-specification.md) | [LP-6015 MPC Bridge Protocol](https://github.com/luxfi/LPs/blob/main/LPs/lp-6015-mpc-bridge-protocol.md) | [LP-6016 Teleport Protocol](https://github.com/luxfi/LPs/blob/main/LPs/lp-6016-teleport-cross-chain-protocol.md) | [LP-333 Dynamic Signer Rotation](https://github.com/luxfi/LPs/blob/main/LPs/lp-333-dynamic-signer-rotation.md)
+> **Specifications**: [LP-6000 B-Chain Bridge](https://github.com/luxdao/LPs/blob/main/LPs/lp-6000-b-chain-bridge-specification.md) | [LP-6015 MPC Bridge Protocol](https://github.com/luxdao/LPs/blob/main/LPs/lp-6015-mpc-bridge-protocol.md) | [LP-6016 Teleport Protocol](https://github.com/luxdao/LPs/blob/main/LPs/lp-6016-teleport-cross-chain-protocol.md) | [LP-333 Dynamic Signer Rotation](https://github.com/luxdao/LPs/blob/main/LPs/lp-333-dynamic-signer-rotation.md)
 >
-> **Implementation**: [`github.com/luxfi/node/vms/bridgevm`](https://github.com/luxfi/node/tree/main/vms/bridgevm) | [`github.com/luxfi/node/vms/thresholdvm`](https://github.com/luxfi/node/tree/main/vms/thresholdvm) | [`github.com/luxfi/threshold`](https://github.com/luxfi/threshold)
+> **Implementation**: [`lux.network/node/vms/bridgevm`](https://github.com/luxdao/node/tree/main/vms/bridgevm) | [`lux.network/node/vms/thresholdvm`](https://github.com/luxdao/node/tree/main/vms/thresholdvm) | [`lux.network/threshold`](https://github.com/luxdao/threshold)
 
 The LX bridge enables secure, quantum-safe cross-chain asset transfers through a dedicated B-Chain (Bridge Chain) using MPC threshold signatures.
 
@@ -15,13 +15,13 @@ The LX bridge enables secure, quantum-safe cross-chain asset transfers through a
 
 | Component | Source | Specification | Status |
 |-----------|--------|---------------|--------|
-| BridgeVM (B-Chain) | [`vms/bridgevm/`](https://github.com/luxfi/node/tree/main/vms/bridgevm) | LP-6000 | Complete |
-| ThresholdVM (T-Chain) | [`vms/thresholdvm/`](https://github.com/luxfi/node/tree/main/vms/thresholdvm) | LP-6015 | Complete |
-| LP-333 Signer Management | [`vms/bridgevm/rpc.go`](https://github.com/luxfi/node/blob/main/vms/bridgevm/rpc.go) | LP-333 | Complete |
-| Threshold Crypto | [`github.com/luxfi/threshold`](https://github.com/luxfi/threshold) | LP-6015 | Complete |
-| Corona Signatures | [`vms/platformvm/warp/signature.go`](https://github.com/luxfi/node/blob/main/vms/platformvm/warp/signature.go) | Warp 1.5 | Complete |
-| Teleport Protocol | [`vms/platformvm/warp/teleport.go`](https://github.com/luxfi/node/blob/main/vms/platformvm/warp/teleport.go) | LP-6016 | Complete |
-| Bridge Contracts | [`github.com/luxfi/standard`](https://github.com/luxfi/standard) | LP-6000 | Complete |
+| BridgeVM (B-Chain) | [`vms/bridgevm/`](https://github.com/luxdao/node/tree/main/vms/bridgevm) | LP-6000 | Complete |
+| ThresholdVM (T-Chain) | [`vms/thresholdvm/`](https://github.com/luxdao/node/tree/main/vms/thresholdvm) | LP-6015 | Complete |
+| LP-333 Signer Management | [`vms/bridgevm/rpc.go`](https://github.com/luxdao/node/blob/main/vms/bridgevm/rpc.go) | LP-333 | Complete |
+| Threshold Crypto | [`lux.network/threshold`](https://github.com/luxdao/threshold) | LP-6015 | Complete |
+| Corona Signatures | [`vms/platformvm/warp/signature.go`](https://github.com/luxdao/node/blob/main/vms/platformvm/warp/signature.go) | Warp 1.5 | Complete |
+| Teleport Protocol | [`vms/platformvm/warp/teleport.go`](https://github.com/luxdao/node/blob/main/vms/platformvm/warp/teleport.go) | LP-6016 | Complete |
+| Bridge Contracts | [`lux.network/standard`](https://github.com/luxdao/standard) | LP-6000 | Complete |
 
 ## Architecture Overview
 
@@ -125,7 +125,7 @@ Source Chain                B-Chain                  T-Chain              Destin
 ### Bridge to Lux
 
 ```go
-import "github.com/luxfi/bridge/client"
+import "lux.network/bridge/client"
 
 // Create bridge client
 bridge, err := client.NewBridgeClient(client.Config{

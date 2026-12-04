@@ -5,7 +5,7 @@ description: Command-line tools for LX - installation, configuration, and usage 
 
 # LX Command Line Interface
 
-> **Specification**: [LP-9002 DEX API & RPC](https://github.com/luxfi/LPs/blob/main/LPs/lp-9002-dex-api-rpc-specification.md) | [Discussions](https://github.com/luxfi/LPs/discussions)
+> **Specification**: [LP-9002 DEX API & RPC](https://github.com/luxdao/LPs/blob/main/LPs/lp-9002-dex-api-rpc-specification.md) | [Discussions](https://github.com/luxdao/LPs/discussions)
 
 LX provides two primary command-line tools:
 
@@ -20,7 +20,7 @@ LX provides two primary command-line tools:
 
 ```bash
 # Clone and build
-git clone https://github.com/luxfi/dex.git
+git clone https://github.com/luxdao/dex.git
 cd dex
 make build
 
@@ -34,10 +34,10 @@ ls -la ./bin/
 
 ```bash
 # Download latest release (Linux)
-curl -L https://github.com/luxfi/dex/releases/latest/download/lx-dex-linux-amd64.tar.gz | tar xz
+curl -L https://github.com/luxdao/dex/releases/latest/download/lx-dex-linux-amd64.tar.gz | tar xz
 
 # Download latest release (macOS)
-curl -L https://github.com/luxfi/dex/releases/latest/download/lx-dex-darwin-arm64.tar.gz | tar xz
+curl -L https://github.com/luxdao/dex/releases/latest/download/lx-dex-darwin-arm64.tar.gz | tar xz
 
 # Move to PATH
 sudo mv lxd lux-cli /usr/local/bin/
@@ -51,7 +51,7 @@ lux-cli --version
 
 ```bash
 # macOS with Homebrew
-brew tap luxfi/tap
+brew tap lux.network/tap
 brew install lux-dex
 
 # Linux with apt
@@ -60,8 +60,8 @@ echo "deb [signed-by=/usr/share/keyrings/luxfi.gpg] https://apt.lux.network stab
 sudo apt update && sudo apt install lux-dex
 
 # With Go
-go install github.com/luxfi/dex/cmd/lxd@latest
-go install github.com/luxfi/dex/cmd/lux-cli@latest
+go install lux.network/dex/cmd/lxd@latest
+go install lux.network/dex/cmd/lux-cli@latest
 ```
 
 ## Shell Completion

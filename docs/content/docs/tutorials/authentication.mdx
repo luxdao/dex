@@ -87,7 +87,7 @@ curl -X POST http://localhost:8080/rpc \
 ### TypeScript
 
 ```typescript
-import { Client } from '@luxfi/trading';
+import { Client } from '@luxdao/trading';
 import crypto from 'crypto';
 
 // Method 1: SDK handles authentication
@@ -234,7 +234,7 @@ import (
     "strings"
     "time"
 
-    "github.com/luxfi/dex/sdk/go/lxdex"
+    "lux.network/dex/sdk/go/lxdex"
 )
 
 func main() {
@@ -340,7 +340,7 @@ curl -X POST http://localhost:8080/rpc \
 #### TypeScript
 
 ```typescript
-import { Client } from '@luxfi/trading';
+import { Client } from '@luxdao/trading';
 
 // Initialize with JWT
 const client = new Client({
@@ -412,7 +412,7 @@ import (
     "time"
 
     "github.com/golang-jwt/jwt/v5"
-    "github.com/luxfi/dex/sdk/go/lxdex"
+    "lux.network/dex/sdk/go/lxdex"
 )
 
 func main() {
@@ -457,7 +457,7 @@ WebSocket connections require authentication on connect.
 ### TypeScript
 
 ```typescript
-import { Client } from '@luxfi/trading';
+import { Client } from '@luxdao/trading';
 
 const client = new Client({
     wsUrl: 'wss://localhost:8081',
@@ -581,7 +581,7 @@ import (
     "time"
 
     "github.com/gorilla/websocket"
-    "github.com/luxfi/dex/sdk/go/lxdex"
+    "lux.network/dex/sdk/go/lxdex"
 )
 
 func main() {

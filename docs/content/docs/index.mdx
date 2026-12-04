@@ -7,7 +7,7 @@ description: Ultra-High Performance Decentralized Exchange - 434M+ orders/sec wi
 
 Ultra-high performance DEX with **434M+ orders/sec** on Apple Silicon.
 
-> **LP Specifications**: This implementation follows [LP-9000 DEX Series](https://github.com/luxfi/LPs/tree/main/LPs) - see [LP-9000](https://github.com/luxfi/LPs/blob/main/LPs/lp-9000-dex-core-specification.md), [LP-9001](https://github.com/luxfi/LPs/blob/main/LPs/lp-9001-dex-trading-engine.md), [LP-9002](https://github.com/luxfi/LPs/blob/main/LPs/lp-9002-dex-api-rpc-specification.md), [LP-9003](https://github.com/luxfi/LPs/blob/main/LPs/lp-9003-high-performance-dex-protocol.md)
+> **LP Specifications**: This implementation follows [LP-9000 DEX Series](https://github.com/luxdao/LPs/tree/main/LPs) - see [LP-9000](https://github.com/luxdao/LPs/blob/main/LPs/lp-9000-dex-core-specification.md), [LP-9001](https://github.com/luxdao/LPs/blob/main/LPs/lp-9001-dex-trading-engine.md), [LP-9002](https://github.com/luxdao/LPs/blob/main/LPs/lp-9002-dex-api-rpc-specification.md), [LP-9003](https://github.com/luxdao/LPs/blob/main/LPs/lp-9003-high-performance-dex-protocol.md)
 
 ## Overview
 
@@ -84,12 +84,12 @@ LX is a planet-scale, fully on-chain decentralized exchange built on Lux Network
 
 ```bash
 # From source
-git clone https://github.com/luxfi/dex
+git clone https://github.com/luxdao/dex
 cd dex
 make build
 
 # From release
-curl -L https://github.com/luxfi/dex/releases/latest/download/lx-dex-$(uname -s | tr '[:upper:]' '[:lower:]')-$(uname -m) -o lx-dex
+curl -L https://github.com/luxdao/dex/releases/latest/download/lx-dex-$(uname -s | tr '[:upper:]' '[:lower:]')-$(uname -m) -o lx-dex
 chmod +x lx-dex
 ./lx-dex
 ```
@@ -100,8 +100,8 @@ chmod +x lx-dex
 package main
 
 import (
-    "github.com/luxfi/dex/pkg/dex"
-    "github.com/luxfi/dex/pkg/types"
+    "lux.network/dex/pkg/dex"
+    "lux.network/dex/pkg/types"
 )
 
 func main() {
@@ -146,7 +146,7 @@ func main() {
 ### TypeScript/JavaScript
 
 ```typescript
-import { DEX } from '@luxfi/trading'
+import { DEX } from '@luxdao/trading'
 
 const dex = await DEX({
   rpcUrl: 'https://api.lux.network/rpc',
@@ -180,7 +180,7 @@ order = dex.place_order(
 ### Go
 
 ```go
-import "github.com/luxfi/dex/sdk"
+import "lux.network/dex/sdk"
 
 client := sdk.NewClient(&sdk.Config{
     Endpoint: "https://dex.lux.network",
@@ -234,6 +234,6 @@ Proprietary - See LICENSE file
 
 ## Support
 
-- [GitHub Issues](https://github.com/luxfi/dex/issues)
+- [GitHub Issues](https://github.com/luxdao/dex/issues)
 - [Documentation](https://docs.lux.network/dex)
 - Email: devs@lux.network

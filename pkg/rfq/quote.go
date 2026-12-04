@@ -10,8 +10,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/geth/common"
+	"lux.network/crypto"
+	"lux.network/geth/common"
 )
 
 // Quote / QuoteBook errors. All are deterministic rejects: a bad quote is refused

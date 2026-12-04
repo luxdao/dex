@@ -21,8 +21,8 @@ import (
 	"encoding/binary"
 	"testing"
 
-	"github.com/luxfi/database/memdb"
-	"github.com/luxfi/dex/pkg/zapwire"
+	"lux.network/database/memdb"
+	"lux.network/dex/pkg/zapwire"
 )
 
 // asset ids for the test market (full 32-byte injective ids; the uint64 LABEL is

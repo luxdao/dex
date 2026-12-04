@@ -16,8 +16,8 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/luxfi/dex/pkg/zapwire"
-	"github.com/luxfi/rpc"
+	"lux.network/dex/pkg/zapwire"
+	"lux.network/rpc"
 )
 
 // Venue is the protocol-neutral seam between a wire front-end (FIX in pkg/fix, WS
@@ -49,7 +49,7 @@ type Venue interface {
 // the matcher would not rest, or a cancel of an unknown order).
 var ErrRejected = fmt.Errorf("venue: rejected")
 
-// zapVenue is the production Venue: a dex_* ZAP client over github.com/luxfi/rpc,
+// zapVenue is the production Venue: a dex_* ZAP client over lux.network/rpc,
 // dialing the SAME rpc.Listen socket dchain.VM.RegisterDEX serves and the SAME
 // socket the 0x9010 precompile (engine_zap) and the chains/dexvm proxy dial. It
 // holds no matcher state — every call is a frozen zapwire frame to the venue.

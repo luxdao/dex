@@ -1,4 +1,4 @@
-module github.com/luxfi/dex
+module lux.network/dex
 
 go 1.26.8
 
@@ -9,17 +9,17 @@ require (
 	github.com/btcsuite/btcd/chaincfg/chainhash v1.1.0
 	github.com/google/uuid v1.6.0
 	github.com/gorilla/websocket v1.5.4-0.20250319132907-e064f32e3674
-	github.com/luxfi/consensus v1.36.3
-	github.com/luxfi/crypto v1.20.2
-	github.com/luxfi/database v1.21.1
-	github.com/luxfi/geth v1.20.1
-	github.com/luxfi/ids v1.3.2
-	github.com/luxfi/log v1.4.3
-	github.com/luxfi/pq v1.1.0
-	github.com/luxfi/rpc v1.1.0
-	github.com/luxfi/runtime v1.3.1
-	github.com/luxfi/version v1.0.1
-	github.com/luxfi/vm v1.3.6
+	lux.network/consensus v1.36.96
+	lux.network/crypto v1.20.14
+	lux.network/database v1.21.6
+	lux.network/geth v1.20.4
+	lux.network/ids v1.3.5
+	lux.network/log v1.6.4
+	lux.network/pq v1.1.3
+	lux.network/rpc v1.1.3
+	lux.network/runtime v1.3.3
+	lux.network/version v1.1.3
+	lux.network/vm v1.3.22
 	github.com/shopspring/decimal v1.4.0
 	github.com/stretchr/testify v1.11.1
 	golang.org/x/crypto v0.52.0
@@ -92,33 +92,33 @@ require (
 	github.com/klauspost/crc32 v1.3.0 // indirect
 	github.com/kr/pretty v0.3.1 // indirect
 	github.com/kr/text v0.2.0 // indirect
-	github.com/luxfi/accel v1.2.4 // indirect
-	github.com/luxfi/age v1.6.0 // indirect
-	github.com/luxfi/api v1.1.3 // indirect
-	github.com/luxfi/atomic v1.0.0 // indirect
-	github.com/luxfi/cache v1.3.1 // indirect
-	github.com/luxfi/compress v0.1.1 // indirect
-	github.com/luxfi/concurrent v0.1.1 // indirect
-	github.com/luxfi/constants v1.6.5 // indirect
-	github.com/luxfi/container v0.2.1 // indirect
-	github.com/luxfi/crypto/ipa v1.2.4 // indirect
-	github.com/luxfi/filesystem v0.0.1 // indirect
-	github.com/luxfi/math v1.5.1 // indirect
-	github.com/luxfi/math/big v0.1.0 // indirect
-	github.com/luxfi/mdns v0.1.1 // indirect
-	github.com/luxfi/metric v1.8.1 // indirect
-	github.com/luxfi/mock v0.1.1 // indirect
-	github.com/luxfi/p2p v1.22.1 // indirect
-	github.com/luxfi/proto v1.4.2 // indirect
-	github.com/luxfi/resource v0.1.1 // indirect
-	github.com/luxfi/sampler v1.1.0 // indirect
-	github.com/luxfi/threshold v1.12.3 // indirect
-	github.com/luxfi/upgrade v1.0.3 // indirect
-	github.com/luxfi/utils v1.3.1 // indirect
-	github.com/luxfi/validators v1.3.1 // indirect
-	github.com/luxfi/warp v1.24.1 // indirect
-	github.com/luxfi/zap v1.2.6 // indirect
-	github.com/luxfi/zapdb v1.10.6 // indirect
+	lux.network/accel v1.3.4 // indirect
+	lux.network/age v1.6.1 // indirect
+	lux.network/api v1.1.3 // indirect
+	lux.network/atomic v1.1.1 // indirect
+	lux.network/cache v1.3.6 // indirect
+	lux.network/compress v0.1.4 // indirect
+	lux.network/concurrent v0.1.3 // indirect
+	lux.network/constants v1.6.6 // indirect
+	lux.network/container v0.2.6 // indirect
+	lux.network/crypto/ipa v1.2.5 // indirect
+	lux.network/filesystem v0.1.2 // indirect
+	lux.network/math v1.5.4 // indirect
+	lux.network/math/big v0.1.1 // indirect
+	lux.network/mdns v0.2.2 // indirect
+	lux.network/metric v1.11.4 // indirect
+	lux.network/mock v0.2.1 // indirect
+	lux.network/p2p v1.22.4 // indirect
+	lux.network/proto v1.4.13 // indirect
+	lux.network/resource v0.1.1 // indirect
+	lux.network/sampler v1.2.1 // indirect
+	lux.network/threshold v1.12.17 // indirect
+	lux.network/upgrade v1.0.3 // indirect
+	lux.network/utils v1.3.4 // indirect
+	lux.network/validators v1.3.6 // indirect
+	lux.network/warp v1.24.3 // indirect
+	lux.network/zap v1.2.12 // indirect
+	lux.network/zapdb v1.10.8 // indirect
 	github.com/mattn/go-colorable v0.1.15 // indirect
 	github.com/mattn/go-isatty v0.0.22 // indirect
 	github.com/miekg/dns v1.1.72 // indirect

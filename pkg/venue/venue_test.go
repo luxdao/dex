@@ -9,8 +9,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/luxfi/dex/pkg/zapwire"
-	"github.com/luxfi/rpc"
+	"lux.network/dex/pkg/zapwire"
+	"lux.network/rpc"
 )
 
 // fakeDEX stands up a real rpc.Listen server with canned dex_* handlers, so the

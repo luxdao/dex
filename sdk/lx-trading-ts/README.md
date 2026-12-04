@@ -1,4 +1,4 @@
-# @luxfi/trading - TypeScript SDK
+# @luxdao/trading - TypeScript SDK
 
 High-frequency trading SDK with unified liquidity aggregation for TypeScript/Node.js.
 
@@ -15,14 +15,14 @@ High-frequency trading SDK with unified liquidity aggregation for TypeScript/Nod
 ## Installation
 
 ```bash
-npm install @luxfi/trading
+npm install @luxdao/trading
 ```
 
 ## Quick Start
 
 ```typescript
 import Decimal from 'decimal.js';
-import { Client, Config, NativeVenueConfig, CcxtConfig } from '@luxfi/trading';
+import { Client, Config, NativeVenueConfig, CcxtConfig } from '@luxdao/trading';
 
 async function main() {
   // Build config programmatically
@@ -61,7 +61,7 @@ main();
 ### Programmatic
 
 ```typescript
-import { Config, NativeVenueConfig, CcxtConfig, HummingbotConfig } from '@luxfi/trading';
+import { Config, NativeVenueConfig, CcxtConfig, HummingbotConfig } from '@luxdao/trading';
 import Decimal from 'decimal.js';
 
 const config = new Config()
@@ -105,7 +105,7 @@ const config = new Config()
 ### From Object
 
 ```typescript
-import { Config, type ConfigData } from '@luxfi/trading';
+import { Config, type ConfigData } from '@luxdao/trading';
 
 const data: ConfigData = {
   general: {
@@ -154,7 +154,7 @@ import {
   sharpeRatio,
   valueAtRisk,
   conditionalVaR,
-} from '@luxfi/trading';
+} from '@luxdao/trading';
 
 // Options pricing
 const callPrice = blackScholes(100, 100, 1, 0.05, 0.2, 'call');
@@ -178,7 +178,7 @@ console.log(`CVaR 95%: ${(conditionalVaR(returns, 0.95) * 100).toFixed(2)}%`);
 
 ```typescript
 import Decimal from 'decimal.js';
-import { Client, Config, TwapExecutor, VwapExecutor, IcebergExecutor, Side } from '@luxfi/trading';
+import { Client, Config, TwapExecutor, VwapExecutor, IcebergExecutor, Side } from '@luxdao/trading';
 
 const client = new Client(config);
 await client.connect();
@@ -221,7 +221,7 @@ const icebergOrders = await iceberg.execute();
 
 ```typescript
 import Decimal from 'decimal.js';
-import { RiskManager, RiskError, Side, createMarketOrder } from '@luxfi/trading';
+import { RiskManager, RiskError, Side, createMarketOrder } from '@luxdao/trading';
 
 const risk = new RiskManager({
   enabled: true,
@@ -317,5 +317,5 @@ class Client {
 
 - [LX DEX](https://dex.lux.network)
 - [Documentation](https://dex.lux.network/docs/sdk/typescript)
-- [GitHub](https://github.com/luxfi/dex)
-- [Python SDK](https://github.com/luxfi/dex/tree/main/sdk/lx-trading-py)
+- [GitHub](https://github.com/luxdao/dex)
+- [Python SDK](https://github.com/luxdao/dex/tree/main/sdk/lx-trading-py)

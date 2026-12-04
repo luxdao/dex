@@ -10,7 +10,7 @@ The `Client` class is the main entry point for interacting with LX. For simple u
 ## Quick Start
 
 ```typescript
-import { DEX } from '@luxfi/trading'
+import { DEX } from '@luxdao/trading'
 
 // Simple initialization with DEX factory
 const dex = await DEX({ rpcUrl: 'http://localhost:8080/rpc' })
@@ -22,7 +22,7 @@ const order = await dex.limitBuy('BTC-USD', '1.0', '50000')
 ## Advanced Initialization
 
 ```typescript
-import { Client, ClientConfig } from '@luxfi/trading'
+import { Client, ClientConfig } from '@luxdao/trading'
 
 const client = new Client({
   rpcUrl: 'http://localhost:8080/rpc',
@@ -65,7 +65,7 @@ interface ClientConfig {
 ### Full Configuration Example
 
 ```typescript
-import { Client } from '@luxfi/trading'
+import { Client } from '@luxdao/trading'
 
 const client = new Client({
   // API endpoints
@@ -91,7 +91,7 @@ const client = new Client({
 ### Configuration Factory Pattern
 
 ```typescript
-import { Client, ClientConfig } from '@luxfi/trading'
+import { Client, ClientConfig } from '@luxdao/trading'
 
 type Environment = 'development' | 'testnet' | 'production'
 
@@ -134,7 +134,7 @@ const client = new Client(createConfig(env))
 The WebSocket connection must be explicitly established for real-time subscriptions:
 
 ```typescript
-import { Client } from '@luxfi/trading'
+import { Client } from '@luxdao/trading'
 
 async function setupClient(): Promise<Client> {
   const client = new Client({
@@ -163,7 +163,7 @@ function cleanup(client: Client): void {
 ### Connection State Management
 
 ```typescript
-import { Client, ClientConfig } from '@luxfi/trading'
+import { Client, ClientConfig } from '@luxdao/trading'
 
 class TradingBot {
   private client: Client
@@ -212,7 +212,7 @@ The main client exposes specialized sub-clients for different operations:
 ### MarketDataClient
 
 ```typescript
-import { Client } from '@luxfi/trading'
+import { Client } from '@luxdao/trading'
 
 const client = new Client({
   rpcUrl: 'http://localhost:8080/rpc'
@@ -231,7 +231,7 @@ console.log('24h Low:', stats.low24h)
 ### LiquidationMonitor
 
 ```typescript
-import { Client, LiquidationInfo } from '@luxfi/trading'
+import { Client, LiquidationInfo } from '@luxdao/trading'
 
 async function monitorLiquidations(): Promise<void> {
   const client = new Client({
@@ -260,7 +260,7 @@ async function monitorLiquidations(): Promise<void> {
 ### Ping Test
 
 ```typescript
-import { Client } from '@luxfi/trading'
+import { Client } from '@luxdao/trading'
 
 async function checkHealth(client: Client): Promise<boolean> {
   try {
@@ -276,7 +276,7 @@ async function checkHealth(client: Client): Promise<boolean> {
 ### Node Information
 
 ```typescript
-import { Client, NodeInfo } from '@luxfi/trading'
+import { Client, NodeInfo } from '@luxdao/trading'
 
 async function getNodeStatus(client: Client): Promise<NodeInfo> {
   const info = await client.getInfo()
@@ -296,7 +296,7 @@ async function getNodeStatus(client: Client): Promise<NodeInfo> {
 For applications that need a single shared client instance:
 
 ```typescript
-import { Client, ClientConfig } from '@luxfi/trading'
+import { Client, ClientConfig } from '@luxdao/trading'
 
 class DexClientSingleton {
   private static instance: Client | null = null
@@ -344,7 +344,7 @@ const client = DexClientSingleton.getInstance()
 
 ```tsx
 import React, { createContext, useContext, useEffect, useState, ReactNode } from 'react'
-import { Client, ClientConfig } from '@luxfi/trading'
+import { Client, ClientConfig } from '@luxdao/trading'
 
 interface DexContextType {
   client: Client | null
@@ -439,7 +439,7 @@ function App(): JSX.Element {
 The client provides static utility methods:
 
 ```typescript
-import { Client } from '@luxfi/trading'
+import { Client } from '@luxdao/trading'
 
 // Format price with decimals
 const formattedPrice = Client.formatPrice(50123.456789, 2)

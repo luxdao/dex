@@ -10,10 +10,10 @@ import (
 	"sort"
 	"testing"
 
-	"github.com/luxfi/consensus/engine/chain/block"
-	"github.com/luxfi/database/memdb"
-	"github.com/luxfi/dex/pkg/zapwire"
-	"github.com/luxfi/log"
+	"lux.network/consensus/engine/chain/block"
+	"lux.network/database/memdb"
+	"lux.network/dex/pkg/zapwire"
+	"lux.network/log"
 )
 
 // settlement_identity_test.go is the PERMANENT REGRESSION suite for the custody

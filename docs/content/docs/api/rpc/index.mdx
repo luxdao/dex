@@ -395,7 +395,7 @@ See [WebSocket API](/docs/api/websocket) for subscription details.
 ### Go
 
 ```go
-import "github.com/luxfi/dex/sdk/go/rpc"
+import "lux.network/dex/sdk/go/rpc"
 
 client := rpc.NewClient("https://api.lux.network/rpc", apiKey, apiSecret)
 order, err := client.PlaceOrder(ctx, &rpc.PlaceOrderParams{
@@ -410,7 +410,7 @@ order, err := client.PlaceOrder(ctx, &rpc.PlaceOrderParams{
 ### TypeScript
 
 ```typescript
-import { LXRPCClient } from '@luxfi/trading';
+import { LXRPCClient } from '@luxdao/trading';
 
 const client = new LXRPCClient({
   endpoint: 'https://api.lux.network/rpc',

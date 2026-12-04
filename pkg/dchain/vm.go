@@ -10,21 +10,21 @@ import (
 	"sync"
 	"time"
 
-	"github.com/luxfi/consensus/engine/chain/block"
-	"github.com/luxfi/database"
-	"github.com/luxfi/database/versiondb"
-	"github.com/luxfi/dex/pkg/dex"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/log"
-	"github.com/luxfi/rpc"
-	"github.com/luxfi/runtime"
-	"github.com/luxfi/version"
-	luxvm "github.com/luxfi/vm"
+	"lux.network/consensus/engine/chain/block"
+	"lux.network/database"
+	"lux.network/database/versiondb"
+	"lux.network/dex/pkg/dex"
+	"lux.network/ids"
+	"lux.network/log"
+	"lux.network/rpc"
+	"lux.network/runtime"
+	"lux.network/version"
+	luxvm "lux.network/vm"
 )
 
 // vm.go is the standalone D-Chain DEX VM: an implementation of
-// block.ChainVM (== github.com/luxfi/vm/chain.ChainVM) served as an OS process by
-// github.com/luxfi/vm/rpc.Serve — the same ZAP plugin harness lux/evm boots
+// block.ChainVM (== lux.network/vm/chain.ChainVM) served as an OS process by
+// lux.network/vm/rpc.Serve — the same ZAP plugin harness lux/evm boots
 // through. rpc.Serve opens the chain's badgerdb/zapdb at ChainDataDir/db and
 // hands it to Initialize as init.DB; the VM treats that as its sole authoritative
 // store.
@@ -638,7 +638,7 @@ func (vm *VM) NewHTTPHandler(ctx context.Context) (http.Handler, error) { return
 // /v1/dex/dex/dex_submit reaches the matcher through the node's own router —
 // the in-luxd ingestion seam (ingest.go). This is how an order enters the native
 // VM: submitTx -> mempool -> consensus -> Verify-match. The plugin transport
-// (github.com/luxfi/vm/rpc) serves these handlers from a local http.Server inside
+// (lux.network/vm/rpc) serves these handlers from a local http.Server inside
 // the plugin process and the node reverse-proxies to it.
 func (vm *VM) CreateHandlers(ctx context.Context) (map[string]http.Handler, error) {
 	return vm.httpHandlers(), nil

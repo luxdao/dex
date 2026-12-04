@@ -6,8 +6,8 @@ package dchain
 import (
 	"testing"
 
-	"github.com/luxfi/constants"
-	"github.com/luxfi/ids"
+	"lux.network/constants"
+	"lux.network/ids"
 )
 
 // canonicalVMIDCB58 is the D-Chain's vmID in the encoding the node's plugin
@@ -21,7 +21,7 @@ import (
 const canonicalVMIDCB58 = "mDVT5EWMumBp3LCqvKwuyZQeY1VXr1jvjGNAt8nL4UFiXvqXr"
 
 // TestVMID_IsCanonicalAndStable checks the two declarations of the D-Chain's
-// vmID are one value. This repo declares VMID beside the Factory; luxfi/
+// vmID are one value. This repo declares VMID beside the Factory; lux.network/
 // constants declares DexVMID, and genesis writes THAT into the CreateChainTx.
 // Nothing makes them agree. If this repo's literal moves, a node looks for a
 // plugin under one name while genesis named the other, and the chain simply
@@ -35,8 +35,8 @@ func TestVMID_IsCanonicalAndStable(t *testing.T) {
 		t.Fatalf("VMID CB58 = %q, want %q\n"+
 			"A vmID cannot change after a chain is created with it. If this is an\n"+
 			"intentional pre-launch change, every declaration must move together:\n"+
-			"  luxfi/constants  vm_ids.go DexVMID\n"+
-			"  luxfi/dex        pkg/dchain/factory.go VMID, this test",
+			"  lux.network/constants  vm_ids.go DexVMID\n"+
+			"  lux.network/dex        pkg/dchain/factory.go VMID, this test",
 			got, canonicalVMIDCB58)
 	}
 	if VMID == ids.Empty {

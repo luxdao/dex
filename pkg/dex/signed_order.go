@@ -8,8 +8,8 @@ import (
 	"errors"
 	"math"
 
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/geth/common"
+	"lux.network/crypto"
+	"lux.network/geth/common"
 )
 
 // SignedOrder is an Order, the auth SCOPE the signature is valid within, and an

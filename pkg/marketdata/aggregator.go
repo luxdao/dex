@@ -9,9 +9,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/luxfi/database"
-	"github.com/luxfi/dex/pkg/dex"
-	"github.com/luxfi/log"
+	"lux.network/database"
+	"lux.network/dex/pkg/dex"
+	"lux.network/log"
 )
 
 // Aggregator collects trades and generates OHLCV data

@@ -19,7 +19,7 @@
 ### Initial Setup
 ```bash
 # Clone repository
-git clone https://github.com/luxfi/dex.git
+git clone https://github.com/luxdao/dex.git
 cd dex
 
 # Install dependencies
@@ -361,5 +361,5 @@ go test -race ./pkg/lx/
 
 ### Community
 - Discord: [discord.gg/luxfi](https://discord.gg/luxfi)
-- GitHub Issues: [github.com/luxfi/dex/issues](https://github.com/luxfi/dex/issues)
+- GitHub Issues: [lux.network/dex/issues](https://github.com/luxdao/dex/issues)
 - Twitter: [@luxfi](https://twitter.com/luxfi)

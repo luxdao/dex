@@ -27,9 +27,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/dex/pkg/htlc"
-	"github.com/luxfi/geth/common"
+	"lux.network/crypto"
+	"lux.network/dex/pkg/htlc"
+	"lux.network/geth/common"
 )
 
 // Coordination errors at the relay boundary.

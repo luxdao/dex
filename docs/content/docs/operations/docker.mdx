@@ -13,16 +13,16 @@ This guide covers deploying LX using Docker, Docker Compose, and Kubernetes.
 
 | Image | Description | Size |
 |-------|-------------|------|
-| `ghcr.io/luxfi/dex:latest` | Standard image | ~50MB |
+| `oci.hanzo.ai/luxdao/dex:latest` | Standard image | ~50MB |
 
 ### Pull Images
 
 ```bash
 # Latest stable
-docker pull ghcr.io/luxfi/dex:latest
+docker pull oci.hanzo.ai/luxdao/dex:latest
 
 # Specific version
-docker pull ghcr.io/luxfi/dex:v1.0.0
+docker pull oci.hanzo.ai/luxdao/dex:v1.0.0
 ```
 
 ## Dockerfile
@@ -168,7 +168,7 @@ volumes:
 # compose.yml
 services:
   lxdex-node-0:
-    image: ghcr.io/luxfi/dex:v1.0.0
+    image: oci.hanzo.ai/luxdao/dex:v1.0.0
     container_name: lxdex-node-0
     hostname: lxdex-node-0
     ports:
@@ -208,7 +208,7 @@ services:
     restart: always
 
   lxdex-node-1:
-    image: ghcr.io/luxfi/dex:v1.0.0
+    image: oci.hanzo.ai/luxdao/dex:v1.0.0
     container_name: lxdex-node-1
     hostname: lxdex-node-1
     ports:
@@ -232,7 +232,7 @@ services:
     restart: always
 
   lxdex-node-2:
-    image: ghcr.io/luxfi/dex:v1.0.0
+    image: oci.hanzo.ai/luxdao/dex:v1.0.0
     container_name: lxdex-node-2
     hostname: lxdex-node-2
     ports:
@@ -536,7 +536,7 @@ spec:
               topologyKey: kubernetes.io/hostname
       containers:
         - name: lxdex
-          image: ghcr.io/luxfi/dex:v1.0.0
+          image: oci.hanzo.ai/luxdao/dex:v1.0.0
           imagePullPolicy: Always
           command: ["/usr/local/bin/luxd"]
           args:
@@ -795,7 +795,7 @@ helm upgrade lxdex lux/lxdex \
 replicaCount: 3
 
 image:
-  repository: ghcr.io/luxfi/dex
+  repository: oci.hanzo.ai/luxdao/dex
   tag: v1.0.0
   pullPolicy: Always
 

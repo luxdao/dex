@@ -7,7 +7,7 @@
 // across the three execution engines for the same order sequence:
 //
 //	1. pure-Go    : dex.OrderBook (the canonical Go/CPU reference matcher that
-//	                lives in luxfi/dex — the d-chain's matcher)
+//	                lives in lux.network/dex — the d-chain's matcher)
 //	2. CPU/C++    : orderBookMatchStepCPU — the Go port of the canonical C++ oracle
 //	                (dex_cpu_oracle.hpp), uint256, byte-equal to the C++ backend
 //	3. GPU        : OrderBookMatch via the loaded plugin (Metal locally), uint256,
@@ -35,7 +35,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/luxfi/dex/pkg/dex"
+	"lux.network/dex/pkg/dex"
 )
 
 // u256ToU64 collapses a uint256 to uint64, asserting the high 192 bits are

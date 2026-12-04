@@ -12,8 +12,8 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/luxfi/dex/pkg/dex"
-	"github.com/luxfi/dex/pkg/zapwire"
+	"lux.network/dex/pkg/dex"
+	"lux.network/dex/pkg/zapwire"
 )
 
 // read.go is the D-Chain's READ surface: dex_get_* query endpoints that return

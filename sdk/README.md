@@ -16,8 +16,8 @@ LX Trading SDK provides a unified interface for trading across:
 |----------|---------|-----------|------------|
 | Rust | `lx-trading` | `lx-trading-core/` | 5M+ msgs/sec |
 | C++ | `lx-trading` | `~/work/luxcpp/dex/sdk/trading-cpp/` | 10M+ msgs/sec |
-| Go | `github.com/luxfi/trading` | `lx-trading-go/` | 1M+ msgs/sec |
-| TypeScript | `@luxfi/trading` | `lx-trading-ts/` | 100K+ msgs/sec |
+| Go | `lux.network/trading` | `lx-trading-go/` | 1M+ msgs/sec |
+| TypeScript | `@luxdao/trading` | `lx-trading-ts/` | 100K+ msgs/sec |
 | Python | `lx-trading` | `lx-trading-py/` | 50K+ msgs/sec |
 
 ## Features
@@ -83,7 +83,7 @@ package main
 
 import (
     "fmt"
-    "github.com/luxfi/trading"
+    "lux.network/trading"
     "github.com/shopspring/decimal"
 )
 
@@ -109,7 +109,7 @@ func main() {
 ### TypeScript
 
 ```typescript
-import { Client, Config, NativeVenueConfig, CcxtConfig } from '@luxfi/trading';
+import { Client, Config, NativeVenueConfig, CcxtConfig } from '@luxdao/trading';
 import Decimal from 'decimal.js';
 
 const config = new Config()
@@ -316,12 +316,12 @@ pip install lx-trading
 
 ### Go
 ```bash
-go get github.com/luxfi/trading
+go get lux.network/trading
 ```
 
 ### TypeScript/Node.js
 ```bash
-npm install @luxfi/trading
+npm install @luxdao/trading
 ```
 
 ### Rust
@@ -340,5 +340,5 @@ target_link_libraries(myapp lx::trading)
 
 - [LX DEX](https://dex.lux.network)
 - [Documentation](https://dex.lux.network/docs/sdk)
-- [GitHub](https://github.com/luxfi/dex)
+- [GitHub](https://github.com/luxdao/dex)
 - [Discord](https://discord.gg/luxfi)

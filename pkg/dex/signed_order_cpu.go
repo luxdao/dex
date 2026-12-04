@@ -4,8 +4,8 @@
 package dex
 
 import (
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/geth/common"
+	"lux.network/crypto"
+	"lux.network/geth/common"
 )
 
 // verifyOrdersCPU is the per-order ecrecover oracle used by the test as the

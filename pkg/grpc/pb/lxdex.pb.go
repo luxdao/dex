@@ -2276,7 +2276,7 @@ const file_proto_lxdex_proto_rawDesc = "" +
 	"\fGetPositions\x12\x1a.lxdex.GetPositionsRequest\x1a\x1b.lxdex.GetPositionsResponse\x129\n" +
 	"\vGetNodeInfo\x12\x19.lxdex.GetNodeInfoRequest\x1a\x0f.lxdex.NodeInfo\x12;\n" +
 	"\bGetPeers\x12\x16.lxdex.GetPeersRequest\x1a\x17.lxdex.GetPeersResponse\x12/\n" +
-	"\x04Ping\x12\x12.lxdex.PingRequest\x1a\x13.lxdex.PingResponseB\"Z github.com/luxfi/dex/pkg/grpc/pbb\x06proto3"
+	"\x04Ping\x12\x12.lxdex.PingRequest\x1a\x13.lxdex.PingResponseB\"Z lux.network/dex/pkg/grpc/pbb\x06proto3"
 
 var (
 	file_proto_lxdex_proto_rawDescOnce sync.Once

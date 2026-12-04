@@ -7,7 +7,7 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/luxfi/ids"
+	"lux.network/ids"
 )
 
 // state.go is the D-side lifecycle, built so the bug class is UNWRITABLE rather

@@ -13,11 +13,11 @@ import (
 
 	"golang.org/x/crypto/sha3"
 
-	"github.com/luxfi/consensus/engine/chain/block"
-	"github.com/luxfi/database/memdb"
-	"github.com/luxfi/dex/pkg/dex"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/log"
+	"lux.network/consensus/engine/chain/block"
+	"lux.network/database/memdb"
+	"lux.network/dex/pkg/dex"
+	"lux.network/ids"
+	"lux.network/log"
 )
 
 // genesis_test.go is the golden vector for the D-Chain's height-0 block.
@@ -79,7 +79,7 @@ const (
 // The three chain-creation documents below are the bytes actually recorded in each
 // fleet's P-Chain CreateChainTx — recovered from the tx and confirmed byte for byte
 // against each pod's own /data/genesis.json dChainGenesis field, two independent
-// sources. They are NOT the dchain.json in the luxfi/genesis module: that file
+// sources. They are NOT the dchain.json in the lux.network/genesis module: that file
 // appends a "chainId" out of sort order and drops the trailing newline, and it
 // created none of these chains. The module file is the binary's idea of the
 // configuration; these are the chain's.
@@ -216,7 +216,7 @@ type fleet struct {
 // and a transcription error in one is invisible by inspection: the em dash is six
 // ASCII characters, the trailing newline is present on two of the three fleets and
 // absent on the third, and devnet's on-chain document is the same LENGTH as the
-// luxfi/genesis module file it is not. These sha256 values were taken from the
+// lux.network/genesis module file it is not. These sha256 values were taken from the
 // bytes recovered from each fleet's P-Chain CreateChainTx, so they hold the
 // literals to the record rather than to each other.
 var fleets = []fleet{
@@ -256,7 +256,7 @@ func TestGenesisBindsCreationDocument(t *testing.T) {
 
 		// The digest is pinned separately from the genesis id so a bad transcription
 		// of the document is distinguishable from a change in the derivation. It is
-		// also the only honest identity check: devnet's document and the luxfi/genesis
+		// also the only honest identity check: devnet's document and the lux.network/genesis
 		// module's are both 375 bytes and are not the same bytes.
 		if got := GenesisDigest(doc); hex.EncodeToString(got[:]) != f.digest {
 			t.Errorf("%s: creation document digest = %x, want %s", f.name, got, f.digest)

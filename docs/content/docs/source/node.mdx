@@ -5,14 +5,14 @@ description: Lux blockchain node implementation - VMs, consensus integration, ne
 
 # Node Repository
 
-**Repository**: [github.com/luxfi/node](https://github.com/luxfi/node)
+**Repository**: [lux.network/node](https://github.com/luxdao/node)
 
 The core Lux blockchain node implementation. Contains all virtual machines, network layer, database, and chain management.
 
 ## Repository Structure
 
 ```
-github.com/luxfi/node/
+lux.network/node/
 ├── api/                    # RPC API implementations
 │   ├── admin/              # Admin API
 │   ├── auth/               # Authentication
@@ -57,7 +57,7 @@ github.com/luxfi/node/
 ## Virtual Machines
 
 ### D-Chain (Platform VM)
-**Location**: [`vms/platformvm/`](https://github.com/luxfi/node/tree/main/vms/platformvm)
+**Location**: [`vms/platformvm/`](https://github.com/luxdao/node/tree/main/vms/platformvm)
 
 Platform chain for staking, validation, and network governance.
 
@@ -80,7 +80,7 @@ vms/platformvm/
 ```
 
 ### X-Chain (Exchange VM)
-**Location**: [`vms/exchangevm/`](https://github.com/luxfi/node/tree/main/vms/exchangevm)
+**Location**: [`vms/exchangevm/`](https://github.com/luxdao/node/tree/main/vms/exchangevm)
 
 UTXO-based asset exchange for native token transfers.
 
@@ -94,7 +94,7 @@ vms/exchangevm/
 ```
 
 ### C-Chain (EVM)
-**Location**: [`vms/cchainvm/`](https://github.com/luxfi/node/tree/main/vms/cchainvm)
+**Location**: [`vms/cchainvm/`](https://github.com/luxdao/node/tree/main/vms/cchainvm)
 
 EVM-compatible smart contract chain.
 
@@ -107,7 +107,7 @@ vms/cchainvm/
 ```
 
 ### B-Chain (Bridge VM)
-**Location**: [`vms/bridgevm/`](https://github.com/luxfi/node/tree/main/vms/bridgevm)
+**Location**: [`vms/bridgevm/`](https://github.com/luxdao/node/tree/main/vms/bridgevm)
 
 MPC-based cross-chain bridge operations.
 
@@ -141,7 +141,7 @@ type SignerInfo struct {
 ```
 
 ### T-Chain (Threshold VM)
-**Location**: [`vms/thresholdvm/`](https://github.com/luxfi/node/tree/main/vms/thresholdvm)
+**Location**: [`vms/thresholdvm/`](https://github.com/luxdao/node/tree/main/vms/thresholdvm)
 
 Threshold cryptography operations for MPC.
 
@@ -154,7 +154,7 @@ vms/thresholdvm/
 ```
 
 ### Q-Chain (Quantum VM)
-**Location**: [`vms/quantumvm/`](https://github.com/luxfi/node/tree/main/vms/quantumvm)
+**Location**: [`vms/quantumvm/`](https://github.com/luxdao/node/tree/main/vms/quantumvm)
 
 Post-quantum cryptography chain.
 
@@ -166,7 +166,7 @@ vms/quantumvm/
 ```
 
 ### Z-Chain (ZK VM)
-**Location**: [`vms/zkvm/`](https://github.com/luxfi/node/tree/main/vms/zkvm)
+**Location**: [`vms/zkvm/`](https://github.com/luxdao/node/tree/main/vms/zkvm)
 
 Zero-knowledge proof verification.
 
@@ -183,24 +183,24 @@ vms/zkvm/
 ### Core Node
 | File | Description |
 |------|-------------|
-| [`app/main.go`](https://github.com/luxfi/node/blob/main/app/main.go) | Node entry point |
-| [`chains/manager.go`](https://github.com/luxfi/node/blob/main/chains/manager.go) | Chain lifecycle |
-| [`network/network.go`](https://github.com/luxfi/node/blob/main/network/network.go) | P2P networking |
-| [`database/manager.go`](https://github.com/luxfi/node/blob/main/database/manager.go) | Storage layer |
+| [`app/main.go`](https://github.com/luxdao/node/blob/main/app/main.go) | Node entry point |
+| [`chains/manager.go`](https://github.com/luxdao/node/blob/main/chains/manager.go) | Chain lifecycle |
+| [`network/network.go`](https://github.com/luxdao/node/blob/main/network/network.go) | P2P networking |
+| [`database/manager.go`](https://github.com/luxdao/node/blob/main/database/manager.go) | Storage layer |
 
 ### Platform VM
 | File | Description |
 |------|-------------|
-| [`vms/platformvm/vm.go`](https://github.com/luxfi/node/blob/main/vms/platformvm/vm.go) | Platform VM core |
-| [`vms/platformvm/validators/manager.go`](https://github.com/luxfi/node/blob/main/vms/platformvm/validators/manager.go) | Validator management |
-| [`vms/platformvm/warp/signature.go`](https://github.com/luxfi/node/blob/main/vms/platformvm/warp/signature.go) | Warp signatures |
+| [`vms/platformvm/vm.go`](https://github.com/luxdao/node/blob/main/vms/platformvm/vm.go) | Platform VM core |
+| [`vms/platformvm/validators/manager.go`](https://github.com/luxdao/node/blob/main/vms/platformvm/validators/manager.go) | Validator management |
+| [`vms/platformvm/warp/signature.go`](https://github.com/luxdao/node/blob/main/vms/platformvm/warp/signature.go) | Warp signatures |
 
 ### Warp Messaging
 | File | Description |
 |------|-------------|
-| [`vms/platformvm/warp/message.go`](https://github.com/luxfi/node/blob/main/vms/platformvm/warp/message.go) | Message types |
-| [`vms/platformvm/warp/validator.go`](https://github.com/luxfi/node/blob/main/vms/platformvm/warp/validator.go) | Validator data |
-| [`vms/platformvm/warp/signature.go`](https://github.com/luxfi/node/blob/main/vms/platformvm/warp/signature.go) | Hybrid BLS+RT |
+| [`vms/platformvm/warp/message.go`](https://github.com/luxdao/node/blob/main/vms/platformvm/warp/message.go) | Message types |
+| [`vms/platformvm/warp/validator.go`](https://github.com/luxdao/node/blob/main/vms/platformvm/warp/validator.go) | Validator data |
+| [`vms/platformvm/warp/signature.go`](https://github.com/luxdao/node/blob/main/vms/platformvm/warp/signature.go) | Hybrid BLS+RT |
 
 ## Build Instructions
 
@@ -210,7 +210,7 @@ vms/zkvm/
 go version
 
 # Clone repository
-git clone https://github.com/luxfi/node.git
+git clone https://github.com/luxdao/node.git
 cd node
 ```
 
@@ -290,9 +290,9 @@ curl -X POST http://localhost:9650/v1/chain/X \
 ### Go Modules
 ```go
 require (
-    github.com/luxfi/consensus v1.22.5
-    github.com/luxfi/crypto v0.8.0
-    github.com/luxfi/geth v1.13.14
+    lux.network/consensus v1.22.5
+    lux.network/crypto v0.8.0
+    lux.network/geth v1.13.14
     github.com/dgraph-io/badger/v4 v4.2.0
     github.com/prometheus/client_golang v1.18.0
 )
@@ -301,8 +301,8 @@ require (
 ### Replace Directives (Development)
 ```go
 replace (
-    github.com/luxfi/consensus => ../consensus
-    github.com/luxfi/crypto => ../crypto
+    lux.network/consensus => ../consensus
+    lux.network/crypto => ../crypto
 )
 ```
 
@@ -323,4 +323,4 @@ Current test coverage by package:
 
 Business Source License 1.1 (BSL)
 
-See [LICENSE](https://github.com/luxfi/node/blob/main/LICENSE) for details.
+See [LICENSE](https://github.com/luxdao/node/blob/main/LICENSE) for details.

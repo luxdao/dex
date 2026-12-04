@@ -2,13 +2,13 @@
 
 # LX
 
-[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/dex&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/dex&ref=main&action=edit) [![Deploy with Hanzo](https://hanzo.app/badges/deploy-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/dex&ref=main&action=deploy)
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=lux.network/dex&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=lux.network/dex&ref=main&action=edit) [![Deploy with Hanzo](https://hanzo.app/badges/deploy-with-hanzo.svg)](https://hanzo.app/dev/open?repo=lux.network/dex&ref=main&action=deploy)
 
 Lux DEX — pure-Go matching engine, order book, oracle aggregator, and
 JSON-RPC / WebSocket / gRPC SDKs.
 
-[![CI](https://github.com/luxfi/dex/actions/workflows/ci.yml/badge.svg)](https://github.com/luxfi/dex/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/luxfi/dex)](https://github.com/luxfi/dex/releases)
+[![CI](https://github.com/luxdao/dex/actions/workflows/ci.yml/badge.svg)](https://github.com/luxdao/dex/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/luxdao/dex)](https://github.com/luxdao/dex/releases)
 [![Go Version](https://img.shields.io/badge/go-1.26+-blue.svg)](https://go.dev)
 [![License](https://img.shields.io/badge/license-Lux%20Research%20%2B%20Patent%20Reservation-blue.svg)](LICENSE)
 
@@ -61,7 +61,7 @@ make bench
 ### From Source
 
 ```bash
-git clone https://github.com/luxfi/dex
+git clone https://github.com/luxdao/dex
 cd dex
 make build
 ```
@@ -70,7 +70,7 @@ make build
 
 ```bash
 # Download latest release for your platform
-curl -L https://github.com/luxfi/dex/releases/latest/download/lx-dex-$(uname -s | tr '[:upper:]' '[:lower:]')-$(uname -m) -o lx-dex
+curl -L https://github.com/luxdao/dex/releases/latest/download/lx-dex-$(uname -s | tr '[:upper:]' '[:lower:]')-$(uname -m) -o lx-dex
 chmod +x lx-dex
 ./lx-dex
 ```
@@ -197,5 +197,5 @@ Copyright (C) 2020-2025, Lux Industries Inc.
 ## Links
 
 - [Documentation](docs/)
-- [Releases](https://github.com/luxfi/dex/releases)
-- [Issues](https://github.com/luxfi/dex/issues)
+- [Releases](https://github.com/luxdao/dex/releases)
+- [Issues](https://github.com/luxdao/dex/issues)

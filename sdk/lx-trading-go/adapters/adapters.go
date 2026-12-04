@@ -2,7 +2,7 @@
 package adapters
 
 import (
-	"github.com/luxfi/trading"
+	"lux.network/trading"
 )
 
 func init() {

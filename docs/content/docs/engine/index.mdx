@@ -6,20 +6,20 @@ description: High-performance matching engine with sub-microsecond latency and h
 # DEX Core Engine
 
 <Callout type="info">
-**LP Specification**: [LP-9000: High-Performance DEX Core Engine](https://github.com/luxfi/LPs/blob/main/LPs/LP-9000.md)
+**LP Specification**: [LP-9000: High-Performance DEX Core Engine](https://github.com/luxdao/LPs/blob/main/LPs/LP-9000.md)
 </Callout>
 
 ## Implementation Status
 
 | Component | Status | Source |
 |-----------|--------|--------|
-| Order Book Core | Complete | [pkg/lx/orderbook.go](https://github.com/luxfi/dex/blob/main/pkg/lx/orderbook.go) |
-| Matching Engine | Complete | [pkg/lx/orderbook_advanced.go](https://github.com/luxfi/dex/blob/main/pkg/lx/orderbook_advanced.go) |
-| Price-Time Priority | Complete | [pkg/lx/orderbook.go#L108](https://github.com/luxfi/dex/blob/main/pkg/lx/orderbook.go#L108) |
-| Integer Price Representation | Complete | [pkg/lx/orderbook.go#L16-L34](https://github.com/luxfi/dex/blob/main/pkg/lx/orderbook.go#L16-L34) |
-| MLX Hardware Acceleration | Complete | [pkg/engine/mlx_engine.go](https://github.com/luxfi/dex/blob/main/pkg/engine/mlx_engine.go) |
-| DAG Consensus Integration | Complete | [pkg/consensus/dag.go](https://github.com/luxfi/dex/blob/main/pkg/consensus/dag.go) |
-| Event System | Complete | [pkg/lx/orderbook_extended.go](https://github.com/luxfi/dex/blob/main/pkg/lx/orderbook_extended.go) |
+| Order Book Core | Complete | [pkg/lx/orderbook.go](https://github.com/luxdao/dex/blob/main/pkg/lx/orderbook.go) |
+| Matching Engine | Complete | [pkg/lx/orderbook_advanced.go](https://github.com/luxdao/dex/blob/main/pkg/lx/orderbook_advanced.go) |
+| Price-Time Priority | Complete | [pkg/lx/orderbook.go#L108](https://github.com/luxdao/dex/blob/main/pkg/lx/orderbook.go#L108) |
+| Integer Price Representation | Complete | [pkg/lx/orderbook.go#L16-L34](https://github.com/luxdao/dex/blob/main/pkg/lx/orderbook.go#L16-L34) |
+| MLX Hardware Acceleration | Complete | [pkg/engine/mlx_engine.go](https://github.com/luxdao/dex/blob/main/pkg/engine/mlx_engine.go) |
+| DAG Consensus Integration | Complete | [pkg/consensus/dag.go](https://github.com/luxdao/dex/blob/main/pkg/consensus/dag.go) |
+| Event System | Complete | [pkg/lx/orderbook_extended.go](https://github.com/luxdao/dex/blob/main/pkg/lx/orderbook_extended.go) |
 
 ## Architecture Overview
 
@@ -89,7 +89,7 @@ package main
 
 import (
     "fmt"
-    "github.com/luxfi/dex/pkg/dex"
+    "lux.network/dex/pkg/dex"
 )
 
 func main() {
@@ -261,7 +261,7 @@ func detectBestBackend() Backend {
 ### MLX Engine (Apple Silicon)
 
 ```go
-import "github.com/luxfi/dex/pkg/engine"
+import "lux.network/dex/pkg/engine"
 
 config := engine.MLXConfig{
     MaxMarkets:    1000,
@@ -287,7 +287,7 @@ fmt.Printf("Latency: %d ns\n", result.LatencyNanos)
 The `TradingEngine` orchestrates multiple order books and integrates with DeFi components:
 
 ```go
-import "github.com/luxfi/dex/pkg/dex"
+import "lux.network/dex/pkg/dex"
 
 config := lx.EngineConfig{
     EnablePerps:   true,

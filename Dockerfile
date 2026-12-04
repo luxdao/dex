@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 # ---------------------------------------------------------------------------
-# dexd — the ONE D-Chain DEX image (CPU, linux/amd64) — ghcr.io/luxfi/dex
+# dexd — the ONE D-Chain DEX image (CPU, linux/amd64) — oci.hanzo.ai/luxdao/dex
 #
 # Builds the single `dexd` binary and runs it as the standalone D-Chain venue:
 # it opens the persisted zapdb, serves the frozen clob_* surface over ZAP, and
@@ -22,7 +22,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     git ca-certificates && rm -rf /var/lib/apt/lists/*
 
 # No GOPRIVATE — public modules resolve via the immutable public proxy + sumdb.
-# dex's deps (luxfi/*, hanzoai/*, hanzos3/go-sdk) are all PUBLIC now; the immutable
+# dex's deps (lux.network/*, hanzoai/*, hanzos3/go-sdk) are all PUBLIC now; the immutable
 # proxy+sumdb hash a force-moved tag can't break. The gh_token BuildKit secret
 # below stays only for a cold `direct` fetch fallback.
 ENV GOFLAGS=-mod=mod

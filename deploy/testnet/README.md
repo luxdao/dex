@@ -46,7 +46,7 @@ make ps                # all should be (healthy)
 
 Each box now serves N venues on its LAN IP, e.g. `EVO_IP:9099 … EVO_IP:9106`.
 
-> Private-module fetch: the build needs the luxfi/\* modules. If your box has them
+> Private-module fetch: the build needs the lux.network/\* modules. If your box has them
 > cached/proxied it builds tokenless; for a cold fetch export a GitHub token first:
 > `export GH_TOKEN=ghp_…` then `make build`.
 

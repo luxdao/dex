@@ -2,7 +2,7 @@
 replicaCount: 3
 
 image:
-  repository: ghcr.io/luxfi/dex
+  repository: oci.hanzo.ai/luxdao/dex
   pullPolicy: IfNotPresent
   tag: "v1.0.0"
 

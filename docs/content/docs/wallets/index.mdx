@@ -5,7 +5,7 @@ description: Complete guide to wallet integration for LX - Web3, MPC, hardware, 
 
 # Wallet Integration
 
-> **Specification**: [LP-9002 DEX API & RPC](https://github.com/luxfi/LPs/blob/main/LPs/lp-9002-dex-api-rpc-specification.md) | [LP-333 MPC Signers](https://github.com/luxfi/LPs/blob/main/LPs/lp-333-dynamic-signer-rotation.md)
+> **Specification**: [LP-9002 DEX API & RPC](https://github.com/luxdao/LPs/blob/main/LPs/lp-9002-dex-api-rpc-specification.md) | [LP-333 MPC Signers](https://github.com/luxdao/LPs/blob/main/LPs/lp-333-dynamic-signer-rotation.md)
 
 ## Overview
 
@@ -75,8 +75,8 @@ LX supports comprehensive wallet integration for all user types:
 ### TypeScript SDK
 
 ```typescript
-import { Client, WalletAdapter } from '@luxfi/trading';
-import { MetaMaskAdapter } from '@luxfi/trading/wallets';
+import { Client, WalletAdapter } from '@luxdao/trading';
+import { MetaMaskAdapter } from '@luxdao/trading/wallets';
 
 // Create client with wallet adapter
 const wallet = new MetaMaskAdapter();
@@ -125,8 +125,8 @@ order = client.place_order(
 
 ```go
 import (
-    "github.com/luxfi/dex/sdk"
-    "github.com/luxfi/dex/sdk/wallets"
+    "lux.network/dex/sdk"
+    "lux.network/dex/sdk/wallets"
 )
 
 // Create client with wallet
@@ -276,7 +276,7 @@ const LUX_TESTNET = {
 ## Error Handling
 
 ```typescript
-import { WalletError, WalletErrorCode } from '@luxfi/trading/wallets';
+import { WalletError, WalletErrorCode } from '@luxdao/trading/wallets';
 
 try {
   await wallet.connect();

@@ -5,9 +5,9 @@ description: Quick start guide for LX - installation, setup, and your first trad
 
 # Getting Started with LX
 
-> **Specification**: [LP-9000 DEX Core](https://github.com/luxfi/LPs/blob/main/LPs/lp-9000-dex-core-specification.md) | [LP-9002 DEX API](https://github.com/luxfi/LPs/blob/main/LPs/lp-9002-dex-api-rpc-specification.md) | [Discussions](https://github.com/luxfi/LPs/discussions)
+> **Specification**: [LP-9000 DEX Core](https://github.com/luxdao/LPs/blob/main/LPs/lp-9000-dex-core-specification.md) | [LP-9002 DEX API](https://github.com/luxdao/LPs/blob/main/LPs/lp-9002-dex-api-rpc-specification.md) | [Discussions](https://github.com/luxdao/LPs/discussions)
 >
-> **Implementation**: [`github.com/luxfi/dex`](https://github.com/luxfi/dex)
+> **Implementation**: [`lux.network/dex`](https://github.com/luxdao/dex)
 
 Get up and running with LX in minutes.
 
@@ -23,7 +23,7 @@ Get up and running with LX in minutes.
 
 ```bash
 # Clone the repository
-git clone https://github.com/luxfi/dex.git
+git clone https://github.com/luxdao/dex.git
 cd dex
 
 # Build the project
@@ -37,7 +37,7 @@ make build
 
 ```bash
 # Download latest release
-curl -L https://github.com/luxfi/dex/releases/latest/download/lx-dex-$(uname -s | tr '[:upper:]' '[:lower:]')-$(uname -m) -o lx-dex
+curl -L https://github.com/luxdao/dex/releases/latest/download/lx-dex-$(uname -s | tr '[:upper:]' '[:lower:]')-$(uname -m) -o lx-dex
 
 # Make executable
 chmod +x lx-dex
@@ -50,10 +50,10 @@ chmod +x lx-dex
 
 ```bash
 # Pull the image
-docker pull luxfi/dex:latest
+docker pull lux.network/dex:latest
 
 # Run the container
-docker run -p 8080:8080 -p 8081:8081 -p 50051:50051 luxfi/dex:latest
+docker run -p 8080:8080 -p 8081:8081 -p 50051:50051 lux.network/dex:latest
 ```
 
 ## Start the Node
@@ -137,7 +137,7 @@ curl -X POST http://localhost:8080/rpc \
 ### Using TypeScript SDK
 
 ```typescript
-import { DEX } from '@luxfi/trading'
+import { DEX } from '@luxdao/trading'
 
 const dex = await DEX({ rpcUrl: 'http://localhost:8080/rpc' })
 
@@ -177,7 +177,7 @@ import (
     "context"
     "fmt"
     
-    "github.com/luxfi/dex/sdk/go/lxdex"
+    "lux.network/dex/sdk/go/lxdex"
 )
 
 func main() {
@@ -325,6 +325,6 @@ chmod 755 ./data
 ## Support
 
 - Documentation: https://dex.lux.network
-- GitHub Issues: https://github.com/luxfi/dex/issues
+- GitHub Issues: https://github.com/luxdao/dex/issues
 - Discord: https://discord.gg/luxfi
 - Email: devs@lux.network

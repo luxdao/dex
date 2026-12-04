@@ -5,7 +5,7 @@ description: Position limits, rate limits, and trading restrictions on LX DEX
 
 # Trading Limits
 
-> **Specification**: [LP-9001 DEX Trading Engine](https://github.com/luxfi/LPs/blob/main/LPs/lp-9001-dex-trading-engine.md)
+> **Specification**: [LP-9001 DEX Trading Engine](https://github.com/luxdao/LPs/blob/main/LPs/lp-9001-dex-trading-engine.md)
 
 LX DEX implements limits to ensure system stability, prevent market manipulation, and comply with risk management best practices.
 
@@ -196,7 +196,7 @@ Maximum total open interest across all users:
 ### API Methods
 
 ```typescript
-import { DEX } from '@luxfi/trading'
+import { DEX } from '@luxdao/trading'
 
 const dex = await DEX({ rpcUrl: 'https://api.lux.network/rpc' })
 

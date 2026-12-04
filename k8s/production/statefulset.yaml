@@ -33,7 +33,7 @@ spec:
             topologyKey: kubernetes.io/hostname
       containers:
       - name: lxdex
-        image: ghcr.io/luxfi/dex:v1.0.0
+        image: oci.hanzo.ai/luxdao/dex:v1.0.0
         imagePullPolicy: Always
         command: ["/bin/luxd"]
         args:

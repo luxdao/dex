@@ -20,11 +20,11 @@ Choose your preferred language:
 #### TypeScript
 
 ```bash
-npm install @luxfi/trading
+npm install @luxdao/trading
 # or
-pnpm add @luxfi/trading
+pnpm add @luxdao/trading
 # or
-yarn add @luxfi/trading
+yarn add @luxdao/trading
 ```
 #### Python
 
@@ -36,7 +36,7 @@ uv pip install lux-dex
 #### Go
 
 ```bash
-go get github.com/luxfi/dex/sdk/go/lxdex@latest
+go get lux.network/dex/sdk/go/lxdex@latest
 ```
 #### curl
 
@@ -48,7 +48,7 @@ Request free test tokens from the faucet:
 #### TypeScript
 
 ```typescript
-import { Client } from '@luxfi/trading';
+import { Client } from '@luxdao/trading';
 
 const client = new Client({ network: 'testnet' });
 
@@ -85,7 +85,7 @@ package main
 import (
     "context"
     "fmt"
-    "github.com/luxfi/dex/sdk/go/lxdex"
+    "lux.network/dex/sdk/go/lxdex"
 )
 
 func main() {
@@ -364,7 +364,7 @@ curl -X POST https://testnet-api.lux.network/rpc \
 Here's a full working example that combines all steps:
 
 ```typescript
-import { Client } from '@luxfi/trading';
+import { Client } from '@luxdao/trading';
 
 async function main() {
   // Initialize client
@@ -462,5 +462,5 @@ Testnet has relaxed rate limits, but if you hit them:
 ## Support
 
 - **Discord**: [#testnet-support](https://discord.gg/luxfi)
-- **GitHub**: [Report issues](https://github.com/luxfi/dex/issues)
+- **GitHub**: [Report issues](https://github.com/luxdao/dex/issues)
 - **Status**: [status.testnet.lux.network](https://status.testnet.lux.network)

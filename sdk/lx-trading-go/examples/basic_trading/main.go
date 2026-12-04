@@ -20,8 +20,8 @@ import (
 	"os"
 	"time"
 
-	trading "github.com/luxfi/trading"
-	_ "github.com/luxfi/trading/adapters" // Register adapters
+	trading "lux.network/trading"
+	_ "lux.network/trading/adapters" // Register adapters
 	"github.com/shopspring/decimal"
 )
 

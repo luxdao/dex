@@ -317,7 +317,7 @@ X-RateLimit-Reset: 1234567890
 
 ### Go SDK
 ```go
-import "github.com/luxfi/dex/sdk/go"
+import "lux.network/dex/sdk/go"
 
 client := lxdex.NewClient("api_key", "api_secret")
 order, err := client.PlaceOrder("BTC-USDT", "buy", "limit", 50000, 0.1)
@@ -333,7 +333,7 @@ order = client.place_order("BTC-USDT", "buy", "limit", 50000, 0.1)
 
 ### TypeScript SDK
 ```typescript
-import { Client } from '@luxfi/trading';
+import { Client } from '@luxdao/trading';
 
 const client = new Client({
   apiKey: 'your_key',

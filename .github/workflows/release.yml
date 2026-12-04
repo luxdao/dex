@@ -4,11 +4,11 @@
 # read. luxfi's runners are self-hosted and registered against GitHub — the
 # `lux-build-linux-amd64` pool, which is what every other luxfi image is built
 # on — so a workflow under .hanzo/ waits for a forge that does not carry this
-# repository. Same lane as luxfi/node: self-hosted, never a GitHub-hosted
+# repository. Same lane as lux.network/node: self-hosted, never a GitHub-hosted
 # builder.
 name: Release
 
-# Builds ghcr.io/luxfi/dex — the CPU dexd venue, CGO_ENABLED=0 pure-Go matcher,
+# Builds oci.hanzo.ai/luxdao/dex — the CPU dexd venue, CGO_ENABLED=0 pure-Go matcher,
 # ./Dockerfile — on the native runners (git.hanzo.ai → git-runner).
 #
 # This replaces .github/workflows/docker.yml, which ran on `runs-on: lux-build`.
@@ -90,7 +90,7 @@ jobs:
         id: meta
         uses: docker/metadata-action@v5
         with:
-          images: ghcr.io/luxfi/dex
+          images: oci.hanzo.ai/luxdao/dex
           flavor: |
             latest=false
           tags: |
@@ -101,12 +101,12 @@ jobs:
         # The Dockerfile mounts secret id=gh_token and interpolates it into a
         # git url.insteadOf, so trailing whitespace truncates the URL there and
         # git resolves the credential prefix as the host ("Could not resolve
-        # host: x-access-token"). luxfi/node hit exactly this. GH_TOKEN is the
+        # host: x-access-token"). lux.network/node hit exactly this. GH_TOKEN is the
         # org secret; UNIVERSE_PAT is the per-repo fallback.
         env:
           GH_TOKEN: ${{ secrets.GH_TOKEN }}
           UNIVERSE_PAT: ${{ secrets.UNIVERSE_PAT }}
-          # Measured on this forge: repos/luxfi/dex has no secrets at all and
+          # Measured on this forge: repos/luxdao/dex has no secrets at all and
           # orgs/luxfi holds exactly GHCR_USER + GHCR_TOKEN. So GH_TOKEN and
           # UNIVERSE_PAT are both "" here and the step below always exits 1.
           # GHCR_TOKEN has to be a real GitHub PAT for ghcr.io to accept it, so it
@@ -119,7 +119,7 @@ jobs:
           if [ -z "$tok" ]; then tok="${UNIVERSE_PAT:-}"; src=UNIVERSE_PAT; fi
           if [ -z "$tok" ]; then tok="${GHCR_TOKEN:-}"; src=GHCR_TOKEN; fi
           if [ -z "$tok" ]; then
-            echo "::error::None of GH_TOKEN, UNIVERSE_PAT or GHCR_TOKEN is set — private luxfi/* and hanzos3 deps cannot be resolved."
+            echo "::error::None of GH_TOKEN, UNIVERSE_PAT or GHCR_TOKEN is set — private lux.network/* and hanzos3 deps cannot be resolved."
             exit 1
           fi
           echo "::add-mask::$tok"
@@ -143,7 +143,7 @@ jobs:
           # ignore-error: the cache image does not exist until the first build has
           # published it, and without this buildx treats that 404 as fatal --
           #   failed to configure registry cache importer:
-          #   ghcr.io/luxfi/dex:buildcache-amd64: not found
+          #   oci.hanzo.ai/luxdao/dex:buildcache-amd64: not found
           # so a cold cache failed the build instead of simply being cold.
-          cache-from: type=registry,ref=ghcr.io/luxfi/dex:buildcache-amd64,ignore-error=true
-          cache-to: type=registry,ref=ghcr.io/luxfi/dex:buildcache-amd64,mode=max,ignore-error=true
+          cache-from: type=registry,ref=oci.hanzo.ai/luxdao/dex:buildcache-amd64,ignore-error=true
+          cache-to: type=registry,ref=oci.hanzo.ai/luxdao/dex:buildcache-amd64,mode=max,ignore-error=true

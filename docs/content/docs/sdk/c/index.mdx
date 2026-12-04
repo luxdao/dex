@@ -5,7 +5,7 @@ description: Pure C SDK for LX - FFI bindings, embedded systems, and cross-platf
 
 # C SDK
 
-> **Specification**: [LP-9002 DEX API & RPC](https://github.com/luxfi/LPs/blob/main/LPs/lp-9002-dex-api-rpc-specification.md) | **Source**: [luxfi/dex/sdk/c](https://github.com/luxfi/dex/tree/main/sdk/c)
+> **Specification**: [LP-9002 DEX API & RPC](https://github.com/luxdao/LPs/blob/main/LPs/lp-9002-dex-api-rpc-specification.md) | **Source**: [lux.network/dex/sdk/c](https://github.com/luxdao/dex/tree/main/sdk/c)
 
 The LX C SDK provides a pure C11 interface for building trading applications. Designed for embedded systems, FFI bindings to other languages, and environments where C++ is unavailable.
 
@@ -40,7 +40,7 @@ sudo apt install libwebsockets-dev
 brew install libwebsockets
 
 # Build and install
-git clone https://github.com/luxfi/dex.git
+git clone https://github.com/luxdao/dex.git
 cd dex/sdk/c
 mkdir build && cd build
 cmake -DCMAKE_BUILD_TYPE=Release ..
@@ -55,7 +55,7 @@ include(FetchContent)
 
 FetchContent_Declare(
     lxdex_c
-    GIT_REPOSITORY https://github.com/luxfi/dex.git
+    GIT_REPOSITORY https://github.com/luxdao/dex.git
     GIT_TAG        v1.0.0
     SOURCE_SUBDIR  sdk/c
 )
@@ -108,7 +108,7 @@ include(FetchContent)
 
 FetchContent_Declare(
     lxdex
-    GIT_REPOSITORY https://github.com/luxfi/dex.git
+    GIT_REPOSITORY https://github.com/luxdao/dex.git
     GIT_TAG        v1.0.0
     SOURCE_SUBDIR  sdk/c
 )
@@ -696,6 +696,6 @@ cmake -DBUILD_SHARED_LIBS=OFF ..
 
 ## Support
 
-- **GitHub Issues**: [luxfi/dex/issues](https://github.com/luxfi/dex/issues)
+- **GitHub Issues**: [lux.network/dex/issues](https://github.com/luxdao/dex/issues)
 - **Discord**: [discord.gg/luxfi](https://discord.gg/luxfi) `#c-sdk`
 - **API Status**: [status.lux.network](https://status.lux.network)

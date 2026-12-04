@@ -26,8 +26,8 @@ import (
 	"syscall"
 	"time"
 
-	trading "github.com/luxfi/trading"
-	_ "github.com/luxfi/trading/adapters"
+	trading "lux.network/trading"
+	_ "lux.network/trading/adapters"
 	"github.com/shopspring/decimal"
 )
 

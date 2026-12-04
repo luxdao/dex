@@ -20,8 +20,8 @@ import (
 	"context"
 	"testing"
 
-	"github.com/luxfi/database/memdb"
-	"github.com/luxfi/dex/pkg/zapwire"
+	"lux.network/database/memdb"
+	"lux.network/dex/pkg/zapwire"
 )
 
 // dustPrice is a positive price strictly below one price tick (1e-8), so

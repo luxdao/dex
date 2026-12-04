@@ -5,7 +5,7 @@ description: Cross-venue and cross-chain arbitrage using LX DEX as the price ora
 
 # Arbitrage Trading
 
-> **Specification**: [LP-9001 DEX Trading Engine](https://github.com/luxfi/LPs/blob/main/LPs/lp-9001-dex-trading-engine.md)
+> **Specification**: [LP-9001 DEX Trading Engine](https://github.com/luxdao/LPs/blob/main/LPs/lp-9001-dex-trading-engine.md)
 
 LX DEX provides the infrastructure for high-frequency cross-venue arbitrage with sub-millisecond execution, leveraging its position as the fastest venue in crypto.
 
@@ -174,7 +174,7 @@ Chain A (Lux)              Chain B (Ethereum)
 ### TypeScript
 
 ```typescript
-import { DEX, Client } from '@luxfi/trading'
+import { DEX, Client } from '@luxdao/trading'
 
 // For advanced arbitrage features
 import {
@@ -182,7 +182,7 @@ import {
   LxFirstArbitrage,
   CrossChainRouter,
   Scanner
-} from '@luxfi/trading/arbitrage'
+} from '@luxdao/trading/arbitrage'
 
 // Initialize the DEX client
 const dex = await DEX({
@@ -408,8 +408,8 @@ import (
     "log"
     "time"
 
-    "github.com/luxfi/dex/sdk/go/arbitrage"
-    "github.com/luxfi/dex/sdk/go/client"
+    "lux.network/dex/sdk/go/arbitrage"
+    "lux.network/dex/sdk/go/client"
     "github.com/shopspring/decimal"
 )
 

@@ -41,7 +41,7 @@ package dchain
 //
 // Reproduce:
 //	export PATH=/usr/bin:/bin:/usr/local/bin:/opt/homebrew/bin
-//	export GOPRIVATE='github.com/luxfi/*' GOFLAGS=-mod=mod CGO_ENABLED=0 GOWORK=off
+//	export GOPRIVATE='lux.network/*' GOFLAGS=-mod=mod CGO_ENABLED=0 GOWORK=off
 //	D=$SCRATCH  # a writable dir
 //	ZEN_XARCH_DIR=$D ZEN_XARCH_PHASE=build  go test ./pkg/dchain/ -run TestRedTeam_CrossArchConsensusFork -count=1 -v
 //	GOARCH=amd64 go test ./pkg/dchain/ -run TestRedTeam_CrossArchConsensusFork -c -o $D/x.test
@@ -55,8 +55,8 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/luxfi/database/memdb"
-	"github.com/luxfi/dex/pkg/zapwire"
+	"lux.network/database/memdb"
+	"lux.network/dex/pkg/zapwire"
 )
 
 const (

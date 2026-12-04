@@ -14,7 +14,7 @@ npm install hummingbot-gateway-lxdex-plugin
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/luxfi/dex.git
+git clone https://github.com/luxdao/dex.git
 cd dex/hummingbot-gateway/plugins/lxdex
 ```
 

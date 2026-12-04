@@ -7,9 +7,9 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/crypto/mldsa"
-	"github.com/luxfi/geth/common"
+	"lux.network/crypto"
+	"lux.network/crypto/mldsa"
+	"lux.network/geth/common"
 )
 
 // auth.go decomplects the SIGNATURE-VERIFICATION PRIMITIVE from the order

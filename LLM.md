@@ -323,7 +323,7 @@ QuoterV2 the venue deployment put on that chain. `native: true` says the arm is
 attached, not that it answered; a quote is what tells you. It starts answering
 the day the precompile does, with no configuration change.
 
-What 96369 actually carries, from luxfi/standard `deployments/venue/96369.json`:
+What 96369 actually carries, from lux.network/standard `deployments/venue/96369.json`:
 
     V3Factory   0x6E5884084814F4785e21f6f9C11D3C299Ef5d7f1
     Quoter (V2) 0x6EA2F79f743C809D1152657Ef5d5907f47a34cfc   LUX_V3_QUOTER
@@ -1377,7 +1377,7 @@ Quantum finality latency: 50ms
 
 ## Contact
 
-- GitHub: https://github.com/luxfi/dex
+- GitHub: https://github.com/luxdao/dex
 - Discord: https://discord.gg/luxnetwork
 - Email: dev@lux.network
 
@@ -1491,7 +1491,7 @@ func (r *CoronaEngine) Verify(msg []byte, sig []byte, pk []byte) bool {
 }
 ```
 
-**Impact**: Security NOT production-ready. Needs integration with the actual Corona threshold implementation (`github.com/luxfi/corona`).
+**Impact**: Security NOT production-ready. Needs integration with the actual Corona threshold implementation (`lux.network/corona`).
 
 **Issue 2: Missing Network Layer Integration** ❌
 ```go
@@ -2143,7 +2143,7 @@ Total Finality Time = 50ms
    - Peer management and health checking
    - Retransmission and timeout logic
 
-2. **Integrate Corona crypto** from `github.com/luxfi/corona`:
+2. **Integrate Corona crypto** from `lux.network/corona`:
    - Replace mock Sign() and Verify() implementations
    - Test quantum certificate generation end-to-end
    - Benchmark signature performance (target: <1ms)
@@ -2176,7 +2176,7 @@ func (e *Engine) Process() error {
 
 **Add metric instrumentation**:
 ```go
-import "github.com/luxfi/metric"
+import "lux.network/metric"
 
 var (
     consensusLatency = metric.NewHistogram(...)
@@ -2258,7 +2258,7 @@ was mounted by the binary that shipped.
 `NativeDEXVenue`, `UniswapV2Venue`, `UniswapV3Venue` and broker venues, its own
 constant-product math and its own `eth_call` client — all of it a copy of what
 `pkg/gateway` already had. Its `RegisterRoutes` was called by its own tests and
-by nothing else: `grep -rn 'luxfi/dex/pkg/trading' --include='*.go' .` outside
+by nothing else: `grep -rn 'lux.network/dex/pkg/trading' --include='*.go' .` outside
 that directory returned empty. `api/openapi.yaml` documented it anyway, so the
 one published contract in the repo described the one package no binary served.
 
@@ -2352,12 +2352,12 @@ fleet running an older plugin:
 
 **A 404 on `dex_*` means "old method names", not "no surface" and not "dead
 chain".** Probe `clob_*` before concluding anything, and check what the deployed
-plugin actually vendors rather than trusting `DEX_REF` in `luxfi/node`'s
+plugin actually vendors rather than trusting `DEX_REF` in `lux.network/node`'s
 Dockerfile — the running image can predate the pin:
 
 ```
 kubectl exec <pod> -c luxd -- sh -c \
-  "grep -a -oE 'luxfi/dex.v[0-9]+[.][0-9]+[.][0-9]+' /data/plugins/mDVT5EW..."
+  "grep -a -oE 'lux.network/dex.v[0-9]+[.][0-9]+[.][0-9]+' /data/plugins/mDVT5EW..."
 ```
 
 A D-Chain on **dex < v1.14** has no `atomic.go` and no `drive.go` at all: it

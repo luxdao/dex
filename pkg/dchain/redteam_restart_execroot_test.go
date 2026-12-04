@@ -11,7 +11,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/luxfi/dex/pkg/dex"
+	"lux.network/dex/pkg/dex"
 )
 
 func TestRedteam_RestartForksExecutionRoot(t *testing.T) {

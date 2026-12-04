@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/luxfi/database/memdb"
+	"lux.network/database/memdb"
 )
 
 // harness_test.go is the dex proof harness. It uses REAL asset ids — the

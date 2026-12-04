@@ -14,10 +14,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/luxfi/consensus/engine/chain/block"
-	"github.com/luxfi/database/memdb"
-	"github.com/luxfi/dex/pkg/zapwire"
-	"github.com/luxfi/log"
+	"lux.network/consensus/engine/chain/block"
+	"lux.network/database/memdb"
+	"lux.network/dex/pkg/zapwire"
+	"lux.network/log"
 )
 
 // ingest_test.go proves the IN-LUXD ingestion seam (ingest.go / CreateHandlers):

@@ -5,9 +5,9 @@ description: CGGMP21 threshold signatures, distributed key generation, and secur
 
 # MPC Custody
 
-> **Specification**: [LP-6015 MPC Bridge Protocol](https://github.com/luxfi/LPs/blob/main/LPs/lp-6015-mpc-bridge-protocol.md)
+> **Specification**: [LP-6015 MPC Bridge Protocol](https://github.com/luxdao/LPs/blob/main/LPs/lp-6015-mpc-bridge-protocol.md)
 >
-> **Source**: [`github.com/luxfi/threshold`](https://github.com/luxfi/threshold) | [`github.com/luxfi/node/vms/thresholdvm`](https://github.com/luxfi/node/tree/main/vms/thresholdvm)
+> **Source**: [`lux.network/threshold`](https://github.com/luxdao/threshold) | [`lux.network/node/vms/thresholdvm`](https://github.com/luxdao/node/tree/main/vms/thresholdvm)
 
 The Lux bridge uses Multi-Party Computation (MPC) for secure custody of cross-chain assets. Keys are never reconstructed in one place - threshold signatures are produced through distributed computation.
 
@@ -15,11 +15,11 @@ The Lux bridge uses Multi-Party Computation (MPC) for secure custody of cross-ch
 
 | Component | Source | Protocol | Status |
 |-----------|--------|----------|--------|
-| CGGMP21 Core | [`protocols/cmp/`](https://github.com/luxfi/threshold/tree/main/protocols/cmp) | CGGMP21 | Complete |
-| LSS Protocol | [`protocols/lss/`](https://github.com/luxfi/threshold/tree/main/protocols/lss) | LSS | Complete |
-| Corona (PQ) | [`protocols/corona/`](https://github.com/luxfi/threshold/tree/main/protocols/corona) | Corona | Complete |
-| Party Management | [`pkg/party/`](https://github.com/luxfi/threshold/tree/main/pkg/party) | N/A | Complete |
-| Worker Pool | [`pkg/pool/`](https://github.com/luxfi/threshold/tree/main/pkg/pool) | N/A | Complete |
+| CGGMP21 Core | [`protocols/cmp/`](https://github.com/luxdao/threshold/tree/main/protocols/cmp) | CGGMP21 | Complete |
+| LSS Protocol | [`protocols/lss/`](https://github.com/luxdao/threshold/tree/main/protocols/lss) | LSS | Complete |
+| Corona (PQ) | [`protocols/corona/`](https://github.com/luxdao/threshold/tree/main/protocols/corona) | Corona | Complete |
+| Party Management | [`pkg/party/`](https://github.com/luxdao/threshold/tree/main/pkg/party) | N/A | Complete |
+| Worker Pool | [`pkg/pool/`](https://github.com/luxdao/threshold/tree/main/pkg/pool) | N/A | Complete |
 
 ## Why MPC?
 
@@ -113,7 +113,7 @@ LSS is Lux's optimized threshold signature protocol built on CGGMP21:
 ### LSS Configuration
 
 ```go
-// Source: github.com/luxfi/threshold/protocols/lss/config
+// Source: lux.network/threshold/protocols/lss/config
 
 // Config represents an LSS party configuration
 type Config struct {
@@ -292,7 +292,7 @@ Old shares invalid    Old shares invalid    Current shares
 ### Party Management
 
 ```go
-// Source: github.com/luxfi/threshold/pkg/party
+// Source: lux.network/threshold/pkg/party
 
 // ID uniquely identifies a party in the MPC protocol
 type ID string
@@ -308,7 +308,7 @@ func FromNodeID(nodeID ids.NodeID) ID {
 MPC operations are parallelized using a worker pool:
 
 ```go
-// Source: github.com/luxfi/threshold/pkg/pool
+// Source: lux.network/threshold/pkg/pool
 
 // Pool manages concurrent MPC operations
 type Pool struct {
@@ -448,4 +448,4 @@ func (vm *ThresholdVM) CrossChainAppRequest(
 - [ThresholdVM](/docs/bridge/threshold) - T-Chain VM implementation
 - [Corona](/docs/bridge/corona) - Quantum-safe threshold signatures
 - [Security](/docs/bridge/security) - Full security model
-- [LP-6015 Specification](https://github.com/luxfi/LPs/blob/main/LPs/lp-6015-mpc-bridge-protocol.md)
+- [LP-6015 Specification](https://github.com/luxdao/LPs/blob/main/LPs/lp-6015-mpc-bridge-protocol.md)

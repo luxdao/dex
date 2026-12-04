@@ -29,7 +29,7 @@ interface Trade {
 ### Basic Query
 
 ```typescript
-import { Client, Trade } from '@luxfi/trading';
+import { Client, Trade } from '@luxdao/trading';
 
 async function getRecentTrades(): Promise<void> {
   const client = new Client({
@@ -49,7 +49,7 @@ async function getRecentTrades(): Promise<void> {
 ### With Pagination
 
 ```typescript
-import { Client, Trade } from '@luxfi/trading';
+import { Client, Trade } from '@luxdao/trading';
 
 interface TradeQueryParams {
   symbol: string;
@@ -105,7 +105,7 @@ async function fetchAllRecentTrades(
 ### Subscribe to Trades
 
 ```typescript
-import { Client, Trade } from '@luxfi/trading';
+import { Client, Trade } from '@luxdao/trading';
 
 async function subscribeToTrades(): Promise<void> {
   const client = new Client({
@@ -129,7 +129,7 @@ async function subscribeToTrades(): Promise<void> {
 ### Multiple Symbol Subscription
 
 ```typescript
-import { Client, Trade } from '@luxfi/trading';
+import { Client, Trade } from '@luxdao/trading';
 
 async function subscribeToMultipleSymbols(): Promise<void> {
   const client = new Client({
@@ -154,7 +154,7 @@ async function subscribeToMultipleSymbols(): Promise<void> {
 ### Unsubscribe from Trades
 
 ```typescript
-import { Client, Trade } from '@luxfi/trading';
+import { Client, Trade } from '@luxdao/trading';
 
 async function manageTradeSubscription(): Promise<void> {
   const client = new Client({
@@ -184,7 +184,7 @@ async function manageTradeSubscription(): Promise<void> {
 ### Volume Analysis
 
 ```typescript
-import { Client, Trade, OrderSide } from '@luxfi/trading';
+import { Client, Trade, OrderSide } from '@luxdao/trading';
 
 interface VolumeAnalysis {
   totalVolume: number;
@@ -248,7 +248,7 @@ async function getVolumeAnalysis(): Promise<void> {
 ### Trade Aggregation by Time
 
 ```typescript
-import { Trade } from '@luxfi/trading';
+import { Trade } from '@luxdao/trading';
 
 interface CandleData {
   open: number;
@@ -326,7 +326,7 @@ async function getMinuteCandles(): Promise<void> {
 ### Large Trade Detection
 
 ```typescript
-import { Client, Trade } from '@luxfi/trading';
+import { Client, Trade } from '@luxdao/trading';
 
 interface LargeTrade extends Trade {
   volumeUSD: number;
@@ -396,7 +396,7 @@ async function monitorLargeTrades(): Promise<void> {
 
 ```tsx
 import { useState, useEffect, useCallback } from 'react';
-import { Client, Trade } from '@luxfi/trading';
+import { Client, Trade } from '@luxdao/trading';
 
 interface UseTradesOptions {
   limit?: number;
@@ -469,7 +469,7 @@ export function useTrades(
 import React from 'react';
 import { useTrades } from './hooks/useTrades';
 import { useDexClient } from './DexProvider';
-import { Trade, OrderSide } from '@luxfi/trading';
+import { Trade, OrderSide } from '@luxdao/trading';
 
 function TradeHistory(): JSX.Element {
   const { client } = useDexClient();
@@ -521,7 +521,7 @@ function TradeHistory(): JSX.Element {
 
 ```tsx
 import { useState, useEffect } from 'react';
-import { Client, Trade, OrderSide } from '@luxfi/trading';
+import { Client, Trade, OrderSide } from '@luxdao/trading';
 
 interface TradeStats {
   totalVolume: number;
@@ -602,7 +602,7 @@ export function useTradeStats(
 ### Export to CSV
 
 ```typescript
-import { Trade, OrderSide } from '@luxfi/trading';
+import { Trade, OrderSide } from '@luxdao/trading';
 
 function tradesToCSV(trades: Trade[]): string {
   const headers = [
@@ -652,7 +652,7 @@ function downloadTradesCSV(trades: Trade[], filename: string): void {
 ### Export to JSON
 
 ```typescript
-import { Trade } from '@luxfi/trading';
+import { Trade } from '@luxdao/trading';
 
 function tradesToJSON(trades: Trade[]): string {
   return JSON.stringify(trades, null, 2);

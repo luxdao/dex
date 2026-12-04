@@ -321,4 +321,4 @@ Apache-2.0
 - [LX Documentation](https://dex.lux.network)
 - [Hummingbot Gateway](https://github.com/hummingbot/gateway)
 - [Lux Network](https://lux.network)
-- [GitHub Issues](https://github.com/luxfi/dex/issues)
+- [GitHub Issues](https://github.com/luxdao/dex/issues)

@@ -78,7 +78,7 @@ LX operates as a distributed trading system with the following components:
 
 ```bash
 # Download latest release
-curl -L https://github.com/luxfi/dex/releases/latest/download/luxd-linux-amd64 -o luxd
+curl -L https://github.com/luxdao/dex/releases/latest/download/luxd-linux-amd64 -o luxd
 chmod +x luxd
 
 # Verify installation
@@ -92,7 +92,7 @@ chmod +x luxd
 
 ```bash
 # Pull official image
-docker pull ghcr.io/luxfi/dex:latest
+docker pull oci.hanzo.ai/luxdao/dex:latest
 
 # Run single node
 docker run -d \
@@ -101,7 +101,7 @@ docker run -d \
   -p 8081:8081 \
   -p 9090:9090 \
   -v lxdex-data:/data \
-  ghcr.io/luxfi/dex:latest
+  oci.hanzo.ai/luxdao/dex:latest
 
 # Check health
 curl http://localhost:8080/health
@@ -277,7 +277,7 @@ qzmq:
 | Resource | URL |
 |----------|-----|
 | Documentation | https://docs.lux.network/dex |
-| GitHub Issues | https://github.com/luxfi/dex/issues |
+| GitHub Issues | https://github.com/luxdao/dex/issues |
 | Discord | https://discord.gg/luxfi |
 | Status Page | https://status.lux.network |
 

@@ -5,9 +5,9 @@ description: Privacy-preserving overcollateralized lending with ZK credit scorin
 
 # Lending Protocol
 
-> **Specification**: [LP-8401 Confidential Lending Protocol](https://github.com/luxfi/lps/blob/main/LPs/lp-8401-confidential-lending-protocol.md)
+> **Specification**: [LP-8401 Confidential Lending Protocol](https://github.com/luxdao/lps/blob/main/LPs/lp-8401-confidential-lending-protocol.md)
 >
-> **Implementation**: [`github.com/luxfi/standard/src/lending`](https://github.com/luxfi/standard/tree/main/src/lending)
+> **Implementation**: [`lux.network/standard/src/lending`](https://github.com/luxdao/standard/tree/main/src/lending)
 
 The LX lending protocol enables privacy-preserving borrowing and lending with zero-knowledge credit scoring, confidential collateral verification, and hidden loan positions.
 
@@ -15,12 +15,12 @@ The LX lending protocol enables privacy-preserving borrowing and lending with ze
 
 | Component | Source | Status | Description |
 |-----------|--------|--------|-------------|
-| Lending Core | [`lending/LendingPool.sol`](https://github.com/luxfi/standard/tree/main/src/lending/LendingPool.sol) | Production | Main lending logic |
-| ZK Credit Scoring | [`lending/credit/ZKCredit.sol`](https://github.com/luxfi/standard/tree/main/src/lending/credit) | Production | Privacy-preserving credit assessment |
-| Collateral Manager | [`lending/collateral/`](https://github.com/luxfi/standard/tree/main/src/lending/collateral) | Production | Confidential collateral handling |
-| Liquidation Engine | [`lending/liquidation/`](https://github.com/luxfi/standard/tree/main/src/lending/liquidation) | Production | Anonymous liquidations |
-| Interest Rate Model | [`lending/InterestRateModel.sol`](https://github.com/luxfi/standard/tree/main/src/lending/InterestRateModel.sol) | Production | Kinked rate curves |
-| Flash Loans | [`lending/flash/FlashLoan.sol`](https://github.com/luxfi/standard/tree/main/src/lending/flash) | Production | Atomic uncollateralized loans |
+| Lending Core | [`lending/LendingPool.sol`](https://github.com/luxdao/standard/tree/main/src/lending/LendingPool.sol) | Production | Main lending logic |
+| ZK Credit Scoring | [`lending/credit/ZKCredit.sol`](https://github.com/luxdao/standard/tree/main/src/lending/credit) | Production | Privacy-preserving credit assessment |
+| Collateral Manager | [`lending/collateral/`](https://github.com/luxdao/standard/tree/main/src/lending/collateral) | Production | Confidential collateral handling |
+| Liquidation Engine | [`lending/liquidation/`](https://github.com/luxdao/standard/tree/main/src/lending/liquidation) | Production | Anonymous liquidations |
+| Interest Rate Model | [`lending/InterestRateModel.sol`](https://github.com/luxdao/standard/tree/main/src/lending/InterestRateModel.sol) | Production | Kinked rate curves |
+| Flash Loans | [`lending/flash/FlashLoan.sol`](https://github.com/luxdao/standard/tree/main/src/lending/flash) | Production | Atomic uncollateralized loans |
 
 ## Architecture
 
@@ -275,7 +275,7 @@ package main
 import (
     "context"
     "fmt"
-    "github.com/luxfi/dex/pkg/defi/lending"
+    "lux.network/dex/pkg/defi/lending"
 )
 
 func supplyUSDT(ctx context.Context) error {

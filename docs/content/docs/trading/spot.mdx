@@ -5,7 +5,7 @@ description: Direct asset exchange with instant settlement - buy and sell crypto
 
 # Spot Trading
 
-> **Specification**: [LP-9001 DEX Trading Engine](https://github.com/luxfi/LPs/blob/main/LPs/lp-9001-dex-trading-engine.md)
+> **Specification**: [LP-9001 DEX Trading Engine](https://github.com/luxdao/LPs/blob/main/LPs/lp-9001-dex-trading-engine.md)
 
 Spot trading is the most straightforward trading mode - direct exchange of assets at current market prices with immediate settlement.
 
@@ -76,7 +76,7 @@ Buyer                                    Seller
 ### Buy Order (Acquire Asset)
 
 ```typescript
-import { DEX } from '@luxfi/trading'
+import { DEX } from '@luxdao/trading'
 
 const dex = await DEX({ rpcUrl: 'https://api.lux.network/rpc' })
 

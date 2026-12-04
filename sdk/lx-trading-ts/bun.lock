@@ -3,7 +3,7 @@
   "configVersion": 0,
   "workspaces": {
     "": {
-      "name": "@luxfi/trading",
+      "name": "@luxdao/trading",
       "dependencies": {
         "axios": "^1.6.0",
         "ccxt": "^4.2.0",

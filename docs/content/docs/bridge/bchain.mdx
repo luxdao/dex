@@ -5,9 +5,9 @@ description: BridgeVM architecture, state machine, block structure, and LP-333 s
 
 # B-Chain (BridgeVM)
 
-> **Specification**: [LP-6000 B-Chain Bridge](https://github.com/luxfi/LPs/blob/main/LPs/lp-6000-b-chain-bridge-specification.md) | [LP-333 Dynamic Signer Rotation](https://github.com/luxfi/LPs/blob/main/LPs/lp-333-dynamic-signer-rotation.md)
+> **Specification**: [LP-6000 B-Chain Bridge](https://github.com/luxdao/LPs/blob/main/LPs/lp-6000-b-chain-bridge-specification.md) | [LP-333 Dynamic Signer Rotation](https://github.com/luxdao/LPs/blob/main/LPs/lp-333-dynamic-signer-rotation.md)
 >
-> **Source**: [`github.com/luxfi/node/vms/bridgevm`](https://github.com/luxfi/node/tree/main/vms/bridgevm)
+> **Source**: [`lux.network/node/vms/bridgevm`](https://github.com/luxdao/node/tree/main/vms/bridgevm)
 
 The B-Chain (Bridge Chain) is a dedicated blockchain for cross-chain operations, implementing MPC-based custody with LP-333 opt-in signer management.
 
@@ -15,12 +15,12 @@ The B-Chain (Bridge Chain) is a dedicated blockchain for cross-chain operations,
 
 | Component | File | Status |
 |-----------|------|--------|
-| BridgeVM Core | [`vm.go`](https://github.com/luxfi/node/blob/main/vms/bridgevm/vm.go) | Complete |
-| LP-333 RPC | [`rpc.go`](https://github.com/luxfi/node/blob/main/vms/bridgevm/rpc.go) | Complete |
-| Block Structure | [`block.go`](https://github.com/luxfi/node/blob/main/vms/bridgevm/block.go) | Complete |
-| Codec | [`codec.go`](https://github.com/luxfi/node/blob/main/vms/bridgevm/codec.go) | Complete |
-| Factory | [`factory.go`](https://github.com/luxfi/node/blob/main/vms/bridgevm/factory.go) | Complete |
-| Signer Tests | [`signer_test.go`](https://github.com/luxfi/node/blob/main/vms/bridgevm/signer_test.go) | Complete |
+| BridgeVM Core | [`vm.go`](https://github.com/luxdao/node/blob/main/vms/bridgevm/vm.go) | Complete |
+| LP-333 RPC | [`rpc.go`](https://github.com/luxdao/node/blob/main/vms/bridgevm/rpc.go) | Complete |
+| Block Structure | [`block.go`](https://github.com/luxdao/node/blob/main/vms/bridgevm/block.go) | Complete |
+| Codec | [`codec.go`](https://github.com/luxdao/node/blob/main/vms/bridgevm/codec.go) | Complete |
+| Factory | [`factory.go`](https://github.com/luxdao/node/blob/main/vms/bridgevm/factory.go) | Complete |
+| Signer Tests | [`signer_test.go`](https://github.com/luxdao/node/blob/main/vms/bridgevm/signer_test.go) | Complete |
 
 ## VM Architecture
 
@@ -568,4 +568,4 @@ go test -v ./vms/bridgevm/...
 - [MPC Custody](/docs/bridge/mpc) - CGGMP21 protocol details
 - [ThresholdVM](/docs/bridge/threshold) - T-Chain MPC operations
 - [Security](/docs/bridge/security) - Bond and slashing model
-- [LP-333 Specification](https://github.com/luxfi/LPs/blob/main/LPs/lp-333-dynamic-signer-rotation.md)
+- [LP-333 Specification](https://github.com/luxdao/LPs/blob/main/LPs/lp-333-dynamic-signer-rotation.md)

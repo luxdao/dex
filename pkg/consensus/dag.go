@@ -12,7 +12,7 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/luxfi/dex/pkg/dex"
+	"lux.network/dex/pkg/dex"
 )
 
 // Type definitions for consensus

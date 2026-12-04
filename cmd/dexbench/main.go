@@ -3,14 +3,14 @@
 
 // Command dexbench is a ZAP load generator and cross-arch determinism checker
 // for the standalone D-Chain DEX venue (`dexd run`). It is a CLIENT: it speaks
-// the FROZEN dex_* ZAP wire (pkg/zapwire) over github.com/luxfi/rpc, signs every
+// the FROZEN dex_* ZAP wire (pkg/zapwire) over lux.network/rpc, signs every
 // money-moving frame exactly as the chains/dexvm proxy and the 0x9010 precompile
 // do, and measures the full mempool -> BuildBlock -> Verify -> Accept round trip.
 //
 // There is no `dexd bench` subcommand in the binary; this is the canonical
 // load-gen the testnet harness drives. It is a pure-Go leaf (CGO_ENABLED=0): it
-// imports only pkg/zapwire (the frozen wire), github.com/luxfi/crypto (secp256k1
-// + keccak), and github.com/luxfi/rpc (the ZAP transport) — never the cgo/GPU
+// imports only pkg/zapwire (the frozen wire), lux.network/crypto (secp256k1
+// + keccak), and lux.network/rpc (the ZAP transport) — never the cgo/GPU
 // matcher in pkg/dex, so it builds and runs on any host (the load client need not
 // be the venue host).
 //
@@ -56,9 +56,9 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/dex/pkg/zapwire"
-	"github.com/luxfi/rpc"
+	"lux.network/crypto"
+	"lux.network/dex/pkg/zapwire"
+	"lux.network/rpc"
 )
 
 // --- auth constants re-defined from pkg/dchain (see package comment) ----------

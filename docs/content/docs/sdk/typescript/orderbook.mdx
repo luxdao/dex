@@ -29,7 +29,7 @@ interface OrderBook {
 ### Basic Snapshot
 
 ```typescript
-import { Client, OrderBook } from '@luxfi/trading';
+import { Client, OrderBook } from '@luxdao/trading';
 
 async function getOrderBookSnapshot(): Promise<void> {
   const client = new Client({
@@ -55,7 +55,7 @@ async function getOrderBookSnapshot(): Promise<void> {
 ### Custom Depth
 
 ```typescript
-import { Client, OrderBook } from '@luxfi/trading';
+import { Client, OrderBook } from '@luxdao/trading';
 
 async function getDeepOrderBook(): Promise<OrderBook> {
   const client = new Client({
@@ -85,7 +85,7 @@ async function getShallowOrderBook(): Promise<OrderBook> {
 ### Get Best Bid
 
 ```typescript
-import { Client } from '@luxfi/trading';
+import { Client } from '@luxdao/trading';
 
 async function getBestBid(): Promise<number> {
   const client = new Client({
@@ -102,7 +102,7 @@ async function getBestBid(): Promise<number> {
 ### Get Best Ask
 
 ```typescript
-import { Client } from '@luxfi/trading';
+import { Client } from '@luxdao/trading';
 
 async function getBestAsk(): Promise<number> {
   const client = new Client({
@@ -119,7 +119,7 @@ async function getBestAsk(): Promise<number> {
 ### Get Spread
 
 ```typescript
-import { Client } from '@luxfi/trading';
+import { Client } from '@luxdao/trading';
 
 interface SpreadInfo {
   bid: number;
@@ -169,7 +169,7 @@ async function displaySpread(): Promise<void> {
 ### Subscribe to Order Book Updates
 
 ```typescript
-import { Client, OrderBook } from '@luxfi/trading';
+import { Client, OrderBook } from '@luxdao/trading';
 
 async function subscribeToOrderBook(): Promise<void> {
   const client = new Client({
@@ -195,7 +195,7 @@ async function subscribeToOrderBook(): Promise<void> {
 ### Unsubscribe
 
 ```typescript
-import { Client, OrderBook } from '@luxfi/trading';
+import { Client, OrderBook } from '@luxdao/trading';
 
 async function unsubscribeExample(): Promise<void> {
   const client = new Client({
@@ -226,7 +226,7 @@ async function unsubscribeExample(): Promise<void> {
 ### Calculate Liquidity Depth
 
 ```typescript
-import { Client, OrderBook, OrderBookLevel } from '@luxfi/trading';
+import { Client, OrderBook, OrderBookLevel } from '@luxdao/trading';
 
 interface LiquidityDepth {
   bidLiquidity: number;
@@ -278,7 +278,7 @@ async function analyzeLiquidity(): Promise<void> {
 ### Calculate Market Impact
 
 ```typescript
-import { Client, OrderBook, OrderBookLevel } from '@luxfi/trading';
+import { Client, OrderBook, OrderBookLevel } from '@luxdao/trading';
 
 interface MarketImpact {
   averagePrice: number;
@@ -355,7 +355,7 @@ async function displayMarketImpact(): Promise<void> {
 ### Order Book Imbalance
 
 ```typescript
-import { Client, OrderBook } from '@luxfi/trading';
+import { Client, OrderBook } from '@luxdao/trading';
 
 interface OrderBookImbalance {
   bidVolume: number;
@@ -419,7 +419,7 @@ async function monitorImbalance(): Promise<void> {
 
 ```tsx
 import { useState, useEffect, useCallback } from 'react';
-import { Client, OrderBook } from '@luxfi/trading';
+import { Client, OrderBook } from '@luxdao/trading';
 
 interface UseOrderBookOptions {
   depth?: number;
@@ -551,7 +551,7 @@ function OrderBookDisplay(): JSX.Element {
 
 ```tsx
 import { useState, useEffect } from 'react';
-import { Client, OrderBook } from '@luxfi/trading';
+import { Client, OrderBook } from '@luxdao/trading';
 
 interface BestPrices {
   bid: number | null;
@@ -598,7 +598,7 @@ export function useBestPrices(
 ### Generate Depth Chart Data
 
 ```typescript
-import { OrderBook, OrderBookLevel } from '@luxfi/trading';
+import { OrderBook, OrderBookLevel } from '@luxdao/trading';
 
 interface DepthPoint {
   price: number;
@@ -638,7 +638,7 @@ function generateDepthChartData(book: OrderBook): DepthPoint[] {
 ### Price Level Aggregation
 
 ```typescript
-import { OrderBook, OrderBookLevel } from '@luxfi/trading';
+import { OrderBook, OrderBookLevel } from '@luxdao/trading';
 
 function aggregateOrderBook(
   book: OrderBook,

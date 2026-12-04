@@ -6,9 +6,9 @@ package dchain
 import (
 	"sync"
 
-	"github.com/luxfi/dex/pkg/dex"
-	"github.com/luxfi/dex/pkg/zapwire"
-	"github.com/luxfi/ids"
+	"lux.network/dex/pkg/dex"
+	"lux.network/dex/pkg/zapwire"
+	"lux.network/ids"
 )
 
 // results.go is the seam between consensus and a synchronous client: the per-tx

@@ -2,7 +2,7 @@ syntax = "proto3";
 
 package lxdex;
 
-option go_package = "github.com/luxfi/dex/pkg/grpc/pb";
+option go_package = "lux.network/dex/pkg/grpc/pb";
 
 // LX gRPC Service for internal Lux Network IPC
 service LXDEXService {

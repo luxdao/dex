@@ -5,11 +5,11 @@ description: Client libraries for integrating with LX - TypeScript, Python, Go, 
 
 # LX SDK Documentation
 
-> **Specification**: [LP-9002 DEX API & RPC](https://github.com/luxfi/LPs/blob/main/LPs/lp-9002-dex-api-rpc-specification.md) | [Discussions](https://github.com/luxfi/LPs/discussions)
+> **Specification**: [LP-9002 DEX API & RPC](https://github.com/luxdao/LPs/blob/main/LPs/lp-9002-dex-api-rpc-specification.md) | [Discussions](https://github.com/luxdao/LPs/discussions)
 
 ## Releases
 
-**Latest**: [v1.2.1](https://github.com/luxfi/dex/releases/tag/v1.2.1) | [All Releases](https://github.com/luxfi/dex/releases)
+**Latest**: [v1.2.1](https://github.com/luxdao/dex/releases/tag/v1.2.1) | [All Releases](https://github.com/luxdao/dex/releases)
 
 ## Overview
 
@@ -24,13 +24,13 @@ LX provides multiple SDKs and APIs for integration:
 
 | SDK | Package | Install | Status |
 |-----|---------|---------|--------|
-| TypeScript (base) | [`@luxfi/dex`](https://npmjs.com/package/@luxfi/dex) | `npm install @luxfi/dex` | ✅ Published |
-| TypeScript (trading) | [`@luxfi/trading`](https://npmjs.com/package/@luxfi/trading) | `npm install @luxfi/trading` | ✅ Published |
+| TypeScript (base) | [`@luxdao/dex`](https://npmjs.com/package/@luxdao/dex) | `npm install @luxdao/dex` | ✅ Published |
+| TypeScript (trading) | [`@luxdao/trading`](https://npmjs.com/package/@luxdao/trading) | `npm install @luxdao/trading` | ✅ Published |
 | Python | [`lux-dex`](https://pypi.org/project/lux-dex/) | `pip install lux-dex` | ✅ Published |
-| Go | `github.com/luxfi/dex/sdk/go` | `go get github.com/luxfi/dex/sdk/go` | ✅ Published |
+| Go | `lux.network/dex/sdk/go` | `go get lux.network/dex/sdk/go` | ✅ Published |
 | Rust | [`lux-dex`](https://crates.io/crates/lux-dex) | `cargo add lux-dex` | ✅ Published |
-| C | `lxdex` | [Build from source](https://github.com/luxfi/dex/tree/main/sdk/c) | ✅ Complete |
-| C++ | `lxdex` | [Build from source](https://github.com/luxfi/dex/tree/main/sdk/cpp) | ✅ Complete |
+| C | `lxdex` | [Build from source](https://github.com/luxdao/dex/tree/main/sdk/c) | ✅ Complete |
+| C++ | `lxdex` | [Build from source](https://github.com/luxdao/dex/tree/main/sdk/cpp) | ✅ Complete |
 
 ## Quick Start
 
@@ -54,26 +54,26 @@ This starts:
 
 LX provides two TypeScript packages:
 
-- **`@luxfi/dex`** - Core SDK for building on the DEX (Client class, types, low-level API)
-- **`@luxfi/trading`** - High-level trading SDK with convenience helpers (DEX(), AMM(), CCXT)
+- **`@luxdao/dex`** - Core SDK for building on the DEX (Client class, types, low-level API)
+- **`@luxdao/trading`** - High-level trading SDK with convenience helpers (DEX(), AMM(), CCXT)
 
 ### Installation
 
 ```bash
 # Core SDK (for building applications)
-npm install @luxfi/dex
+npm install @luxdao/dex
 
 # Trading SDK (for bots and trading strategies)
-npm install @luxfi/trading
+npm install @luxdao/trading
 
 # Or install both
-npm install @luxfi/dex @luxfi/trading
+npm install @luxdao/dex @luxdao/trading
 ```
 
-### Quick Start with @luxfi/trading
+### Quick Start with @luxdao/trading
 
 ```typescript
-import { DEX } from '@luxfi/trading'
+import { DEX } from '@luxdao/trading'
 
 // Simple initialization with factory function
 const dex = await DEX({ rpcUrl: 'http://localhost:8080/rpc' })
@@ -84,10 +84,10 @@ const order = await dex.limitBuy('BTC-USD', '1.0', '50000')
 console.log('Order placed:', order.orderId)
 ```
 
-### Building with @luxfi/dex
+### Building with @luxdao/dex
 
 ```typescript
-import { Client, ClientConfig, OrderType, OrderSide } from '@luxfi/dex'
+import { Client, ClientConfig, OrderType, OrderSide } from '@luxdao/dex'
 
 // Full control with the base Client
 const config: ClientConfig = {
@@ -129,10 +129,10 @@ dex.subscribeUserOrders((order) => {
 })
 ```
 
-### Multi-Venue Trading with @luxfi/trading
+### Multi-Venue Trading with @luxdao/trading
 
 ```typescript
-import { Client, Config, NativeVenueConfig } from '@luxfi/trading'
+import { Client, Config, NativeVenueConfig } from '@luxdao/trading'
 
 // Aggregate liquidity across venues
 const config = new Config()
@@ -222,7 +222,7 @@ asyncio.run(main())
 ### Installation
 
 ```bash
-go get github.com/luxfi/dex/sdk/go
+go get lux.network/dex/sdk/go
 ```
 
 ### Basic Usage
@@ -235,7 +235,7 @@ import (
     "fmt"
     "log"
     
-    "github.com/luxfi/dex/sdk/go/lxdex"
+    "lux.network/dex/sdk/go/lxdex"
 )
 
 func main() {
@@ -286,7 +286,7 @@ for {
 import (
     "context"
     "google.golang.org/grpc"
-    pb "github.com/luxfi/dex/pkg/grpc/pb"
+    pb "lux.network/dex/pkg/grpc/pb"
 )
 
 // Connect to gRPC server
@@ -356,7 +356,7 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
 ### Installation
 
 ```bash
-git clone https://github.com/luxfi/dex
+git clone https://github.com/luxdao/dex
 cd dex/sdk/cpp
 mkdir build && cd build
 cmake .. -DCMAKE_BUILD_TYPE=Release
@@ -406,7 +406,7 @@ int main() {
 ### Installation
 
 ```bash
-git clone https://github.com/luxfi/dex
+git clone https://github.com/luxdao/dex
 cd dex/sdk/c
 mkdir build && cd build
 cmake .. -DCMAKE_BUILD_TYPE=Release
@@ -600,6 +600,6 @@ go test ./...      # Go
 
 ## Support
 
-- GitHub: https://github.com/luxfi/dex
+- GitHub: https://github.com/luxdao/dex
 - Documentation: https://dex.lux.network
 - Discord: https://discord.gg/luxfi

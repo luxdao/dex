@@ -6,20 +6,20 @@ description: Order matching algorithms - FIFO, Pro-rata, and price-time priority
 # Matching Engine
 
 <Callout type="info">
-**LP Specification**: [LP-9000: High-Performance DEX Core Engine - Section 4: Matching Engine](https://github.com/luxfi/LPs/blob/main/LPs/LP-9000.md#4-matching-engine)
+**LP Specification**: [LP-9000: High-Performance DEX Core Engine - Section 4: Matching Engine](https://github.com/luxdao/LPs/blob/main/LPs/LP-9000.md#4-matching-engine)
 </Callout>
 
 ## Implementation Status
 
 | Component | Status | Source |
 |-----------|--------|--------|
-| Price-Time Priority (FIFO) | Complete | [pkg/lx/orderbook.go#L767-L880](https://github.com/luxfi/dex/blob/main/pkg/lx/orderbook.go#L767-L880) |
-| Immediate Matching | Complete | [pkg/lx/orderbook.go#L629-L725](https://github.com/luxfi/dex/blob/main/pkg/lx/orderbook.go#L629-L725) |
-| Market Order Processing | Complete | [pkg/lx/orderbook.go#L727-L764](https://github.com/luxfi/dex/blob/main/pkg/lx/orderbook.go#L727-L764) |
-| Self-Trade Prevention | Complete | [pkg/lx/orderbook.go#L908-L942](https://github.com/luxfi/dex/blob/main/pkg/lx/orderbook.go#L908-L942) |
-| Post-Only Validation | Complete | [pkg/lx/orderbook.go#L944-L965](https://github.com/luxfi/dex/blob/main/pkg/lx/orderbook.go#L944-L965) |
-| Advanced Order Types | Complete | [pkg/lx/orderbook_advanced.go](https://github.com/luxfi/dex/blob/main/pkg/lx/orderbook_advanced.go) |
-| MLX Batch Processing | Complete | [pkg/engine/mlx_engine.go#L53-L84](https://github.com/luxfi/dex/blob/main/pkg/engine/mlx_engine.go#L53-L84) |
+| Price-Time Priority (FIFO) | Complete | [pkg/lx/orderbook.go#L767-L880](https://github.com/luxdao/dex/blob/main/pkg/lx/orderbook.go#L767-L880) |
+| Immediate Matching | Complete | [pkg/lx/orderbook.go#L629-L725](https://github.com/luxdao/dex/blob/main/pkg/lx/orderbook.go#L629-L725) |
+| Market Order Processing | Complete | [pkg/lx/orderbook.go#L727-L764](https://github.com/luxdao/dex/blob/main/pkg/lx/orderbook.go#L727-L764) |
+| Self-Trade Prevention | Complete | [pkg/lx/orderbook.go#L908-L942](https://github.com/luxdao/dex/blob/main/pkg/lx/orderbook.go#L908-L942) |
+| Post-Only Validation | Complete | [pkg/lx/orderbook.go#L944-L965](https://github.com/luxdao/dex/blob/main/pkg/lx/orderbook.go#L944-L965) |
+| Advanced Order Types | Complete | [pkg/lx/orderbook_advanced.go](https://github.com/luxdao/dex/blob/main/pkg/lx/orderbook_advanced.go) |
+| MLX Batch Processing | Complete | [pkg/engine/mlx_engine.go#L53-L84](https://github.com/luxdao/dex/blob/main/pkg/engine/mlx_engine.go#L53-L84) |
 
 ## Matching Algorithm Overview
 

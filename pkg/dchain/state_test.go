@@ -11,8 +11,8 @@ import (
 
 	"golang.org/x/crypto/sha3"
 
-	"github.com/luxfi/dex/pkg/dex"
-	"github.com/luxfi/dex/pkg/zapwire"
+	"lux.network/dex/pkg/dex"
+	"lux.network/dex/pkg/zapwire"
 )
 
 // The block root is pinned here the same way the genesis root is pinned in

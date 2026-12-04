@@ -5,9 +5,9 @@ description: Leveraged perpetual trading with cross-margin and isolated margin s
 
 # Margin Trading
 
-> **Specification**: [LP-9060 DeFi Protocols Overview](https://github.com/luxfi/lps/blob/main/LPs/lp-9060-defi-protocols-overview.md)
+> **Specification**: [LP-9060 DeFi Protocols Overview](https://github.com/luxdao/lps/blob/main/LPs/lp-9060-defi-protocols-overview.md)
 >
-> **Implementation**: [`github.com/luxfi/standard/src/gmx2`](https://github.com/luxfi/standard/tree/main/src/gmx2)
+> **Implementation**: [`lux.network/standard/src/gmx2`](https://github.com/luxdao/standard/tree/main/src/gmx2)
 
 The LX margin trading system enables leveraged perpetual trading up to 50x with cross-margin and isolated margin modes, advanced order types, and real-time liquidation protection.
 
@@ -15,11 +15,11 @@ The LX margin trading system enables leveraged perpetual trading up to 50x with 
 
 | Component | Source | Status | Description |
 |-----------|--------|--------|-------------|
-| Vault Core | [`gmx2/contracts/core/Vault.sol`](https://github.com/luxfi/standard/tree/main/src/gmx2/contracts/core/Vault.sol) | Production | Main trading vault |
-| Position Manager | [`gmx2/contracts/core/PositionManager.sol`](https://github.com/luxfi/standard/tree/main/src/gmx2/contracts/core/PositionManager.sol) | Production | Position lifecycle |
-| Price Feed | [`gmx2/contracts/core/VaultPriceFeed.sol`](https://github.com/luxfi/standard/tree/main/src/gmx2/contracts/core/VaultPriceFeed.sol) | Production | Oracle integration |
-| Liquidation | [`gmx2/contracts/core/Liquidator.sol`](https://github.com/luxfi/standard/tree/main/src/gmx2/contracts/core/Liquidator.sol) | Production | Position liquidation |
-| Router | [`gmx2/contracts/core/Router.sol`](https://github.com/luxfi/standard/tree/main/src/gmx2/contracts/core/Router.sol) | Production | Trade routing |
+| Vault Core | [`gmx2/contracts/core/Vault.sol`](https://github.com/luxdao/standard/tree/main/src/gmx2/contracts/core/Vault.sol) | Production | Main trading vault |
+| Position Manager | [`gmx2/contracts/core/PositionManager.sol`](https://github.com/luxdao/standard/tree/main/src/gmx2/contracts/core/PositionManager.sol) | Production | Position lifecycle |
+| Price Feed | [`gmx2/contracts/core/VaultPriceFeed.sol`](https://github.com/luxdao/standard/tree/main/src/gmx2/contracts/core/VaultPriceFeed.sol) | Production | Oracle integration |
+| Liquidation | [`gmx2/contracts/core/Liquidator.sol`](https://github.com/luxdao/standard/tree/main/src/gmx2/contracts/core/Liquidator.sol) | Production | Position liquidation |
+| Router | [`gmx2/contracts/core/Router.sol`](https://github.com/luxdao/standard/tree/main/src/gmx2/contracts/core/Router.sol) | Production | Trade routing |
 
 ## Architecture
 
@@ -113,7 +113,7 @@ package main
 import (
     "context"
     "fmt"
-    "github.com/luxfi/dex/pkg/defi/margin"
+    "lux.network/dex/pkg/defi/margin"
 )
 
 func openLongPosition(ctx context.Context) error {

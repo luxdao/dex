@@ -1,4 +1,4 @@
-module github.com/luxfi/dex/sdk/go
+module lux.network/dex/sdk/go
 
 go 1.26.8
 
@@ -6,7 +6,7 @@ go 1.26.8
 // set. Default builds (JSON-RPC + WebSocket) pull zero gRPC code.
 require (
 	github.com/gorilla/websocket v1.5.4-0.20250319132907-e064f32e3674
-	github.com/luxfi/dex v0.0.0
+	lux.network/dex v1.14.57
 	google.golang.org/grpc v1.79.1
 )
 
@@ -19,4 +19,4 @@ require (
 	google.golang.org/protobuf v1.36.11 // indirect
 )
 
-replace github.com/luxfi/dex => ../../
+replace lux.network/dex => ../../

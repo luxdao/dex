@@ -12,7 +12,7 @@ Access account information, balances, positions, and margin data using the TypeS
 The SDK provides access to account data through the main client and specialized sub-clients:
 
 ```typescript
-import { Client } from '@luxfi/trading';
+import { Client } from '@luxdao/trading';
 
 const client = new Client({
   rpcUrl: 'http://localhost:8080/rpc',
@@ -31,7 +31,7 @@ const liquidationMonitor = client.liquidationMonitor;
 ### Get Margin Status
 
 ```typescript
-import { Client, MarginInfo } from '@luxfi/trading';
+import { Client, MarginInfo } from '@luxdao/trading';
 
 async function getMarginStatus(userId: string): Promise<MarginInfo> {
   const client = new Client({
@@ -70,7 +70,7 @@ interface MarginInfo {
 ### Check Liquidation Risk
 
 ```typescript
-import { Client, LiquidationRisk } from '@luxfi/trading';
+import { Client, LiquidationRisk } from '@luxdao/trading';
 
 async function checkLiquidationRisk(userId: string): Promise<LiquidationRisk> {
   const client = new Client({
@@ -113,7 +113,7 @@ interface LiquidationRisk {
 ### Risk Level Actions
 
 ```typescript
-import { LiquidationRisk } from '@luxfi/trading';
+import { LiquidationRisk } from '@luxdao/trading';
 
 function handleRiskLevel(risk: LiquidationRisk): void {
   switch (risk.riskLevel) {
@@ -144,7 +144,7 @@ function handleRiskLevel(risk: LiquidationRisk): void {
 ### Query Liquidations
 
 ```typescript
-import { Client, LiquidationInfo } from '@luxfi/trading';
+import { Client, LiquidationInfo } from '@luxdao/trading';
 
 async function getRecentLiquidations(symbol: string): Promise<LiquidationInfo[]> {
   const client = new Client({
@@ -188,7 +188,7 @@ interface LiquidationInfo {
 ### Subscribe to Liquidations
 
 ```typescript
-import { Client, LiquidationInfo } from '@luxfi/trading';
+import { Client, LiquidationInfo } from '@luxdao/trading';
 
 async function monitorLiquidations(): Promise<void> {
   const client = new Client({
@@ -213,7 +213,7 @@ async function monitorLiquidations(): Promise<void> {
 ### Subscribe to Margin Calls
 
 ```typescript
-import { Client } from '@luxfi/trading';
+import { Client } from '@luxdao/trading';
 
 interface MarginCallEvent {
   userId: string;
@@ -246,7 +246,7 @@ async function monitorMarginCalls(userId: string): Promise<void> {
 ### Get Settlement Batch
 
 ```typescript
-import { Client, SettlementBatch } from '@luxfi/trading';
+import { Client, SettlementBatch } from '@luxdao/trading';
 
 async function getSettlementInfo(batchId: number): Promise<SettlementBatch> {
   const client = new Client({
@@ -289,7 +289,7 @@ interface SettlementBatch {
 ### Subscribe to Settlements
 
 ```typescript
-import { Client, SettlementBatch } from '@luxfi/trading';
+import { Client, SettlementBatch } from '@luxdao/trading';
 
 async function monitorSettlements(): Promise<void> {
   const client = new Client({
@@ -315,7 +315,7 @@ async function monitorSettlements(): Promise<void> {
 ### Get Insurance Fund Status
 
 ```typescript
-import { Client, InsuranceFundStatus } from '@luxfi/trading';
+import { Client, InsuranceFundStatus } from '@luxdao/trading';
 
 async function getInsuranceFundStatus(): Promise<InsuranceFundStatus> {
   const client = new Client({
@@ -353,7 +353,7 @@ interface InsuranceFundStatus {
 
 ```tsx
 import { useState, useEffect } from 'react';
-import { Client, MarginInfo } from '@luxfi/trading';
+import { Client, MarginInfo } from '@luxdao/trading';
 
 interface UseMarginResult {
   margin: MarginInfo | null;
@@ -405,7 +405,7 @@ export function useMargin(
 
 ```tsx
 import { useState, useEffect } from 'react';
-import { Client, LiquidationRisk } from '@luxfi/trading';
+import { Client, LiquidationRisk } from '@luxdao/trading';
 
 interface UseLiquidationRiskResult {
   risk: LiquidationRisk | null;
@@ -524,7 +524,7 @@ export default AccountDashboard;
 ### Complete Account Monitor
 
 ```typescript
-import { Client, MarginInfo, LiquidationRisk, LiquidationInfo } from '@luxfi/trading';
+import { Client, MarginInfo, LiquidationRisk, LiquidationInfo } from '@luxdao/trading';
 
 interface AccountMonitorOptions {
   marginCheckInterval?: number;

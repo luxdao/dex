@@ -5,25 +5,25 @@ description: Complete TypeScript SDK for LX - installation, configuration, and q
 
 # TypeScript SDK
 
-The `@luxfi/trading` package provides a complete TypeScript client for interacting with LX. It supports both browser and Node.js environments with full type safety, CCXT compatibility, and Hummingbot integration.
+The `@luxdao/trading` package provides a complete TypeScript client for interacting with LX. It supports both browser and Node.js environments with full type safety, CCXT compatibility, and Hummingbot integration.
 
 ## Installation
 
 ```bash
-npm install @luxfi/trading
+npm install @luxdao/trading
 ```
 
 Or with other package managers:
 
 ```bash
 # pnpm
-pnpm add @luxfi/trading
+pnpm add @luxdao/trading
 
 # yarn
-yarn add @luxfi/trading
+yarn add @luxdao/trading
 
 # bun
-bun add @luxfi/trading
+bun add @luxdao/trading
 ```
 
 ## Requirements
@@ -36,7 +36,7 @@ bun add @luxfi/trading
 ### Simple DEX Client
 
 ```typescript
-import { DEX } from '@luxfi/trading';
+import { DEX } from '@luxdao/trading';
 
 // Create DEX client (OrderBook orderbook exchange)
 const dex = await DEX({ rpcUrl: 'http://localhost:8080/rpc' });
@@ -53,7 +53,7 @@ console.log('Best bid:', book.bestBid());
 ### Simple AMM Client
 
 ```typescript
-import { AMM } from '@luxfi/trading';
+import { AMM } from '@luxdao/trading';
 
 // Create AMM client (C-chain automated market maker)
 const amm = await AMM({ rpcUrl: 'http://localhost:8080/rpc' });
@@ -72,7 +72,7 @@ console.log('Swap executed:', trade.tradeId);
 For advanced use cases connecting to multiple venues:
 
 ```typescript
-import { Client, Config } from '@luxfi/trading';
+import { Client, Config } from '@luxdao/trading';
 
 const config = Config.fromObject({
   native: {
@@ -102,7 +102,7 @@ const aggBook = await client.aggregatedOrderbook('BTC-USDC');
 ### Place Orders
 
 ```typescript
-import { DEX, Side, OrderType, TimeInForce } from '@luxfi/trading';
+import { DEX, Side, OrderType, TimeInForce } from '@luxdao/trading';
 
 const dex = await DEX({ rpcUrl: 'http://localhost:8080/rpc' });
 
@@ -122,7 +122,7 @@ await dex.cancelOrder(limitOrder.orderId, 'BTC-USDC', 'lx-dex');
 ### Real-Time Data
 
 ```typescript
-import { DEX } from '@luxfi/trading';
+import { DEX } from '@luxdao/trading';
 
 const dex = await DEX({
   rpcUrl: 'http://localhost:8080/rpc',
@@ -193,7 +193,7 @@ The SDK exports the following modules:
 ### Execution Algorithms
 
 ```typescript
-import { TwapExecutor, VwapExecutor, IcebergExecutor, SniperExecutor } from '@luxfi/trading';
+import { TwapExecutor, VwapExecutor, IcebergExecutor, SniperExecutor } from '@luxdao/trading';
 ```
 
 ### Financial Math
@@ -207,7 +207,7 @@ import {
   sharpeRatio,
   valueAtRisk,
   conditionalVaR
-} from '@luxfi/trading';
+} from '@luxdao/trading';
 ```
 
 ## Error Handling
@@ -215,7 +215,7 @@ import {
 All SDK methods throw typed errors that can be caught and handled:
 
 ```typescript
-import { DEX } from '@luxfi/trading';
+import { DEX } from '@luxdao/trading';
 
 async function safeOperation(): Promise<void> {
   const dex = await DEX({ rpcUrl: 'http://localhost:8080/rpc' });

@@ -1,20 +1,20 @@
-# @luxfi/dex-sdk
+# @luxdao/dex-sdk
 
 Clean-room **BSD-3-Clause** TypeScript client for the Lux DEX. One client
 vocabulary over the four DEX paths:
 
 | Subpath | Path | Engine source | Use |
 |---|---|---|---|
-| `@luxfi/dex-sdk/precompile` | V4 on-chain | Settlement precompile `0x9999` (LP-9999) | On-chain settlement via the MIT `@luxfi/exchange` ABIs + viem |
-| `@luxfi/dex-sdk/zap` | Binary OrderBook wire | `pkg/zapwire` | Lowest-latency take/place |
-| `@luxfi/dex-sdk/fix` | FIXT.1.1 / FIX.5.0SP2 | `pkg/fix` | Institutional order entry |
-| `@luxfi/dex-sdk/ws` | JSON WebSocket | `pkg/api` | No server runs this today — see Status |
+| `@luxdao/dex-sdk/precompile` | V4 on-chain | Settlement precompile `0x9999` (LP-9999) | On-chain settlement via the MIT `@luxdao/exchange` ABIs + viem |
+| `@luxdao/dex-sdk/zap` | Binary OrderBook wire | `pkg/zapwire` | Lowest-latency take/place |
+| `@luxdao/dex-sdk/fix` | FIXT.1.1 / FIX.5.0SP2 | `pkg/fix` | Institutional order entry |
+| `@luxdao/dex-sdk/ws` | JSON WebSocket | `pkg/api` | No server runs this today — see Status |
 
 ## License & provenance
 
 BSD-3-Clause (`Copyright (C) 2019-2026, Lux Industries Inc.`). Written
 clean-room: **no Uniswap/GPL-derived code**. Runtime dependencies are MIT
-(`@luxfi/exchange`, `viem`). This package is the non-GPL client surface the apps
+(`@luxdao/exchange`, `viem`). This package is the non-GPL client surface the apps
 import; the GPL-3.0 Uniswap-interface forks live in the `luxexchange` org and
 are never a dependency of this SDK.
 

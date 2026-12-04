@@ -6,7 +6,7 @@ import (
 	"log"
 	"time"
 
-	"github.com/luxfi/dex/sdk/go/client"
+	"lux.network/dex/sdk/go/client"
 )
 
 func main() {

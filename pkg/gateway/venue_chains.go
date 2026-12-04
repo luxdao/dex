@@ -79,7 +79,7 @@ var (
 	usdBase     = Numeraires{Stable: "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913", Hub: "0x4200000000000000000000000000000000000006"}
 	usdBNB      = Numeraires{Stable: "0x8AC76a51cc950d9822D68b83fE1Ad97B32Cd580d", Hub: "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c"}
 
-	// LUSD and WLUX, from luxfi/standard deployments/venue/96369.json. Both
+	// LUSD and WLUX, from lux.network/standard deployments/venue/96369.json. Both
 	// read back from the chain itself: 18 decimals, "Lux Dollar" and
 	// "Wrapped LUX".
 	usdLux = Numeraires{Stable: "0xF032B713ddD6542dd6631Ac3d52F4982750EDf78", Hub: "0x66dbed9572eb9be45ef05526c65beddf8d60a672"}

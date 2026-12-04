@@ -5,7 +5,7 @@ description: Complete guide to trading on LX - spot, perpetuals, margin, and adv
 
 # Trading Overview
 
-> **Specification**: [LP-9001 DEX Trading Engine](https://github.com/luxfi/LPs/blob/main/LPs/lp-9001-dex-trading-engine.md) | [LP-9003 High-Performance DEX](https://github.com/luxfi/LPs/blob/main/LPs/lp-9003-high-performance-dex-protocol.md)
+> **Specification**: [LP-9001 DEX Trading Engine](https://github.com/luxdao/LPs/blob/main/LPs/lp-9001-dex-trading-engine.md) | [LP-9003 High-Performance DEX](https://github.com/luxdao/LPs/blob/main/LPs/lp-9003-high-performance-dex-protocol.md)
 
 LX provides institutional-grade trading infrastructure with sub-microsecond latency and 434M+ orders per second throughput.
 
@@ -76,7 +76,7 @@ LX provides institutional-grade trading infrastructure with sub-microsecond late
 ### 1. Place a Limit Order
 
 ```typescript
-import { DEX } from '@luxfi/trading'
+import { DEX } from '@luxdao/trading'
 
 const dex = await DEX({ rpcUrl: 'https://api.lux.network/rpc' })
 

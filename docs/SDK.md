@@ -91,7 +91,7 @@ See `proto/lxdex.proto` for the complete service definition.
 import (
     "context"
     "google.golang.org/grpc"
-    pb "github.com/luxfi/dex/pkg/grpc/pb"
+    pb "lux.network/dex/pkg/grpc/pb"
 )
 
 // Connect to gRPC server
@@ -134,11 +134,11 @@ ws.send(JSON.stringify({
 ### TypeScript/JavaScript SDK
 
 ```bash
-npm install @luxfi/trading
+npm install @luxdao/trading
 ```
 
 ```typescript
-import { Client } from '@luxfi/trading';
+import { Client } from '@luxdao/trading';
 
 const client = new Client({
     rpcUrl: 'http://localhost:8080/rpc',
@@ -193,12 +193,12 @@ print(f"Best ask: {book['asks'][0]}")
 ### Go SDK
 
 ```bash
-go get github.com/luxfi/dex/sdk/go
+go get lux.network/dex/sdk/go
 ```
 
 ```go
 import (
-    "github.com/luxfi/dex/sdk/go/lxdex"
+    "lux.network/dex/sdk/go/lxdex"
 )
 
 client := lxdex.NewClient(
@@ -339,7 +339,7 @@ go test ./...      # Go
 
 ## Support
 
-- GitHub: https://github.com/luxfi/dex
+- GitHub: https://github.com/luxdao/dex
 - Documentation: https://docs.luxfi.com/dex
 - Discord: https://discord.gg/luxfi
 

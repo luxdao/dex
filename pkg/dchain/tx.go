@@ -2,7 +2,7 @@
 // See the file LICENSE for licensing terms.
 
 // Package dchain is the standalone D-Chain DEX virtual machine: a
-// block.ChainVM (github.com/luxfi/consensus/engine/chain/block) that runs the
+// block.ChainVM (lux.network/consensus/engine/chain/block) that runs the
 // dex.OrderBook matcher inside consensus. Orders arrive as ZAP frames, are
 // queued in a mempool (never executed synchronously), drained into a block in
 // sequence order, matched at Block.Verify against a versiondb overlay so every
@@ -19,8 +19,8 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/luxfi/dex/pkg/zapwire"
-	"github.com/luxfi/ids"
+	"lux.network/dex/pkg/zapwire"
+	"lux.network/ids"
 )
 
 // TxType is the one-byte discriminant prefixing every transaction body. The body

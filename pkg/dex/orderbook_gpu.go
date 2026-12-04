@@ -38,7 +38,7 @@ import (
 	"runtime"
 	"unsafe"
 
-	"github.com/luxfi/crypto/backend"
+	"lux.network/crypto/backend"
 )
 
 // MatchOrderGPU matches one incoming taker against a subset of book orders

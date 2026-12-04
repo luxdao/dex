@@ -10,11 +10,11 @@ import (
 
 	"strings"
 
-	"github.com/luxfi/database"
-	"github.com/luxfi/database/versiondb"
-	"github.com/luxfi/ids"
-	luxvm "github.com/luxfi/vm"
-	"github.com/luxfi/vm/chains/atomic"
+	"lux.network/database"
+	"lux.network/database/versiondb"
+	"lux.network/ids"
+	luxvm "lux.network/vm"
+	"lux.network/vm/chains/atomic"
 )
 
 // atomic_prove_test.go exercises proveClaim — the rail's block-level authenticator —

@@ -6,8 +6,8 @@ package dchain
 import (
 	"sync"
 
-	"github.com/luxfi/consensus/engine/chain/block"
-	"github.com/luxfi/ids"
+	"lux.network/consensus/engine/chain/block"
+	"lux.network/ids"
 )
 
 // mempool.go is the d-chain pending-transaction queue. ZAP write frames

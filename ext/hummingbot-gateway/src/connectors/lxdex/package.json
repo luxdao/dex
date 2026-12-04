@@ -35,12 +35,12 @@
   "license": "Apache-2.0",
   "repository": {
     "type": "git",
-    "url": "https://github.com/luxfi/dex.git",
+    "url": "https://github.com/luxdao/dex.git",
     "directory": "hummingbot-gateway/src/connectors/lxdex"
   },
   "homepage": "https://dex.lux.network",
   "bugs": {
-    "url": "https://github.com/luxfi/dex/issues"
+    "url": "https://github.com/luxdao/dex/issues"
   },
   "peerDependencies": {
     "fastify": "^4.0.0"

@@ -8,12 +8,12 @@ import (
 	"fmt"
 	"sort"
 
-	"github.com/luxfi/crypto/hash"
-	"github.com/luxfi/crypto/merkle"
-	"github.com/luxfi/database"
-	"github.com/luxfi/dex/pkg/dex"
-	"github.com/luxfi/dex/pkg/zapwire"
-	"github.com/luxfi/ids"
+	"lux.network/crypto/hash"
+	"lux.network/crypto/merkle"
+	"lux.network/database"
+	"lux.network/dex/pkg/dex"
+	"lux.network/dex/pkg/zapwire"
+	"lux.network/ids"
 )
 
 // state.go is the d-chain key/value schema and the state root. The schema lives
@@ -806,7 +806,7 @@ func writeGenesis(db database.KeyValueWriter, blockBytes []byte) error {
 
 // =========================================================================
 // State root — REUSES the audited xvm execution_root construction:
-// keccak256 tagged binary Merkle (RFC-6962, github.com/luxfi/crypto/merkle) for
+// keccak256 tagged binary Merkle (RFC-6962, lux.network/crypto/merkle) for
 // each variable-length sub-root, and a fixed-shape keccak256 composition for the
 // final root. Identical primitives to vms/xvm/state/xvmroot; the leaves here are
 // the d-chain's fixed-point DEXOrder / DEXTrade rows.

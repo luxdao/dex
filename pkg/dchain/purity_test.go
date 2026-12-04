@@ -18,7 +18,7 @@ import (
 // ZERO networking/gossip primitives: it parses, verifies, accepts, and matches
 // blocks under consensus, but it NEVER propagates them. Propagation, gossip,
 // vote distribution, and ancestor fetch are the consensus engine's job
-// (luxfi/consensus), not the VM's. If someone reintroduces a networking symbol
+// (lux.network/consensus), not the VM's. If someone reintroduces a networking symbol
 // here, they are re-braiding two concerns that the architecture keeps separate
 // (and re-opening the door to VM-side gossip bugs). This test fails the moment
 // any package source file references such a symbol.
@@ -67,7 +67,7 @@ func TestDChainVM_IsPureBlockChainVM(t *testing.T) {
 				line := 1 + strings.Count(src[:idx], "\n")
 				t.Errorf("PURITY VIOLATION: %s:%d references networking symbol %q — "+
 					"the dexvm must stay a pure block.ChainVM; propagation/gossip/catch-up "+
-					"belongs in luxfi/consensus, not the VM. Remove it.", name, line, tok)
+					"belongs in lux.network/consensus, not the VM. Remove it.", name, line, tok)
 			}
 		}
 	}

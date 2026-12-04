@@ -12,7 +12,7 @@ The TypeScript SDK provides WebSocket support for real-time market data, order u
 ### Establishing Connection
 
 ```typescript
-import { Client } from '@luxfi/trading';
+import { Client } from '@luxdao/trading';
 
 async function connectWebSocket(): Promise<void> {
   const client = new Client({
@@ -31,7 +31,7 @@ async function connectWebSocket(): Promise<void> {
 ### Disconnecting
 
 ```typescript
-import { Client } from '@luxfi/trading';
+import { Client } from '@luxdao/trading';
 
 function disconnectWebSocket(client: Client): void {
   client.disconnect();
@@ -44,7 +44,7 @@ function disconnectWebSocket(client: Client): void {
 ### Subscribe to Channels
 
 ```typescript
-import { Client } from '@luxfi/trading';
+import { Client } from '@luxdao/trading';
 
 async function subscribeToChannels(): Promise<void> {
   const client = new Client({
@@ -73,7 +73,7 @@ async function subscribeToChannels(): Promise<void> {
 ### Unsubscribe from Channels
 
 ```typescript
-import { Client, OrderBook } from '@luxfi/trading';
+import { Client, OrderBook } from '@luxdao/trading';
 
 async function unsubscribeExample(): Promise<void> {
   const client = new Client({
@@ -114,7 +114,7 @@ async function unsubscribeExample(): Promise<void> {
 ### Manual Reconnection
 
 ```typescript
-import { Client } from '@luxfi/trading';
+import { Client } from '@luxdao/trading';
 
 class ReconnectingClient {
   private client: Client;
@@ -180,7 +180,7 @@ class ReconnectingClient {
 ### Automatic Reconnection with Event Handling
 
 ```typescript
-import { Client, OrderBook, Trade } from '@luxfi/trading';
+import { Client, OrderBook, Trade } from '@luxdao/trading';
 
 interface Subscription {
   channel: string;
@@ -271,7 +271,7 @@ class AutoReconnectClient {
 ### Ping-Pong Heartbeat
 
 ```typescript
-import { Client } from '@luxfi/trading';
+import { Client } from '@luxdao/trading';
 
 class HeartbeatClient {
   private client: Client;
@@ -351,7 +351,7 @@ async function useHeartbeatClient(): Promise<void> {
 ### Custom Message Handler
 
 ```typescript
-import { Client } from '@luxfi/trading';
+import { Client } from '@luxdao/trading';
 
 interface WebSocketMessage {
   channel: string;
@@ -404,7 +404,7 @@ class MessageHandler {
 ### Browser WebSocket Client
 
 ```typescript
-import { Client, OrderBook, Trade } from '@luxfi/trading';
+import { Client, OrderBook, Trade } from '@luxdao/trading';
 
 class BrowserDexClient {
   private client: Client;
@@ -468,7 +468,7 @@ class BrowserDexClient {
 
 ```tsx
 import { useState, useEffect, useCallback, useRef } from 'react';
-import { Client, ClientConfig } from '@luxfi/trading';
+import { Client, ClientConfig } from '@luxdao/trading';
 
 interface UseWebSocketOptions {
   autoConnect?: boolean;
@@ -563,7 +563,7 @@ export function useWebSocket(
 ```tsx
 import React from 'react';
 import { useWebSocket } from './hooks/useWebSocket';
-import { OrderBook } from '@luxfi/trading';
+import { OrderBook } from '@luxdao/trading';
 
 function TradingApp(): JSX.Element {
   const { connected, connecting, error, client } = useWebSocket({
@@ -616,7 +616,7 @@ function TradingApp(): JSX.Element {
 ### Server-Side WebSocket Client
 
 ```typescript
-import { Client, OrderBook, Trade } from '@luxfi/trading';
+import { Client, OrderBook, Trade } from '@luxdao/trading';
 
 async function runNodeClient(): Promise<void> {
   const client = new Client({
@@ -664,7 +664,7 @@ runNodeClient();
 ### Connection Status Monitor
 
 ```typescript
-import { Client } from '@luxfi/trading';
+import { Client } from '@luxdao/trading';
 
 interface ConnectionStatus {
   connected: boolean;

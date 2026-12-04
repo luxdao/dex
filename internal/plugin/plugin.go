@@ -2,7 +2,7 @@
 // See the file LICENSE for licensing terms.
 
 // Package plugin boots the native D-Chain DEX VM as a luxd rpcchainvm plugin,
-// mirroring github.com/luxfi/evm/plugin/runner. rpc.Serve takes the engine
+// mirroring lux.network/evm/plugin/runner. rpc.Serve takes the engine
 // address from the runtime.EngineAddressKey env var, opens this chain's own
 // badgerdb/zapdb, hands it to VM.Initialize, and serves block requests so
 // BuildBlock/Verify/Accept run inside luxd's multi-validator consensus — the
@@ -15,10 +15,10 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/luxfi/dex/pkg/dchain"
-	log "github.com/luxfi/log"
-	"github.com/luxfi/version"
-	"github.com/luxfi/vm/rpc"
+	"lux.network/dex/pkg/dchain"
+	log "lux.network/log"
+	"lux.network/version"
+	"lux.network/vm/rpc"
 )
 
 // Run boots the d-chain VM over the rpcchainvm plugin transport. It blocks

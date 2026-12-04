@@ -4,9 +4,9 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/dex/pkg/dex"
-	"github.com/luxfi/geth/common"
+	"lux.network/crypto"
+	"lux.network/dex/pkg/dex"
+	"lux.network/geth/common"
 )
 
 // mustSignOrder builds a SignedOrder with a fresh secp256k1 keypair, signs

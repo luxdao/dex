@@ -22,7 +22,7 @@ GO          := go
 CGO_ENABLED ?= 0
 BINARY      := dexd
 BINARY_DIR  := bin
-IMAGE       := ghcr.io/luxfi/dex
+IMAGE       := oci.hanzo.ai/luxdao/dex
 TEST_TIMEOUT := 60s
 
 export CGO_ENABLED

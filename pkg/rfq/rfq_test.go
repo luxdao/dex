@@ -11,8 +11,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/dex/pkg/htlc"
+	"lux.network/crypto"
+	"lux.network/dex/pkg/htlc"
 )
 
 // key derives a deterministic secp256k1 key from a seed (same idiom as the

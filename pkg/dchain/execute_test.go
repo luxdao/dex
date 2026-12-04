@@ -7,8 +7,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/luxfi/dex/pkg/dex"
-	"github.com/luxfi/dex/pkg/zapwire"
+	"lux.network/dex/pkg/dex"
+	"lux.network/dex/pkg/zapwire"
 )
 
 var testPool = [32]byte{0xaa, 0xbb, 0xcc}

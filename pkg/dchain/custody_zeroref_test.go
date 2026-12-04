@@ -8,7 +8,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/luxfi/database/memdb"
+	"lux.network/database/memdb"
 )
 
 // custody_zeroref_test.go pins R3 on the consensus side: a custody tx whose

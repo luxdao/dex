@@ -5,7 +5,7 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/luxfi/dex/pkg/dex"
+	"lux.network/dex/pkg/dex"
 )
 
 // ---------------------------------------------------------------------------

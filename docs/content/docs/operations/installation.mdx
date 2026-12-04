@@ -67,11 +67,11 @@ brew install go git curl wget
 VERSION=1.0.0
 
 # Download binary
-curl -L "https://github.com/luxfi/dex/releases/download/v${VERSION}/luxd-linux-amd64" \
+curl -L "https://github.com/luxdao/dex/releases/download/v${VERSION}/luxd-linux-amd64" \
     -o /tmp/luxd
 
 # Verify checksum
-curl -L "https://github.com/luxfi/dex/releases/download/v${VERSION}/checksums.txt" \
+curl -L "https://github.com/luxdao/dex/releases/download/v${VERSION}/checksums.txt" \
     -o /tmp/checksums.txt
 cd /tmp && sha256sum -c checksums.txt --ignore-missing
 
@@ -88,7 +88,7 @@ luxd version
 ```bash
 VERSION=1.0.0
 
-curl -L "https://github.com/luxfi/dex/releases/download/v${VERSION}/luxd-linux-arm64" \
+curl -L "https://github.com/luxdao/dex/releases/download/v${VERSION}/luxd-linux-arm64" \
     -o /tmp/luxd
 
 sudo mv /tmp/luxd /usr/local/bin/luxd
@@ -102,7 +102,7 @@ luxd version
 ```bash
 VERSION=1.0.0
 
-curl -L "https://github.com/luxfi/dex/releases/download/v${VERSION}/luxd-darwin-arm64" \
+curl -L "https://github.com/luxdao/dex/releases/download/v${VERSION}/luxd-darwin-arm64" \
     -o /tmp/luxd
 
 sudo mv /tmp/luxd /usr/local/bin/luxd
@@ -119,7 +119,7 @@ luxd version
 ```bash
 VERSION=1.0.0
 
-curl -L "https://github.com/luxfi/dex/releases/download/v${VERSION}/luxd-darwin-amd64" \
+curl -L "https://github.com/luxdao/dex/releases/download/v${VERSION}/luxd-darwin-amd64" \
     -o /tmp/luxd
 
 sudo mv /tmp/luxd /usr/local/bin/luxd
@@ -133,7 +133,7 @@ luxd version
 ### Clone Repository
 
 ```bash
-git clone https://github.com/luxfi/dex.git
+git clone https://github.com/luxdao/dex.git
 cd dex
 ```
 

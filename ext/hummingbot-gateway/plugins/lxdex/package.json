@@ -26,7 +26,7 @@
   "license": "Apache-2.0",
   "repository": {
     "type": "git",
-    "url": "https://github.com/luxfi/dex.git",
+    "url": "https://github.com/luxdao/dex.git",
     "directory": "hummingbot-gateway/plugins/lxdex"
   },
   "dependencies": {

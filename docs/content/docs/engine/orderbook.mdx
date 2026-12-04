@@ -6,20 +6,20 @@ description: Deep dive into the high-performance order book data structures and 
 # Order Book Internals
 
 <Callout type="info">
-**LP Specification**: [LP-9000: High-Performance DEX Core Engine - Section 3: Order Book](https://github.com/luxfi/LPs/blob/main/LPs/LP-9000.md#3-order-book)
+**LP Specification**: [LP-9000: High-Performance DEX Core Engine - Section 3: Order Book](https://github.com/luxdao/LPs/blob/main/LPs/LP-9000.md#3-order-book)
 </Callout>
 
 ## Implementation Status
 
 | Component | Status | Source |
 |-----------|--------|--------|
-| OrderBook Core | Complete | [pkg/lx/orderbook.go](https://github.com/luxfi/dex/blob/main/pkg/lx/orderbook.go) |
-| OrderTree (Bid/Ask Sides) | Complete | [pkg/lx/orderbook.go#L155-L165](https://github.com/luxfi/dex/blob/main/pkg/lx/orderbook.go#L155-L165) |
-| OptimizedPriceLevel | Complete | [pkg/lx/orderbook.go#L167-L180](https://github.com/luxfi/dex/blob/main/pkg/lx/orderbook.go#L167-L180) |
-| IntBTree | Complete | [pkg/lx/orderbook.go#L207-L218](https://github.com/luxfi/dex/blob/main/pkg/lx/orderbook.go#L207-L218) |
-| OrderLinkedList | Complete | [pkg/lx/orderbook.go#L183-L194](https://github.com/luxfi/dex/blob/main/pkg/lx/orderbook.go#L183-L194) |
-| CircularTradeBuffer | Complete | [pkg/lx/orderbook.go#L196-L204](https://github.com/luxfi/dex/blob/main/pkg/lx/orderbook.go#L196-L204) |
-| GoOrderBook (Alternative) | Complete | [pkg/orderbook/orderbook.go](https://github.com/luxfi/dex/blob/main/pkg/orderbook/orderbook.go) |
+| OrderBook Core | Complete | [pkg/lx/orderbook.go](https://github.com/luxdao/dex/blob/main/pkg/lx/orderbook.go) |
+| OrderTree (Bid/Ask Sides) | Complete | [pkg/lx/orderbook.go#L155-L165](https://github.com/luxdao/dex/blob/main/pkg/lx/orderbook.go#L155-L165) |
+| OptimizedPriceLevel | Complete | [pkg/lx/orderbook.go#L167-L180](https://github.com/luxdao/dex/blob/main/pkg/lx/orderbook.go#L167-L180) |
+| IntBTree | Complete | [pkg/lx/orderbook.go#L207-L218](https://github.com/luxdao/dex/blob/main/pkg/lx/orderbook.go#L207-L218) |
+| OrderLinkedList | Complete | [pkg/lx/orderbook.go#L183-L194](https://github.com/luxdao/dex/blob/main/pkg/lx/orderbook.go#L183-L194) |
+| CircularTradeBuffer | Complete | [pkg/lx/orderbook.go#L196-L204](https://github.com/luxdao/dex/blob/main/pkg/lx/orderbook.go#L196-L204) |
+| GoOrderBook (Alternative) | Complete | [pkg/orderbook/orderbook.go](https://github.com/luxdao/dex/blob/main/pkg/orderbook/orderbook.go) |
 
 ## Order Book Structure
 

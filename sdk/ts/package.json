@@ -1,5 +1,5 @@
 {
-  "name": "@luxfi/dex-sdk",
+  "name": "@luxdao/dex-sdk",
   "version": "0.1.0",
   "description": "Clean-room BSD-3-Clause TypeScript client for the Lux DEX. One client surface over the four DEX paths: V4 settlement precompile (0x9999), ZAP binary wire, FIXT.1.1/FIX.5.0SP2, and the JSON WebSocket. No GPL/Uniswap-derived code.",
   "license": "BSD-3-Clause",
@@ -41,7 +41,7 @@
     "clean": "rm -rf dist"
   },
   "dependencies": {
-    "@luxfi/exchange": "1.1.0",
+    "@luxdao/exchange": "1.1.0",
     "viem": "^2.43.3"
   },
   "devDependencies": {
@@ -49,7 +49,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/luxfi/dex.git",
+    "url": "https://github.com/luxdao/dex.git",
     "directory": "sdk/ts"
   },
   "keywords": [

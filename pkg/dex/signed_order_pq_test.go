@@ -8,8 +8,8 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/luxfi/crypto/mldsa"
-	"github.com/luxfi/pq"
+	"lux.network/crypto/mldsa"
+	"lux.network/pq"
 )
 
 // signingMaterial produces a fresh ML-DSA-65 keypair, the derived

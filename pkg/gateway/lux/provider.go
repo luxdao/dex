@@ -12,10 +12,10 @@ import (
 	"sync"
 	"time"
 
-	"github.com/luxfi/dex/pkg/gateway"
-	ethereum "github.com/luxfi/geth"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/ethclient"
+	"lux.network/dex/pkg/gateway"
+	ethereum "lux.network/geth"
+	"lux.network/geth/common"
+	"lux.network/geth/ethclient"
 )
 
 var (

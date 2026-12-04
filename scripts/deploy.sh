@@ -4,7 +4,7 @@ set -euo pipefail
 # LX Deployment Script
 # Usage: ./deploy.sh [staging|production] [action]
 #
-# Deploys the ghcr.io/luxfi/dex image that .github/workflows/docker.yml publishes.
+# Deploys the oci.hanzo.ai/luxdao/dex image that .github/workflows/docker.yml publishes.
 # Tag comes from `git describe`, so deploy from a commit whose tag CI has built.
 
 ENVIRONMENT=${1:-staging}

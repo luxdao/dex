@@ -6,8 +6,8 @@ package dex
 import (
 	"math/big"
 
-	luxcrypto "github.com/luxfi/crypto"
-	"github.com/luxfi/geth/common"
+	luxcrypto "lux.network/crypto"
+	"lux.network/geth/common"
 )
 
 // Address is an alias for common.Address used in pool types.

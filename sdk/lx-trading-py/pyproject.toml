@@ -49,8 +49,8 @@ hummingbot = [
 [project.urls]
 Homepage = "https://dex.lux.network"
 Documentation = "https://dex.lux.network/docs/sdk/python"
-Repository = "https://github.com/luxfi/dex"
-Changelog = "https://github.com/luxfi/dex/releases"
+Repository = "https://github.com/luxdao/dex"
+Changelog = "https://github.com/luxdao/dex/releases"
 
 [tool.maturin]
 features = ["pyo3/extension-module"]

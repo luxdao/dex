@@ -6,20 +6,20 @@ description: Order book state persistence, snapshots, and recovery mechanisms
 # State Management
 
 <Callout type="info">
-**LP Specification**: [LP-9000: High-Performance DEX Core Engine - Section 5: State Management](https://github.com/luxfi/LPs/blob/main/LPs/LP-9000.md#5-state-management)
+**LP Specification**: [LP-9000: High-Performance DEX Core Engine - Section 5: State Management](https://github.com/luxdao/LPs/blob/main/LPs/LP-9000.md#5-state-management)
 </Callout>
 
 ## Implementation Status
 
 | Component | Status | Source |
 |-----------|--------|--------|
-| OrderBook Snapshot | Complete | [pkg/lx/orderbook.go#L1099-L1131](https://github.com/luxfi/dex/blob/main/pkg/lx/orderbook.go#L1099-L1131) |
-| Depth Snapshot | Complete | [pkg/lx/orderbook.go#L1133-L1145](https://github.com/luxfi/dex/blob/main/pkg/lx/orderbook.go#L1133-L1145) |
-| Order-Level Snapshot | Complete | [pkg/lx/orderbook.go#L1192-L1255](https://github.com/luxfi/dex/blob/main/pkg/lx/orderbook.go#L1192-L1255) |
-| Reset/Clear | Complete | [pkg/lx/orderbook.go#L1470-L1487](https://github.com/luxfi/dex/blob/main/pkg/lx/orderbook.go#L1470-L1487) |
-| Trade History Buffer | Complete | [pkg/lx/orderbook.go#L1350-L1382](https://github.com/luxfi/dex/blob/main/pkg/lx/orderbook.go#L1350-L1382) |
-| DAG Consensus State | Complete | [pkg/consensus/dag.go](https://github.com/luxfi/dex/blob/main/pkg/consensus/dag.go) |
-| Extended Book State | Complete | [pkg/lx/orderbook_extended.go#L334-L369](https://github.com/luxfi/dex/blob/main/pkg/lx/orderbook_extended.go#L334-L369) |
+| OrderBook Snapshot | Complete | [pkg/lx/orderbook.go#L1099-L1131](https://github.com/luxdao/dex/blob/main/pkg/lx/orderbook.go#L1099-L1131) |
+| Depth Snapshot | Complete | [pkg/lx/orderbook.go#L1133-L1145](https://github.com/luxdao/dex/blob/main/pkg/lx/orderbook.go#L1133-L1145) |
+| Order-Level Snapshot | Complete | [pkg/lx/orderbook.go#L1192-L1255](https://github.com/luxdao/dex/blob/main/pkg/lx/orderbook.go#L1192-L1255) |
+| Reset/Clear | Complete | [pkg/lx/orderbook.go#L1470-L1487](https://github.com/luxdao/dex/blob/main/pkg/lx/orderbook.go#L1470-L1487) |
+| Trade History Buffer | Complete | [pkg/lx/orderbook.go#L1350-L1382](https://github.com/luxdao/dex/blob/main/pkg/lx/orderbook.go#L1350-L1382) |
+| DAG Consensus State | Complete | [pkg/consensus/dag.go](https://github.com/luxdao/dex/blob/main/pkg/consensus/dag.go) |
+| Extended Book State | Complete | [pkg/lx/orderbook_extended.go#L334-L369](https://github.com/luxdao/dex/blob/main/pkg/lx/orderbook_extended.go#L334-L369) |
 
 ## State Architecture
 

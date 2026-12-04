@@ -5,7 +5,7 @@ description: MetaMask, WalletConnect, and browser wallet integration for LX
 
 # Web3 Wallet Integration
 
-> **Specification**: [LP-9002 DEX API & RPC](https://github.com/luxfi/LPs/blob/main/LPs/lp-9002-dex-api-rpc-specification.md)
+> **Specification**: [LP-9002 DEX API & RPC](https://github.com/luxdao/LPs/blob/main/LPs/lp-9002-dex-api-rpc-specification.md)
 
 ## Overview
 
@@ -31,13 +31,13 @@ LX supports all major Web3 wallets through standard interfaces:
 ### Installation
 
 ```bash
-npm install @luxfi/trading
+npm install @luxdao/trading
 ```
 
 ### Basic Connection
 
 ```typescript
-import { Client, MetaMaskAdapter } from '@luxfi/trading';
+import { Client, MetaMaskAdapter } from '@luxdao/trading';
 
 const adapter = new MetaMaskAdapter();
 const client = new Client({
@@ -145,7 +145,7 @@ adapter.on('disconnect', () => {
 ### Setup
 
 ```typescript
-import { WalletConnectAdapter } from '@luxfi/trading';
+import { WalletConnectAdapter } from '@luxdao/trading';
 
 const adapter = new WalletConnectAdapter({
   projectId: 'YOUR_WALLETCONNECT_PROJECT_ID',
@@ -218,7 +218,7 @@ async function disconnect() {
 ## EIP-6963 Multi-Wallet Discovery
 
 ```typescript
-import { discoverWallets, WalletInfo } from '@luxfi/trading';
+import { discoverWallets, WalletInfo } from '@luxdao/trading';
 
 // Discover all available wallets
 const wallets = await discoverWallets();
@@ -255,7 +255,7 @@ async function connectWallet(wallet: WalletInfo) {
 
 ```typescript
 import { useState, useEffect, useCallback } from 'react';
-import { WalletAdapter, MetaMaskAdapter } from '@luxfi/trading';
+import { WalletAdapter, MetaMaskAdapter } from '@luxdao/trading';
 
 export function useWallet() {
   const [adapter, setAdapter] = useState<WalletAdapter | null>(null);
@@ -459,7 +459,7 @@ async function placeOrder(order: OrderParams) {
 ## Error Handling
 
 ```typescript
-import { WalletErrorCode } from '@luxfi/trading';
+import { WalletErrorCode } from '@luxdao/trading';
 
 const ERROR_MESSAGES: Record<number, string> = {
   4001: 'Transaction rejected by user',
@@ -561,7 +561,7 @@ async function ensureAllowance(
 ### Mock Wallet for Tests
 
 ```typescript
-import { MockWalletAdapter } from '@luxfi/trading/testing';
+import { MockWalletAdapter } from '@luxdao/trading/testing';
 
 const mockWallet = new MockWalletAdapter({
   accounts: ['0x1234...'],

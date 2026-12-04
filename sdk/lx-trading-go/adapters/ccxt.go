@@ -10,7 +10,7 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/luxfi/trading"
+	"lux.network/trading"
 	"github.com/shopspring/decimal"
 )
 

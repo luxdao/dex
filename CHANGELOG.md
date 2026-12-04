@@ -32,7 +32,7 @@ no Metal FIX kernel ever existed — and has been removed.
 ## [0.2.0] - 2025-01-19
 
 ### Added
-- External MLX package integration (github.com/luxfi/mlx)
+- External MLX package integration (lux.network/mlx)
 - GitHub Actions release workflow with multi-platform builds
 - Comprehensive CI/CD pipeline
 - Performance benchmarks in CI
@@ -45,7 +45,7 @@ no Metal FIX kernel ever existed — and has been removed.
 - Simplified build system
 
 ### Removed
-- Redundant bridge/ directory (CGO bridge now in luxfi/mlx)
+- Redundant bridge/ directory (CGO bridge now in lux.network/mlx)
 - Local replace directives from go.mod
 - Duplicate MLX implementations
 - Unnecessary documentation files
@@ -83,6 +83,6 @@ no Metal FIX kernel ever existed — and has been removed.
 
 ---
 
-[0.2.0]: https://github.com/luxfi/dex/compare/v0.1.0...v0.2.0
-[0.1.0]: https://github.com/luxfi/dex/compare/v0.0.1...v0.1.0
-[0.0.1]: https://github.com/luxfi/dex/releases/tag/v0.0.1
+[0.2.0]: https://github.com/luxdao/dex/compare/v0.1.0...v0.2.0
+[0.1.0]: https://github.com/luxdao/dex/compare/v0.0.1...v0.1.0
+[0.0.1]: https://github.com/luxdao/dex/releases/tag/v0.0.1

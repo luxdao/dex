@@ -1,5 +1,5 @@
 {
-  "name": "@luxfi/trading",
+  "name": "@luxdao/trading",
   "version": "1.0.0",
   "description": "High-frequency trading SDK with unified liquidity aggregation",
   "type": "module",
@@ -36,7 +36,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/luxfi/dex.git",
+    "url": "https://github.com/luxdao/dex.git",
     "directory": "sdk/lx-trading-ts"
   },
   "homepage": "https://dex.lux.network",

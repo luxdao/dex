@@ -29,7 +29,7 @@ enum OrderType {
 A limit order executes at a specific price or better:
 
 ```typescript
-import { DEX, OrderType, OrderSide, TimeInForce } from '@luxfi/trading'
+import { DEX, OrderType, OrderSide, TimeInForce } from '@luxdao/trading'
 
 async function placeLimitOrder(): Promise<void> {
   const dex = await DEX({ rpcUrl: 'http://localhost:8080/rpc' })
@@ -50,7 +50,7 @@ async function placeLimitOrder(): Promise<void> {
 A market order executes immediately at the best available price:
 
 ```typescript
-import { DEX } from '@luxfi/trading'
+import { DEX } from '@luxdao/trading'
 
 async function placeMarketOrder(): Promise<void> {
   const dex = await DEX({ rpcUrl: 'http://localhost:8080/rpc' })
@@ -70,7 +70,7 @@ async function placeMarketOrder(): Promise<void> {
 A stop order triggers when the market price reaches the stop price:
 
 ```typescript
-import { DEX } from '@luxfi/trading'
+import { DEX } from '@luxdao/trading'
 
 async function placeStopOrder(): Promise<void> {
   const dex = await DEX({ rpcUrl: 'http://localhost:8080/rpc' })
@@ -90,7 +90,7 @@ async function placeStopOrder(): Promise<void> {
 A stop-limit order becomes a limit order when triggered:
 
 ```typescript
-import { DEX, OrderSide } from '@luxfi/trading'
+import { DEX, OrderSide } from '@luxdao/trading'
 
 interface StopLimitParams {
   symbol: string
@@ -129,7 +129,7 @@ placeStopLimitOrder({
 An iceberg order hides the full order quantity:
 
 ```typescript
-import { DEX, OrderSide } from '@luxfi/trading'
+import { DEX, OrderSide } from '@luxdao/trading'
 
 async function placeIcebergOrder(): Promise<void> {
   const dex = await DEX({ rpcUrl: 'http://localhost:8080/rpc' })
@@ -162,7 +162,7 @@ enum TimeInForce {
 ### IOC Order Example
 
 ```typescript
-import { DEX, TimeInForce } from '@luxfi/trading'
+import { DEX, TimeInForce } from '@luxdao/trading'
 
 async function placeIOCOrder(): Promise<void> {
   const dex = await DEX({ rpcUrl: 'http://localhost:8080/rpc' })
@@ -180,7 +180,7 @@ async function placeIOCOrder(): Promise<void> {
 ### FOK Order Example
 
 ```typescript
-import { DEX, TimeInForce } from '@luxfi/trading'
+import { DEX, TimeInForce } from '@luxdao/trading'
 
 async function placeFOKOrder(): Promise<void> {
   const dex = await DEX({ rpcUrl: 'http://localhost:8080/rpc' })
@@ -205,7 +205,7 @@ async function placeFOKOrder(): Promise<void> {
 Post-only orders only add liquidity (maker orders):
 
 ```typescript
-import { DEX } from '@luxfi/trading'
+import { DEX } from '@luxdao/trading'
 
 async function placePostOnlyOrder(): Promise<void> {
   const dex = await DEX({ rpcUrl: 'http://localhost:8080/rpc' })
@@ -223,7 +223,7 @@ async function placePostOnlyOrder(): Promise<void> {
 Reduce-only orders can only reduce an existing position:
 
 ```typescript
-import { DEX } from '@luxfi/trading'
+import { DEX } from '@luxdao/trading'
 
 async function placeReduceOnlyOrder(): Promise<void> {
   const dex = await DEX({ rpcUrl: 'http://localhost:8080/rpc' })
@@ -242,7 +242,7 @@ async function placeReduceOnlyOrder(): Promise<void> {
 ### Cancel Single Order
 
 ```typescript
-import { DEX } from '@luxfi/trading'
+import { DEX } from '@luxdao/trading'
 
 async function cancelOrder(orderId: string): Promise<void> {
   const dex = await DEX({ rpcUrl: 'http://localhost:8080/rpc' })
@@ -267,7 +267,7 @@ cancelOrder('12345')
 ### Cancel Multiple Orders
 
 ```typescript
-import { DEX } from '@luxfi/trading'
+import { DEX } from '@luxdao/trading'
 
 async function cancelMultipleOrders(orderIds: string[]): Promise<void> {
   const dex = await DEX({ rpcUrl: 'http://localhost:8080/rpc' })
@@ -294,7 +294,7 @@ cancelMultipleOrders(['12345', '12346', '12347'])
 ### Get Single Order
 
 ```typescript
-import { DEX, Order } from '@luxfi/trading'
+import { DEX, Order } from '@luxdao/trading'
 
 async function getOrderDetails(orderId: string): Promise<Order> {
   const dex = await DEX({ rpcUrl: 'http://localhost:8080/rpc' })
@@ -322,7 +322,7 @@ async function getOrderDetails(orderId: string): Promise<Order> {
 For complex order creation, use a builder pattern:
 
 ```typescript
-import { Client, Order, OrderType, OrderSide, TimeInForce } from '@luxfi/trading'
+import { Client, Order, OrderType, OrderSide, TimeInForce } from '@luxdao/trading'
 
 class OrderBuilder {
   private order: Partial<Order> = {}
@@ -424,7 +424,7 @@ async function placeOrderWithBuilder(): Promise<void> {
 Handle order-related errors appropriately:
 
 ```typescript
-import { DEX } from '@luxfi/trading'
+import { DEX } from '@luxdao/trading'
 
 interface OrderError extends Error {
   code?: string
@@ -463,7 +463,7 @@ async function placeOrderWithErrorHandling(): Promise<void> {
 Place multiple orders efficiently:
 
 ```typescript
-import { Client, Order, OrderType, OrderSide } from '@luxfi/trading'
+import { Client, Order, OrderType, OrderSide } from '@luxdao/trading'
 
 interface BatchOrderResult {
   successful: Array<{ orderId: string; index: number }>

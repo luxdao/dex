@@ -109,7 +109,7 @@ import (
     "fmt"
     "log"
 
-    client "github.com/luxfi/dex/client/go"
+    client "lux.network/dex/client/go"
 )
 
 func main() {
@@ -182,7 +182,7 @@ import (
     "context"
     "log"
 
-    client "github.com/luxfi/dex/client/go"
+    client "lux.network/dex/client/go"
 )
 
 func trade(c client.Client) error {
@@ -224,7 +224,7 @@ import (
     "context"
     "log"
 
-    client "github.com/luxfi/dex/client/go"
+    client "lux.network/dex/client/go"
 )
 
 func main() {
