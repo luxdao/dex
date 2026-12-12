@@ -65,6 +65,13 @@ const (
 	v3RouterCommon = "0x68b3465833fb72A70ecDF485E0e4C7bD8665Fc45"
 	v3RouterBase   = "0x2626664c2603336E57B271c5C0b26F421741e481"
 	v3RouterBNB    = "0xB971eF87ede563556b2ED4b1C0b0019111Dd85d2"
+
+	// QuoterV2 and SwapRouter02 of the V3 deployment on 96369 —
+	// luxfi/standard deployments/mainnet/QuoterV2.json and SwapRouter02.json,
+	// both on V3Factory 0x80bB…0a84. LUX_V3_QUOTER and LUX_V3_ROUTER still
+	// override them per deployment.
+	v3QuoterLux = "0x15C729fdd833Ba675edd466Dfc63E1B737925A4c"
+	v3RouterLux = "0x939bC0Bca6F9B9c52E6e3AD8A3C590b5d9B9D10E"
 )
 
 // The dollar and the wrapped native token on each chain — the two things
@@ -79,10 +86,11 @@ var (
 	usdBase     = Numeraires{Stable: "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913", Hub: "0x4200000000000000000000000000000000000006"}
 	usdBNB      = Numeraires{Stable: "0x8AC76a51cc950d9822D68b83fE1Ad97B32Cd580d", Hub: "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c"}
 
-	// LUSD and WLUX, from luxfi/standard deployments/venue/96369.json. Both
-	// read back from the chain itself: 18 decimals, "Lux Dollar" and
-	// "Wrapped LUX".
-	usdLux = Numeraires{Stable: "0xF032B713ddD6542dd6631Ac3d52F4982750EDf78", Hub: "0x66dbed9572eb9be45ef05526c65beddf8d60a672"}
+	// LUSD and WLUX on the 96369 chain api.lux.cloud serves: the tokens the
+	// V3 pools on luxfi/standard deployments/mainnet/V3Factory.json hold.
+	// WLUX is deployments/mainnet/WLUX.json. Both read back from the chain
+	// itself: code present, 18 decimals, "Lux Dollar" and "Wrapped LUX".
+	usdLux = Numeraires{Stable: "0x848Cff46eb323f323b6Bbe1Df274E40793d7f2c2", Hub: "0x4888E4a2Ee0F03051c72D2BD3ACf755eD3498B3E"}
 )
 
 // DefaultChainVenues is what a deployment reads when it is told nothing else:
@@ -90,7 +98,7 @@ var (
 // are meant to be overridden per deployment — a busy interface wants its own.
 func DefaultChainVenues(luxRPC string) map[ChainID]ChainVenues {
 	return map[ChainID]ChainVenues{
-		96369:           {RPC: luxRPC, Native: true, Numeraires: usdLux},
+		96369:           {RPC: luxRPC, Native: true, V3Quoter: v3QuoterLux, V3Router: v3RouterLux, Numeraires: usdLux},
 		ChainIDEthereum: {RPC: "https://ethereum-rpc.publicnode.com", V2Router: v2RouterEthereum, V3Quoter: v3QuoterCommon, V3Router: v3RouterCommon, Numeraires: usdEthereum},
 		ChainIDArbitrum: {RPC: "https://arbitrum-one-rpc.publicnode.com", V2Router: v2RouterCommon, V3Quoter: v3QuoterCommon, V3Router: v3RouterCommon, Numeraires: usdArbitrum},
 		ChainIDOptimism: {RPC: "https://optimism-rpc.publicnode.com", V2Router: v2RouterCommon, V3Quoter: v3QuoterCommon, V3Router: v3RouterCommon, Numeraires: usdOptimism},

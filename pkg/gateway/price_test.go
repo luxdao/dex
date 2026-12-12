@@ -117,12 +117,12 @@ func TestATokenWithNoDollarPoolIsReadThroughTheHub(t *testing.T) {
 	}
 }
 
-// A token no pool here holds has no price. Not zero — absent. gLUX is in no
+// A token no pool here holds has no price. Not zero — absent. LCELO is in no
 // pool on 96369, and a market screen drawing $0.00 beside it states something
 // false about a token that simply has not traded.
 func TestATokenInNoPoolHasNoPrice(t *testing.T) {
-	if got := markOfSymbol(t, newMarketServer(), "gLUX"); got.usd != nil {
-		t.Fatalf("gLUX priced at %v", got.usd)
+	if got := markOfSymbol(t, newMarketServer(), "LCELO"); got.usd != nil {
+		t.Fatalf("LCELO priced at %v", got.usd)
 	}
 }
 
@@ -279,7 +279,7 @@ func TestBusyIsNotAnOutage(t *testing.T) {
 // the order asked, with the ones nothing holds coming back without a price.
 func TestPriceAnswersInTheOrderAsked(t *testing.T) {
 	s := newMarketServer()
-	asked := []string{luxToken("LETH"), luxToken("gLUX"), luxToken("LUSD"), luxToken("WLUX")}
+	asked := []string{luxToken("LETH"), luxToken("LCELO"), luxToken("LUSD"), luxToken("WLUX")}
 	w := ask(s, http.MethodGet, "/v1/trade/price?chainId=96369&token="+strings.Join(asked, ","), nil)
 	if w.Code != http.StatusOK {
 		t.Fatalf("%d: %s", w.Code, w.Body.String())
@@ -298,14 +298,14 @@ func TestPriceAnswersInTheOrderAsked(t *testing.T) {
 		}
 	}
 	if got.Data[1].USD != nil {
-		t.Errorf("gLUX, in no pool, came back at %v", *got.Data[1].USD)
+		t.Errorf("LCELO, in no pool, came back at %v", *got.Data[1].USD)
 	}
 	// Absent means absent: no venue and no numéraire either, because a number
 	// nobody can trace is a number nobody can check.
 	if got.Data[1].Venue != "" || got.Data[1].Via != "" {
-		t.Errorf("gLUX has no price and names %q via %q", got.Data[1].Venue, got.Data[1].Via)
+		t.Errorf("LCELO has no price and names %q via %q", got.Data[1].Venue, got.Data[1].Via)
 	}
-	if got.Data[1].Symbol != "gLUX" || got.Data[1].Decimals != 18 {
+	if got.Data[1].Symbol != "LCELO" || got.Data[1].Decimals != 18 {
 		t.Errorf("an unpriced token lost its identity: %+v", got.Data[1])
 	}
 	if got.Data[3].USD == nil || math.Abs(*got.Data[3].USD-1) > 0.001 {
@@ -355,8 +355,8 @@ func TestTokensAnswersTheListItCarries(t *testing.T) {
 	if err := json.Unmarshal(w.Body.Bytes(), &rows); err != nil {
 		t.Fatal(err)
 	}
-	if len(rows.Data) != 14 {
-		t.Errorf("96369 lists %d tokens, want 14", len(rows.Data))
+	if len(rows.Data) != 13 {
+		t.Errorf("96369 lists %d tokens, want 13", len(rows.Data))
 	}
 	if rows.Data[0].Symbol != "WLUX" {
 		t.Errorf("96369 leads with %s", rows.Data[0].Symbol)
@@ -378,8 +378,8 @@ func TestTokensAnswersTheListItCarries(t *testing.T) {
 	if err := json.Unmarshal(w.Body.Bytes(), &rows); err != nil {
 		t.Fatal(err)
 	}
-	if len(rows.Data) != 14 {
-		t.Errorf("every chain here lists %d tokens, want 14", len(rows.Data))
+	if len(rows.Data) != 13 {
+		t.Errorf("every chain here lists %d tokens, want 13", len(rows.Data))
 	}
 
 	if w := ask(s, http.MethodGet, "/v1/trade/tokens?chainId=96369&limit=nope", nil); w.Code != http.StatusBadRequest {
