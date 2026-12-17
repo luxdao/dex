@@ -36,8 +36,8 @@ import (
 	"context"
 	"testing"
 
-	"github.com/luxfi/database/memdb"
-	"github.com/luxfi/dex/pkg/zapwire"
+	"lux.network/database/memdb"
+	"lux.network/dex/pkg/zapwire"
 )
 
 // totalHeld returns a user's controlled total for an asset: available + locked.

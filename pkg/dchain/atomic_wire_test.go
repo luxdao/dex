@@ -7,8 +7,8 @@ import (
 	"encoding/hex"
 	"testing"
 
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/ids"
+	"lux.network/geth/common"
+	"lux.network/ids"
 )
 
 // atomic_wire_test.go is the D-side half of the cross-repo funding-wire contract.

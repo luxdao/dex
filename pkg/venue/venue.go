@@ -16,8 +16,8 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/luxfi/dex/pkg/zapwire"
-	"github.com/luxfi/rpc"
+	"lux.network/dex/pkg/zapwire"
+	"lux.network/rpc"
 )
 
 // Venue is the protocol-neutral seam between a wire front-end (FIX in pkg/fix, WS

@@ -73,7 +73,7 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/luxfi/ids"
+	"lux.network/ids"
 )
 
 // Side is the order's direction on the book.

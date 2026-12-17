@@ -13,7 +13,7 @@ import (
 	"time"
 	"unsafe"
 
-	"github.com/luxfi/dex/pkg/dex"
+	"lux.network/dex/pkg/dex"
 	// "golang.org/x/sys/unix" // Linux-specific, commented for macOS
 )
 

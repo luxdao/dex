@@ -25,8 +25,8 @@ import (
 	"math"
 	"testing"
 
-	"github.com/luxfi/database/memdb"
-	"github.com/luxfi/dex/pkg/zapwire"
+	"lux.network/database/memdb"
+	"lux.network/dex/pkg/zapwire"
 )
 
 func TestRedteam_RestartDoesNotForkExecRoot(t *testing.T) {

@@ -12,8 +12,8 @@ import (
 	"time"
 
 	"github.com/gorilla/websocket"
-	"github.com/luxfi/dex/pkg/venue"
-	"github.com/luxfi/dex/pkg/zapwire"
+	"lux.network/dex/pkg/venue"
+	"lux.network/dex/pkg/zapwire"
 )
 
 // fakeVenue is a canned-fills Venue for unit-testing VenueWS in isolation from the

@@ -39,8 +39,8 @@ import (
 	"math/rand"
 	"testing"
 
-	"github.com/luxfi/database/memdb"
-	"github.com/luxfi/dex/pkg/zapwire"
+	"lux.network/database/memdb"
+	"lux.network/dex/pkg/zapwire"
 )
 
 // ledgerTotals is the GROUND-TRUTH A+L per asset: it sweeps the durable ledger

@@ -10,16 +10,16 @@ import (
 	"sync"
 	"time"
 
-	"github.com/luxfi/consensus/engine/chain/block"
-	"github.com/luxfi/database"
-	"github.com/luxfi/database/versiondb"
-	"github.com/luxfi/dex/pkg/dex"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/log"
-	"github.com/luxfi/rpc"
-	"github.com/luxfi/runtime"
-	"github.com/luxfi/version"
-	luxvm "github.com/luxfi/vm"
+	"lux.network/consensus/engine/chain/block"
+	"lux.network/database"
+	"lux.network/database/versiondb"
+	"lux.network/dex/pkg/dex"
+	"lux.network/ids"
+	"lux.network/log"
+	"lux.network/rpc"
+	"lux.network/runtime"
+	"lux.network/version"
+	luxvm "lux.network/vm"
 )
 
 // vm.go is the standalone D-Chain DEX VM: an implementation of

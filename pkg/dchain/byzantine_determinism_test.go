@@ -26,8 +26,8 @@ import (
 	"encoding/binary"
 	"testing"
 
-	"github.com/luxfi/database/memdb"
-	"github.com/luxfi/dex/pkg/zapwire"
+	"lux.network/database/memdb"
+	"lux.network/dex/pkg/zapwire"
 )
 
 // proposeBytes runs one VM as the block PROPOSER over the given txs (Build ->

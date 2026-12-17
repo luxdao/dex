@@ -15,8 +15,8 @@ import (
 	"context"
 	"testing"
 
-	"github.com/luxfi/database/memdb"
-	"github.com/luxfi/dex/pkg/zapwire"
+	"lux.network/database/memdb"
+	"lux.network/dex/pkg/zapwire"
 )
 
 // TestRedteam_SelfCrossThenCancel_NoDoubleRelease drives the exact double-release

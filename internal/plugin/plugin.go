@@ -15,10 +15,10 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/luxfi/dex/pkg/dchain"
-	log "github.com/luxfi/log"
-	"github.com/luxfi/version"
-	"github.com/luxfi/vm/rpc"
+	"lux.network/dex/pkg/dchain"
+	log "lux.network/log"
+	"lux.network/version"
+	"lux.network/vm/rpc"
 )
 
 // Run boots the d-chain VM over the rpcchainvm plugin transport. It blocks

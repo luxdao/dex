@@ -7,7 +7,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/luxfi/crypto/hash"
+	"lux.network/crypto/hash"
 )
 
 // genesis.go is the single home of the D-Chain's height-0 block.

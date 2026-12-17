@@ -7,7 +7,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/luxfi/ids"
+	"lux.network/ids"
 )
 
 // resolver_test.go is the PERMISSIONLESS-PUBLIC admission proof: the value path's

@@ -10,7 +10,7 @@ import (
 	"time"
 
 	"github.com/gorilla/websocket"
-	"github.com/luxfi/dex/pkg/dex"
+	"lux.network/dex/pkg/dex"
 )
 
 // WebSocketServer handles real-time trading connections

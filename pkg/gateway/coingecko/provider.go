@@ -27,7 +27,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/luxfi/dex/pkg/gateway"
+	"lux.network/dex/pkg/gateway"
 )
 
 // The name CoinGecko gives each chain. A chain absent here is a chain this

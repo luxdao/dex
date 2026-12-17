@@ -8,8 +8,8 @@ import (
 	"io"
 	"net/http"
 
-	"github.com/luxfi/dex/pkg/zapwire"
-	"github.com/luxfi/rpc"
+	"lux.network/dex/pkg/zapwire"
+	"lux.network/rpc"
 )
 
 // ingest.go is the D-Chain DEX ingestion seam for the IN-LUXD native VM. When

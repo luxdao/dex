@@ -9,7 +9,7 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/luxfi/ids"
+	"lux.network/ids"
 )
 
 // assetid.go is the CANONICAL real-asset identity primitive for the whole DEX value

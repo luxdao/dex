@@ -35,7 +35,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/luxfi/dex/pkg/dex"
+	"lux.network/dex/pkg/dex"
 )
 
 // u256ToU64 collapses a uint256 to uint64, asserting the high 192 bits are

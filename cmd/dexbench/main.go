@@ -56,9 +56,9 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/dex/pkg/zapwire"
-	"github.com/luxfi/rpc"
+	"lux.network/geth/crypto"
+	"lux.network/dex/pkg/zapwire"
+	"lux.network/rpc"
 )
 
 // --- auth constants re-defined from pkg/dchain (see package comment) ----------

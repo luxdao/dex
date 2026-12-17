@@ -35,13 +35,13 @@ import (
 	"os/signal"
 	"syscall"
 
-	"github.com/luxfi/consensus/engine/chain/block"
-	"github.com/luxfi/database"
-	"github.com/luxfi/database/zapdb"
-	"github.com/luxfi/dex/pkg/dchain"
-	"github.com/luxfi/dex/pkg/zapwire"
-	log "github.com/luxfi/log"
-	"github.com/luxfi/rpc"
+	"lux.network/consensus/engine/chain/block"
+	"lux.network/database"
+	"lux.network/database/zapdb"
+	"lux.network/dex/pkg/dchain"
+	"lux.network/dex/pkg/zapwire"
+	log "lux.network/log"
+	"lux.network/rpc"
 )
 
 // dexDepthMethod is the read-only book-observation method this daemon adds on

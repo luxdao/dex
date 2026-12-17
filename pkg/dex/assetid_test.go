@@ -7,7 +7,7 @@ import (
 	"encoding/hex"
 	"testing"
 
-	"github.com/luxfi/ids"
+	"lux.network/ids"
 )
 
 // assetid_test.go pins the CANONICAL asset identity. The decisive property is CROSS-HOME

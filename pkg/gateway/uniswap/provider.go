@@ -6,7 +6,7 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/luxfi/dex/pkg/gateway"
+	"lux.network/dex/pkg/gateway"
 )
 
 // Provider implements the gateway provider interfaces using Uniswap APIs

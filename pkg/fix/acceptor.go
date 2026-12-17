@@ -15,9 +15,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/luxfi/dex/pkg/venue"
-	"github.com/luxfi/dex/pkg/zapwire"
-	"github.com/luxfi/log"
+	"lux.network/dex/pkg/venue"
+	"lux.network/dex/pkg/zapwire"
+	"lux.network/log"
 )
 
 // acceptor.go is the FIX Latest acceptor: the TCP server side of the FIX trading

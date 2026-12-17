@@ -8,12 +8,12 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/luxfi/crypto/hash"
-	"github.com/luxfi/database"
-	"github.com/luxfi/dex/pkg/dex"
-	"github.com/luxfi/dex/pkg/zapwire"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/ids"
+	"lux.network/crypto/hash"
+	"lux.network/database"
+	"lux.network/dex/pkg/dex"
+	"lux.network/dex/pkg/zapwire"
+	"lux.network/geth/common"
+	"lux.network/ids"
 )
 
 // auth.go is the D-Chain AUTHORIZATION boundary: the single place that turns a

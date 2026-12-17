@@ -8,12 +8,12 @@ import (
 	"fmt"
 	"sort"
 
-	"github.com/luxfi/crypto/hash"
-	"github.com/luxfi/crypto/merkle"
-	"github.com/luxfi/database"
-	"github.com/luxfi/dex/pkg/dex"
-	"github.com/luxfi/dex/pkg/zapwire"
-	"github.com/luxfi/ids"
+	"lux.network/crypto/hash"
+	"lux.network/crypto/merkle"
+	"lux.network/database"
+	"lux.network/dex/pkg/dex"
+	"lux.network/dex/pkg/zapwire"
+	"lux.network/ids"
 )
 
 // state.go is the d-chain key/value schema and the state root. The schema lives

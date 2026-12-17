@@ -35,7 +35,7 @@ import (
 	"math/rand"
 	"testing"
 
-	"github.com/luxfi/crypto/ed25519"
+	"lux.network/crypto/ed25519"
 )
 
 // quorumThreshold is the canonical BFT quorum for n validators: strictly more than

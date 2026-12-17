@@ -13,11 +13,11 @@ import (
 
 	"golang.org/x/crypto/sha3"
 
-	"github.com/luxfi/consensus/engine/chain/block"
-	"github.com/luxfi/database/memdb"
-	"github.com/luxfi/dex/pkg/dex"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/log"
+	"lux.network/consensus/engine/chain/block"
+	"lux.network/database/memdb"
+	"lux.network/dex/pkg/dex"
+	"lux.network/ids"
+	"lux.network/log"
 )
 
 // genesis_test.go is the golden vector for the D-Chain's height-0 block.

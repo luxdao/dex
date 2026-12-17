@@ -9,12 +9,12 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/luxfi/database"
-	"github.com/luxfi/dex/pkg/dex"
-	"github.com/luxfi/dex/pkg/zapwire"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/vm/chains/atomic"
+	"lux.network/database"
+	"lux.network/dex/pkg/dex"
+	"lux.network/dex/pkg/zapwire"
+	"lux.network/geth/common"
+	"lux.network/ids"
+	"lux.network/vm/chains/atomic"
 )
 
 // atomic.go is the D side of the C<->D funding rail. It has exactly ONE job: move

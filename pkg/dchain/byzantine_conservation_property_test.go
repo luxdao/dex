@@ -42,8 +42,8 @@ import (
 	"math/rand"
 	"testing"
 
-	"github.com/luxfi/database/memdb"
-	"github.com/luxfi/dex/pkg/zapwire"
+	"lux.network/database/memdb"
+	"lux.network/dex/pkg/zapwire"
 )
 
 var byzantineMatcherSeeds = []int64{1, 5, 42, 101, 777, 4242, 31337, 65537}

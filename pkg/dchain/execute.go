@@ -8,8 +8,8 @@ import (
 	"math/big"
 	"time"
 
-	"github.com/luxfi/dex/pkg/dex"
-	"github.com/luxfi/dex/pkg/zapwire"
+	"lux.network/dex/pkg/dex"
+	"lux.network/dex/pkg/zapwire"
 )
 
 // maxPriceUnits is the largest wire price the matcher's PriceInt (int64) grid can

@@ -15,11 +15,11 @@ import (
 	"testing"
 	"time"
 
-	"github.com/luxfi/consensus/engine/chain/block"
-	"github.com/luxfi/database/memdb"
-	"github.com/luxfi/dex/pkg/dex"
-	"github.com/luxfi/dex/pkg/zapwire"
-	"github.com/luxfi/log"
+	"lux.network/consensus/engine/chain/block"
+	"lux.network/database/memdb"
+	"lux.network/dex/pkg/dex"
+	"lux.network/dex/pkg/zapwire"
+	"lux.network/log"
 )
 
 // read_test.go proves the D-Chain READ surface (read.go / dex_get_*):

@@ -8,8 +8,8 @@ import (
 	"math/big"
 	"time"
 
-	"github.com/luxfi/dex/pkg/htlc"
-	"github.com/luxfi/geth/common"
+	"lux.network/dex/pkg/htlc"
+	"lux.network/geth/common"
 )
 
 // session.go is the swap STATE MACHINE: the WHAT of each transition (role

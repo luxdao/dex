@@ -9,7 +9,7 @@ import (
 	"encoding/json"
 	"fmt"
 
-	"github.com/luxfi/rpc"
+	"lux.network/rpc"
 )
 
 // zapingest.go is the D-Chain DEX ZAP ingestion seam for the IN-LUXD native VM —

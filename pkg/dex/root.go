@@ -6,8 +6,8 @@ package dex
 import (
 	"encoding/binary"
 
-	"github.com/luxfi/crypto/hash"
-	"github.com/luxfi/crypto/merkle"
+	"lux.network/crypto/hash"
+	"lux.network/crypto/merkle"
 )
 
 // root.go is the DEX-state execution root — the same RFC-6962 tagged keccak256

@@ -9,8 +9,8 @@ import (
 	"math/big"
 	"testing"
 
-	"github.com/luxfi/dex/pkg/dex"
-	"github.com/luxfi/dex/pkg/zapwire"
+	"lux.network/dex/pkg/dex"
+	"lux.network/dex/pkg/zapwire"
 )
 
 // TestUserIDFoldMatchesLx pins the DECOMPLECTED identity split that the custody

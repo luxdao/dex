@@ -5,9 +5,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/luxfi/database/memdb"
-	"github.com/luxfi/dex/pkg/dex"
-	"github.com/luxfi/log"
+	"lux.network/database/memdb"
+	"lux.network/dex/pkg/dex"
+	"lux.network/log"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 )

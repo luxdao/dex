@@ -19,8 +19,8 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/luxfi/dex/pkg/zapwire"
-	"github.com/luxfi/ids"
+	"lux.network/dex/pkg/zapwire"
+	"lux.network/ids"
 )
 
 // TxType is the one-byte discriminant prefixing every transaction body. The body

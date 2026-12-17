@@ -50,11 +50,11 @@ import (
 	"time"
 
 	"github.com/gorilla/websocket"
-	dexapi "github.com/luxfi/dex/pkg/api"
-	"github.com/luxfi/dex/pkg/fix"
-	dexvenue "github.com/luxfi/dex/pkg/venue"
-	"github.com/luxfi/dex/pkg/zapwire"
-	"github.com/luxfi/rpc"
+	dexapi "lux.network/dex/pkg/api"
+	"lux.network/dex/pkg/fix"
+	dexvenue "lux.network/dex/pkg/venue"
+	"lux.network/dex/pkg/zapwire"
+	"lux.network/rpc"
 )
 
 // signingVenue is a test gateway that implements dexvenue.Venue by emitting

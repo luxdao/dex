@@ -8,7 +8,7 @@ import (
 	"fmt"
 	"math/big"
 
-	"github.com/luxfi/database"
+	"lux.network/database"
 )
 
 // book.go is the resting-book schema + the rebuild-from-rows discipline. The

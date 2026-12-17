@@ -49,12 +49,12 @@ import (
 	"testing"
 	"time"
 
-	"github.com/luxfi/consensus/engine/chain/block"
-	"github.com/luxfi/database"
-	"github.com/luxfi/database/zapdb"
-	"github.com/luxfi/dex/pkg/zapwire"
-	"github.com/luxfi/log"
-	"github.com/luxfi/rpc"
+	"lux.network/consensus/engine/chain/block"
+	"lux.network/database"
+	"lux.network/database/zapdb"
+	"lux.network/dex/pkg/zapwire"
+	"lux.network/log"
+	"lux.network/rpc"
 )
 
 // poolIDForSymbol lives in poolid_helper_test.go (untagged): it is shared with

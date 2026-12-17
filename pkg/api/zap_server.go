@@ -12,10 +12,10 @@ import (
 	"time"
 	"unsafe"
 
-	"github.com/luxfi/dex/pkg/dex"
-	"github.com/luxfi/dex/pkg/log"
-	"github.com/luxfi/dex/pkg/zapwire"
-	"github.com/luxfi/rpc"
+	"lux.network/dex/pkg/dex"
+	"lux.network/dex/pkg/log"
+	"lux.network/dex/pkg/zapwire"
+	"lux.network/rpc"
 )
 
 // ZAP wire message types for DEX (zero-copy binary protocol)

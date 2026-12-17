@@ -8,13 +8,13 @@ import (
 	"testing"
 	"time"
 
-	"github.com/luxfi/consensus/engine/chain/block"
-	"github.com/luxfi/database"
-	"github.com/luxfi/database/memdb"
-	"github.com/luxfi/dex/pkg/dex"
-	"github.com/luxfi/dex/pkg/zapwire"
-	"github.com/luxfi/log"
-	"github.com/luxfi/runtime"
+	"lux.network/consensus/engine/chain/block"
+	"lux.network/database"
+	"lux.network/database/memdb"
+	"lux.network/dex/pkg/dex"
+	"lux.network/dex/pkg/zapwire"
+	"lux.network/log"
+	"lux.network/runtime"
 )
 
 // vm_test.go drives the real dchain.VM through its block.ChainVM lifecycle —

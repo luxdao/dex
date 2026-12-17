@@ -6,7 +6,7 @@ package dex
 import (
 	"errors"
 
-	"github.com/luxfi/ids"
+	"lux.network/ids"
 )
 
 // resolver.go is the ADMISSION port of the value path, in the owner's PERMISSIONLESS

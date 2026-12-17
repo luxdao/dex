@@ -8,9 +8,9 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/luxfi/crypto/mldsa"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/pq"
+	"lux.network/crypto/mldsa"
+	"lux.network/geth/common"
+	"lux.network/pq"
 )
 
 // SignedOrderPQ is the strict-PQ variant of SignedOrder. The

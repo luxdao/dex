@@ -9,9 +9,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/luxfi/database/memdb"
-	"github.com/luxfi/dex/pkg/dex"
-	"github.com/luxfi/dex/pkg/zapwire"
+	"lux.network/database/memdb"
+	"lux.network/dex/pkg/dex"
+	"lux.network/dex/pkg/zapwire"
 )
 
 // auth_test.go is the SECURITY PROOF for the D-Chain authorization boundary: the

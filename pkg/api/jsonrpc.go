@@ -7,8 +7,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/luxfi/dex/pkg/dex"
-	"github.com/luxfi/log"
+	"lux.network/dex/pkg/dex"
+	"lux.network/log"
 )
 
 // IPRateLimiter tracks requests per IP
